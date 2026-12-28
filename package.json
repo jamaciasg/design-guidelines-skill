@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Portable Agent Skill for UI/UX design, review, and implementation grounded in Apple HIG, Material 3, Fluent 2, Carbon, and Atlassian Design System.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jamaciasg/design-guidelines-skill.git"
+  },
+  "homepage": "https://github.com/jamaciasg/design-guidelines-skill#readme",
   "engines": {
     "node": ">=22.18.0"
   },

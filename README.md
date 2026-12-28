@@ -33,7 +33,7 @@ Read [SKILL.md](SKILL.md) for the full operating contract.
 The repository root **is** the skill directory. Clone or copy it into a harness skills folder, or use the installer.
 
 ```bash
-git clone <your-fork-or-repo-url> design-guidelines-skill
+git clone https://github.com/jamaciasg/design-guidelines-skill.git
 cd design-guidelines-skill
 
 # OpenCode (user-level, available in every project)
