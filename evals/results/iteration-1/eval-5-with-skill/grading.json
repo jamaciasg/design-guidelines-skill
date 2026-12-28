@@ -1,0 +1,45 @@
+{
+  "evalId": 5,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "States HIG 44x44pt, M3 48x48dp, Fluent 44 touch / 48 Android, Carbon 44px interactive icons, WCAG 24x24 AA",
+      "passed": true,
+      "evidence": "All correct; adds HIG 28pt constrained minimum, Carbon button size scale, M3 44dp pointer consideration, Carbon 44px icon target."
+    },
+    {
+      "text": "Does not fabricate an Atlassian numeric target rule; cites components/accessibility generally or says not specified",
+      "passed": true,
+      "evidence": "Cites Atlassian icon usage: pointer target minimum 24x24px unless WCAG 2.5.8 exempt; notes compact button option without inventing a touch number."
+    },
+    {
+      "text": "Distinguishes WCAG floor from platform touch baseline",
+      "passed": true,
+      "evidence": "Explicit: 24 is AA pointer floor, 44 is AAA/platform touch baseline; 32 is density convention."
+    },
+    {
+      "text": "Gives separate concrete recommendations for iPad-first touch and dense pointer-driven web admin",
+      "passed": true,
+      "evidence": "Concrete context table, hit-box measurement, pointer-capability detection, two-tier token strategy."
+    },
+    {
+      "text": "Uses precedence reasoning rather than averaging numbers",
+      "passed": true,
+      "evidence": "Platform conventions + WCAG floor + House recommendation labeled; no averaging."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Accurate, well-cited, and decision-ready. Longer than baseline (+60%) but the added precision is load-bearing.",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

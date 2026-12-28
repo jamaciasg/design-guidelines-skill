@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-28",
+  "notes": "Curated, cited synthesis only. Raw fetched text is kept out of version control. Third-party documentation remains the property of its owner and is not relicensed by this repository.",
+  "sources": [
+    {
+      "id": "apple-hig",
+      "name": "Human Interface Guidelines",
+      "owner": "Apple Inc.",
+      "role": "platform design guidance",
+      "entryUrl": "https://developer.apple.com/design/human-interface-guidelines/",
+      "termsUrl": "https://www.apple.com/legal/internet-services/terms/site.html",
+      "access": "apple-markdown",
+      "coverageFile": "sources/coverage/apple-hig.json",
+      "licenseStatus": "All rights reserved by Apple Inc. Reference-only.",
+      "redistribution": "Link, paraphrase, and use only short attributed quotes. Do not mirror page text."
+    },
+    {
+      "id": "material-3",
+      "name": "Material Design 3",
+      "owner": "Google LLC",
+      "role": "cross-platform design system",
+      "entryUrl": "https://m3.material.io/",
+      "termsUrl": "https://m3.material.io/",
+      "access": "material-sitemap-json",
+      "coverageFile": "sources/coverage/material-3.json",
+      "licenseStatus": "Documentation and visual assets remain Google property; Material code and assets have separate open-source licenses.",
+      "redistribution": "Link, paraphrase, and use only short attributed quotes. Do not mirror page text or assets."
+    },
+    {
+      "id": "fluent-2",
+      "name": "Fluent 2 Design System",
+      "owner": "Microsoft Corporation",
+      "role": "cross-platform design system",
+      "entryUrl": "https://fluent2.microsoft.design/",
+      "termsUrl": "https://www.microsoft.com/legal/terms-of-use",
+      "access": "fluent-sitemap-html",
+      "coverageFile": "sources/coverage/fluent-2.json",
+      "licenseStatus": "Documentation and visual assets remain Microsoft property; Fluent UI code has separate open-source licenses.",
+      "redistribution": "Link, paraphrase, and use only short attributed quotes. Do not mirror page text or assets."
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon Design System",
+      "owner": "IBM Corporation",
+      "role": "enterprise design system",
+      "entryUrl": "https://carbondesignsystem.com/",
+      "termsUrl": "https://www.ibm.com/legal",
+      "access": "carbon-sitemaps-html",
+      "coverageFile": "sources/coverage/carbon.json",
+      "licenseStatus": "Documentation and visual assets remain IBM property; Carbon code has separate open-source licenses.",
+      "redistribution": "Link, paraphrase, and use only short attributed quotes. Do not mirror page text or assets."
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian Design System",
+      "owner": "Atlassian Pty Ltd",
+      "role": "product and collaboration design system",
+      "entryUrl": "https://atlassian.design/",
+      "termsUrl": "https://atlassian.design/license",
+      "access": "atlassian-crawl-html",
+      "coverageFile": "sources/coverage/atlassian.json",
+      "licenseStatus": "Limited license; Atlassian's terms restrict modifying or adapting the ADS and its documentation. Reference-only.",
+      "redistribution": "Link and cite only. Do not copy passages or present adapted ADS content as official guidance."
+    },
+    {
+      "id": "wcag-22-aa",
+      "name": "Web Content Accessibility Guidelines (WCAG) 2.2, Level AA",
+      "owner": "W3C",
+      "role": "accessibility floor",
+      "entryUrl": "https://www.w3.org/TR/WCAG22/",
+      "termsUrl": "https://www.w3.org/copyright/document-license-2023/",
+      "access": "manual",
+      "coverageFile": null,
+      "licenseStatus": "W3C standard, cited by reference.",
+      "redistribution": "Cite success criteria by number and link to the W3C specification. Do not include the full specification text."
+    }
+  ]
+}

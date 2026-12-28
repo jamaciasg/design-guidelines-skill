@@ -1,0 +1,17 @@
+{
+  "evalId": 7,
+  "configuration": "with-skill",
+  "sessionId": "ses_d41cb6541ffdhncjBIcibCkr9P",
+  "independentSession": true,
+  "harness": "OpenCode subagent (general)",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "durationSeconds": 167,
+  "tokens": {
+    "input": 37355,
+    "outputPlusReasoning": 27961
+  },
+  "timestamp": "2026-12-28T19:50:48.286Z",
+  "promptSource": "evals/evals.json",
+  "limitations": "Instructed to read SKILL.md and follow its routing; allowed to read the fixture and repository docs.",
+  "outputFile": "output.md"
+}

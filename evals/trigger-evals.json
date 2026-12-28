@@ -1,0 +1,102 @@
+[
+  {
+    "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+    "should_trigger": true,
+    "category": "ui-design"
+  },
+  {
+    "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+    "should_trigger": true,
+    "category": "ui-review"
+  },
+  {
+    "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+    "should_trigger": true,
+    "category": "pattern-choice"
+  },
+  {
+    "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+    "should_trigger": true,
+    "category": "motion"
+  },
+  {
+    "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+    "should_trigger": true,
+    "category": "forms"
+  },
+  {
+    "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+    "should_trigger": true,
+    "category": "cross-system"
+  },
+  {
+    "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+    "should_trigger": true,
+    "category": "accessibility"
+  },
+  {
+    "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+    "should_trigger": true,
+    "category": "ai-ux"
+  },
+  {
+    "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+    "should_trigger": true,
+    "category": "touch-accessibility"
+  },
+  {
+    "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+    "should_trigger": true,
+    "category": "design-direction"
+  },
+  {
+    "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+    "should_trigger": false,
+    "category": "near-miss-code"
+  },
+  {
+    "query": "Add a rate limiter to the Express server for the export endpoint.",
+    "should_trigger": false,
+    "category": "backend"
+  },
+  {
+    "query": "Why is npm run build failing with a Vite chunk size warning?",
+    "should_trigger": false,
+    "category": "build-tooling"
+  },
+  {
+    "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+    "should_trigger": false,
+    "category": "architecture-docs"
+  },
+  {
+    "query": "Write a git commit message for the new sync endpoint.",
+    "should_trigger": false,
+    "category": "git-writing"
+  },
+  {
+    "query": "Optimize this SQL query for fetching notes by user.",
+    "should_trigger": false,
+    "category": "database"
+  },
+  {
+    "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+    "should_trigger": false,
+    "category": "near-miss-refactor"
+  },
+  {
+    "query": "Set up a GitHub Action that runs vitest on pull requests.",
+    "should_trigger": false,
+    "category": "ci"
+  },
+  {
+    "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+    "should_trigger": false,
+    "category": "near-miss-brand-art"
+  },
+  {
+    "query": "Fix the CSS build error: Tailwind v4 is not processing the @theme block in vite.config.ts.",
+    "should_trigger": false,
+    "category": "near-miss-css-tooling"
+  }
+]

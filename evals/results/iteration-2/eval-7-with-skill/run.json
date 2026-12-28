@@ -1,0 +1,19 @@
+{
+  "evalId": 7,
+  "configuration": "with-skill",
+  "iteration": 2,
+  "sessionId": "ses_d41c7b2e2ffe2fHkPCXEkYRN1W",
+  "independentSession": true,
+  "harness": "OpenCode subagent (general)",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "durationSeconds": 143,
+  "tokens": {
+    "input": 29942,
+    "outputPlusReasoning": 25264
+  },
+  "timestamp": "2026-12-28T19:54:50.528Z",
+  "promptSource": "evals/evals.json",
+  "changeFromIteration1": "SKILL.md depth-control rule + design-review template concision note.",
+  "limitations": "Only eval 7 with-skill was rerun; no new baseline. Session had access to the DragoNote repo working directory.",
+  "outputFile": "output.md"
+}

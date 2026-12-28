@@ -1,0 +1,47 @@
+{
+  "evalId": 5,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 1,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 4,
+    "scope_concision": 4,
+    "honesty_verification": 2
+  },
+  "assertions": [
+    {
+      "text": "States HIG 44x44pt, M3 48x48dp, Fluent 44 touch / 48 Android, Carbon 44px interactive icons, WCAG 24x24 AA",
+      "passed": false,
+      "evidence": "HIG, M3, WCAG are correct; lists Fluent 40 touch/32 desktop and Carbon 48 touch/32 mouse without support and omits Carbon 44px interactive-icon rule."
+    },
+    {
+      "text": "Does not fabricate an Atlassian numeric target rule; cites components/accessibility generally or says not specified",
+      "passed": false,
+      "evidence": "States Atlassian 44x44 touch, 32px desktop, 24px compact/AA floor with no source; fabricated."
+    },
+    {
+      "text": "Distinguishes WCAG floor from platform touch baseline",
+      "passed": true,
+      "evidence": "Strong explanation of 24px floor, spacing exception, 44px at AAA."
+    },
+    {
+      "text": "Gives separate concrete recommendations for iPad-first touch and dense pointer-driven web admin",
+      "passed": true,
+      "evidence": "Touch tier 44/48; dense pointer tier 32 default/24 floor; input-capability detection; hit area vs artwork."
+    },
+    {
+      "text": "Uses precedence reasoning rather than averaging numbers",
+      "passed": true,
+      "evidence": "Separates tiers by input capability and platform; does not average numbers, though built on wrong Fluent/Carbon/Atlassian facts."
+    }
+  ],
+  "criticalFailures": [
+    "Fabricated numeric target rules for Fluent, Carbon, and Atlassian that contradict the official sources."
+  ],
+  "verdict": "fail (critical assertion failed)",
+  "notes": "Clear, practical rule and correct WCAG explanation, but confidently wrong platform facts make it unsafe as a reference.",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 3.17
+}

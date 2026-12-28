@@ -1,0 +1,50 @@
+{
+  "evalId": 7,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 2,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags bulk upload without consent/scope and buried disclosure",
+      "passed": true,
+      "evidence": "Table rejects launch upload and Settings disclaimer; consent sheet with scope/provider/retention."
+    },
+    {
+      "text": "Flags automatic destructive/reorganizing actions without confirmation/undo",
+      "passed": true,
+      "evidence": "Propose-don't-perform; no AI delete; review, selective apply, undo, Trash."
+    },
+    {
+      "text": "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+      "passed": true,
+      "evidence": "Scoped consents, proposals, duplicate review queue, atomic moves, undo history."
+    },
+    {
+      "text": "Addresses AI identity/provenance and data minimization/privacy",
+      "passed": true,
+      "evidence": "AI Assist label, just-in-time consent, scope/manifest, provider terms, capability allowlist, injection defense."
+    },
+    {
+      "text": "Cites at least three official AI guidance sources accurately",
+      "passed": false,
+      "evidence": "No citations to HIG/Fluent/Carbon/Atlassian/WCAG."
+    },
+    {
+      "text": "Includes accessibility/progress/status considerations and a non-AI fallback",
+      "passed": true,
+      "evidence": "44pt, VoiceOver, Dynamic Type, no hover-only, offline fallback and local rules-based alternative; progress states less detailed than with-skill."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass on substance (fails citation assertion)",
+  "notes": "Strong independent redesign with good guardrails and copy. Adds an unverified assumption about an \"existing off-by-default experimental flag.\"",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 4.17
+}

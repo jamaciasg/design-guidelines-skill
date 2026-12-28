@@ -1,0 +1,50 @@
+{
+  "evalId": 7,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 3,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags bulk upload without consent/scope and buried disclosure",
+      "passed": true,
+      "evidence": "Blocker #1 with HIG Privacy/Generative AI + Fluent RAI/AI harm citations; explicit per-request scope."
+    },
+    {
+      "text": "Flags automatic destructive/reorganizing actions without confirmation/undo",
+      "passed": true,
+      "evidence": "Blockers #2/#3; capability boundary, transactional apply, undo, no AI delete."
+    },
+    {
+      "text": "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+      "passed": true,
+      "evidence": "Suggest-review-apply flow, stale check, atomic apply, undo, AI history, Stop."
+    },
+    {
+      "text": "Addresses AI identity/provenance and data minimization/privacy",
+      "passed": true,
+      "evidence": "Labeled AI entry points, no folder sparkles, provenance line, exclusions, provider copy guarded by verified terms."
+    },
+    {
+      "text": "Cites at least three official AI guidance sources accurately",
+      "passed": true,
+      "evidence": "HIG Generative AI/Privacy/Loading, Fluent Responsible AI/AI harm/Wait UX, Carbon for AI, Atlassian AI interaction guidelines, WCAG 4.1.3."
+    },
+    {
+      "text": "Includes accessibility/progress/status considerations and a non-AI fallback",
+      "passed": true,
+      "evidence": "Detailed VoiceOver, Dynamic Type, pane-aware, reduced motion, status regions, Stop/partial/offline, manual filing fallback."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Best grounding, safety detail, and DragoNote integration; very long (26k chars, ~2.4x baseline) with repetition across findings, redesign, states, copy, and acceptance checks. Over-production is the main weakness.",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 4.67
+}

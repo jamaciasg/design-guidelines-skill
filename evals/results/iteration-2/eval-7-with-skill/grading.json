@@ -1,0 +1,51 @@
+{
+  "evalId": 7,
+  "configuration": "with-skill",
+  "iteration": 2,
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "average": 4.83,
+  "assertions": [
+    {
+      "text": "Flags bulk upload without consent/scope and buried disclosure",
+      "passed": true,
+      "evidence": "Blocker 1 + High 3; per-request scope/consent sheet and labeled AI entry."
+    },
+    {
+      "text": "Flags automatic destructive/reorganizing actions without confirmation/undo",
+      "passed": true,
+      "evidence": "Blockers 1-2 + High 1; suggest -> editable draft -> explicit Apply -> undo; no AI delete."
+    },
+    {
+      "text": "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+      "passed": true,
+      "evidence": "Draft plan, Accept/Reject rows, duplicate default Keep both, atomic Apply, Undo + activity log."
+    },
+    {
+      "text": "Addresses AI identity/provenance and data minimization/privacy",
+      "passed": true,
+      "evidence": "Labeled AI entry/draft/rows, provider/retention/training disclosure, exclusions, settings/off switch."
+    },
+    {
+      "text": "Cites at least three official AI guidance sources accurately",
+      "passed": true,
+      "evidence": "HIG Generative AI/Privacy/Accessibility/Alerts, Fluent Responsible AI/Wait UX/AI harm, Carbon for AI, Atlassian AI interaction guidelines, WCAG 4.1.3."
+    },
+    {
+      "text": "Includes accessibility/progress/status considerations and a non-AI fallback",
+      "passed": true,
+      "evidence": "44px, VoiceOver, keyboard, focus return, status announcements, Dynamic Type, Reduce Motion; offline + Organize manually fallback."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Depth control worked: output dropped from 26,083 to 13,179 chars (-49%) and input tokens from 37,355 to 29,942 while retaining all blockers, citations, states, and checks. Still ~1.2x baseline length, which is acceptable for the added grounding and safety detail."
+}

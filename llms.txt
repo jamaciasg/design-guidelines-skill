@@ -1,0 +1,50 @@
+# design-guidelines
+
+> Portable Agent Skill for UI/UX design, review, and implementation, synthesizing Apple HIG, Material Design 3, Fluent 2, Carbon, Atlassian Design System, and WCAG 2.2 AA.
+
+## Core
+
+- [SKILL.md](SKILL.md): Entry point, modes, precedence ladder, routing, quality gates
+- [references/index.md](references/index.md): Topic and system lookup
+- [references/synthesis/precedence-and-conflicts.md](references/synthesis/precedence-and-conflicts.md): How to resolve conflicting guidance
+- [references/synthesis/cross-system-principles.md](references/synthesis/cross-system-principles.md): Durable consensus principles
+- [references/synthesis/emerging-patterns.md](references/synthesis/emerging-patterns.md): Established / emerging / experimental radar
+- [references/synthesis/anti-patterns.md](references/synthesis/anti-patterns.md): Common failure modes
+
+## Topics
+
+- [Foundations](references/topics/foundations.md)
+- [Layout and adaptive design](references/topics/layout-adaptive.md)
+- [Navigation](references/topics/navigation.md)
+- [Controls and input](references/topics/controls-input.md)
+- [Overlays and feedback](references/topics/overlays-feedback.md)
+- [Forms and validation](references/topics/forms-validation.md)
+- [Data-dense UI](references/topics/data-dense-ui.md)
+- [Accessibility](references/topics/accessibility.md)
+- [Motion](references/topics/motion.md)
+- [Content and trust](references/topics/content-trust.md)
+- [AI interaction](references/topics/ai-interaction.md)
+
+## Systems
+
+- [Apple HIG](references/systems/apple-hig.md)
+- [Material 3](references/systems/material-3.md)
+- [Fluent 2](references/systems/fluent-2.md)
+- [Carbon](references/systems/carbon.md)
+- [Atlassian Design System](references/systems/atlassian.md)
+- [WCAG 2.2 AA](references/systems/wcag-2.2-aa.md)
+
+## Profiles and examples
+
+- [DragoNote profile](references/profiles/dragonote.md)
+- [Examples index](examples/README.md)
+- [Toolbar review example](examples/01-dragonote-toolbar-review.md)
+- [Overlay decision example](examples/02-overlay-decision-split-view.md)
+- [AI feature spec example](examples/06-ai-feature-spec.md)
+
+## Templates
+
+- [Design spec](references/templates/design-spec.md)
+- [Design review](references/templates/design-review.md)
+- [Pattern comparison](references/templates/pattern-comparison.md)
+- [Implementation handoff](references/templates/implementation-handoff.md)

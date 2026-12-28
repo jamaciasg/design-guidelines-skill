@@ -1,0 +1,1070 @@
+{
+  "schemaVersion": 1,
+  "system": "fluent-2",
+  "name": "Fluent 2 Design System",
+  "entryUrl": "https://fluent2.microsoft.design/",
+  "fetchedAt": "2026-12-28",
+  "totalPages": 131,
+  "bySection": {
+    "components": 83,
+    "content-engineering": 15,
+    "foundations": 24,
+    "getting-started": 4,
+    "helpdesk": 4,
+    "overview": 1
+  },
+  "byKind": {
+    "component": 83,
+    "doc": 43,
+    "helpdesk": 4,
+    "index": 1
+  },
+  "notes": [
+    "Fluent 2 pages are read from the official public sitemap."
+  ],
+  "pages": [
+    {
+      "url": "https://fluent2.microsoft.design/",
+      "path": "/",
+      "title": "Fluent 2 Overview",
+      "section": "overview",
+      "kind": "index"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/accessibility",
+      "path": "/accessibility",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "6a8cc2fa5bddd4a7"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/ai-harm",
+      "path": "/ai-harm",
+      "title": "Types of AI harm",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "573efacc88e7eab1"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/color",
+      "path": "/color",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "92aee93d4d35b7e7"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/color-tokens",
+      "path": "/color-tokens",
+      "title": "Color Tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "b7bef60ff1c13ff0"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/color-tokens2",
+      "path": "/color-tokens2",
+      "title": "Web Alias Color Tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "96094e9525b43876"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/component-roadmap",
+      "path": "/component-roadmap",
+      "title": "Component Lifecycle & Roadmap",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "b96a55d233cc3cea"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android",
+      "path": "/components/android",
+      "title": "Android overview",
+      "section": "components",
+      "kind": "component",
+      "hash": "48b3d6e45c277d04"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android/core/avatar/usage",
+      "path": "/components/android/core/avatar/usage",
+      "title": "Avatar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "4b97471493b559a1"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android/core/avatargroup/usage",
+      "path": "/components/android/core/avatargroup/usage",
+      "title": "Avatar group Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "0e8da2d9db1390b6"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android/core/button/usage",
+      "path": "/components/android/core/button/usage",
+      "title": "Button Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "c5fcc1e4a57edfd9"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android/core/progressindicator/usage",
+      "path": "/components/android/core/progressindicator/usage",
+      "title": "Progress indicator Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "61436674f31e1511"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/android/core/shimmer/usage",
+      "path": "/components/android/core/shimmer/usage",
+      "title": "Shimmer Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "d60bf2ebd9802e8f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios",
+      "path": "/components/ios",
+      "title": "iOS overview",
+      "section": "components",
+      "kind": "component",
+      "hash": "ef2f67de9052af9a"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/activityindicator/usage",
+      "path": "/components/ios/core/activityindicator/usage",
+      "title": "Activity indicator Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "8872cfa5e555cafd"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/avatar/usage",
+      "path": "/components/ios/core/avatar/usage",
+      "title": "Avatar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "23c1046adef9b987"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/avatargroup/usage",
+      "path": "/components/ios/core/avatargroup/usage",
+      "title": "Avatar group Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "801543e0fc194715"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/button/usage",
+      "path": "/components/ios/core/button/usage",
+      "title": "Button Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "5c6562c6c05f02d0"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/cardnudge/usage",
+      "path": "/components/ios/core/cardnudge/usage",
+      "title": "Card nudge Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "d4ac7c353a4ab4ae"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/hud/usage",
+      "path": "/components/ios/core/hud/usage",
+      "title": "Heads-up display Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "240386636410ab78"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/navigationbar/usage",
+      "path": "/components/ios/core/navigationbar/usage",
+      "title": "Navigation bar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "e0f644a6b667202e"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/progressbar/usage",
+      "path": "/components/ios/core/progressbar/usage",
+      "title": "Progress bar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "5ed1eeb5a3cb65aa"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/segmentedcontrol/usage",
+      "path": "/components/ios/core/segmentedcontrol/usage",
+      "title": "Segmented control Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "8480b7166043e05f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/shimmer/usage",
+      "path": "/components/ios/core/shimmer/usage",
+      "title": "Shimmer Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "2e07ac26b7221b81"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/textfield/usage",
+      "path": "/components/ios/core/textfield/usage",
+      "title": "Text field Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "444afdcac76266be"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/ios/core/tooltip/usage",
+      "path": "/components/ios/core/tooltip/usage",
+      "title": "Tooltip Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "369bf6a0867f7aac"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/react-native",
+      "path": "/components/react-native",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react",
+      "path": "/components/web/react",
+      "title": "Web overview",
+      "section": "components",
+      "kind": "component",
+      "hash": "bdd6f5ad3e7dc810"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatinput/attachment/usage",
+      "path": "/components/web/react/ai/chatinput/attachment/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatinput/suggestions/usage",
+      "path": "/components/web/react/ai/chatinput/suggestions/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatinput/usage",
+      "path": "/components/web/react/ai/chatinput/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/citationsandreferences/usage",
+      "path": "/components/web/react/ai/chatoutput/citationsandreferences/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/copilotmessage/usage",
+      "path": "/components/web/react/ai/chatoutput/copilotmessage/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/sensitivity/usage",
+      "path": "/components/web/react/ai/chatoutput/sensitivity/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/timestamp/usage",
+      "path": "/components/web/react/ai/chatoutput/timestamp/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/usage",
+      "path": "/components/web/react/ai/chatoutput/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/chatoutput/usermessage/usage",
+      "path": "/components/web/react/ai/chatoutput/usermessage/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/copilotfre/usage",
+      "path": "/components/web/react/ai/copilotfre/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/entitycards/usage",
+      "path": "/components/web/react/ai/entitycards/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/ghosttext/usage",
+      "path": "/components/web/react/ai/ghosttext/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/promptstarters/usage",
+      "path": "/components/web/react/ai/promptstarters/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/ai/systemmessage/usage",
+      "path": "/components/web/react/ai/systemmessage/usage",
+      "title": "Sign in to your account",
+      "section": "components",
+      "kind": "component",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/accordion/usage",
+      "path": "/components/web/react/core/accordion/usage",
+      "title": "Accordion Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "0f266272096136cd"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/avatar/usage",
+      "path": "/components/web/react/core/avatar/usage",
+      "title": "Avatar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "e99c5f04d866490a"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/avatargroup/usage",
+      "path": "/components/web/react/core/avatargroup/usage",
+      "title": "Avatar group Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "ea8eb9e2ffb4a165"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/badge/usage",
+      "path": "/components/web/react/core/badge/usage",
+      "title": "Badge Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "d6df51bd6a415700"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/breadcrumb/usage",
+      "path": "/components/web/react/core/breadcrumb/usage",
+      "title": "Breadcrumb Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "9699ecaaeb9b9987"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/button/usage",
+      "path": "/components/web/react/core/button/usage",
+      "title": "Button Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "e56da322863674e6"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/card/usage",
+      "path": "/components/web/react/core/card/usage",
+      "title": "Card Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "ec2979969d787e76"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/carousel/usage",
+      "path": "/components/web/react/core/carousel/usage",
+      "title": "Carousel Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "4cc32f2b05810c97"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/checkbox/usage",
+      "path": "/components/web/react/core/checkbox/usage",
+      "title": "Checkbox Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "1917f5f608ee3888"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/combobox/usage",
+      "path": "/components/web/react/core/combobox/usage",
+      "title": "Combobox Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "dfdab4302bf22b83"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/dialog/usage",
+      "path": "/components/web/react/core/dialog/usage",
+      "title": "Dialog Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "5b7e2895155585aa"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/divider/usage",
+      "path": "/components/web/react/core/divider/usage",
+      "title": "Divider Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "c27d2ecd4c45a781"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/drawer/usage",
+      "path": "/components/web/react/core/drawer/usage",
+      "title": "Drawer Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "f52ed95abc72f49e"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/dropdown/usage",
+      "path": "/components/web/react/core/dropdown/usage",
+      "title": "Dropdown Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "33dd2a069174a14b"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/field/usage",
+      "path": "/components/web/react/core/field/usage",
+      "title": "Field Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "2289733065c230fb"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/fluentprovider/usage",
+      "path": "/components/web/react/core/fluentprovider/usage",
+      "title": "Fluent provider Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "eb4e13d4f2b7f3e2"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/icon/usage",
+      "path": "/components/web/react/core/icon/usage",
+      "title": "Icon Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "d49977cd5a057465"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/image/usage",
+      "path": "/components/web/react/core/image/usage",
+      "title": "Image Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "76022a5c89382900"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/infolabel/usage",
+      "path": "/components/web/react/core/infolabel/usage",
+      "title": "Info label",
+      "section": "components",
+      "kind": "component",
+      "hash": "de34d0b3ebdde4bc"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/input/usage",
+      "path": "/components/web/react/core/input/usage",
+      "title": "Input Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "f1977a2f8489ffab"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/label/usage",
+      "path": "/components/web/react/core/label/usage",
+      "title": "Label Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "6aa7e787bd1b48ab"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/link/usage",
+      "path": "/components/web/react/core/link/usage",
+      "title": "Link Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "ef252d6d04359d15"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/list/usage",
+      "path": "/components/web/react/core/list/usage",
+      "title": "List Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "bfcc1617e43d8357"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/menu/usage",
+      "path": "/components/web/react/core/menu/usage",
+      "title": "Menu Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "6ee4b2ad62a009fe"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/messagebar/usage",
+      "path": "/components/web/react/core/messagebar/usage",
+      "title": "Message bar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "95b60b17d833bb43"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/nav/usage",
+      "path": "/components/web/react/core/nav/usage",
+      "title": "Nav Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "8edd5d96848b8268"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/persona/usage",
+      "path": "/components/web/react/core/persona/usage",
+      "title": "Persona Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "1a47227090e9df8b"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/popover/usage",
+      "path": "/components/web/react/core/popover/usage",
+      "title": "Popover Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "9bbff80b24c62789"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/progressbar/usage",
+      "path": "/components/web/react/core/progressbar/usage",
+      "title": "Progress bar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "5d1936caf688691b"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/radiogroup/usage",
+      "path": "/components/web/react/core/radiogroup/usage",
+      "title": "Radio group Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "da9c3f4a14b64043"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/rating/usage",
+      "path": "/components/web/react/core/rating/usage",
+      "title": "Rating Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "dcab060d5a03cc26"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/searchbox/usage",
+      "path": "/components/web/react/core/searchbox/usage",
+      "title": "Searchbox",
+      "section": "components",
+      "kind": "component",
+      "hash": "5444c57f8ac4438f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/select/usage",
+      "path": "/components/web/react/core/select/usage",
+      "title": "Select Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "72f0018135746d08"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/skeleton/usage",
+      "path": "/components/web/react/core/skeleton/usage",
+      "title": "Skeleton Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "4d4788701f94f49f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/slider/usage",
+      "path": "/components/web/react/core/slider/usage",
+      "title": "Slider Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "eed809ab711bb1b3"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/spin/usage",
+      "path": "/components/web/react/core/spin/usage",
+      "title": "Spin button Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "65c86ba04590401f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/spinner/usage",
+      "path": "/components/web/react/core/spinner/usage",
+      "title": "Spinner Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "e94f8d236ce823e4"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/switch/usage",
+      "path": "/components/web/react/core/switch/usage",
+      "title": "Switch Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "1ac5c9d522e3e70c"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/tablist/usage",
+      "path": "/components/web/react/core/tablist/usage",
+      "title": "Tablist Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "99729bd90c08651d"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/tag/usage",
+      "path": "/components/web/react/core/tag/usage",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "hash": "ced9e202c5754d11"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/tagpicker/usage",
+      "path": "/components/web/react/core/tagpicker/usage",
+      "title": "Tag picker",
+      "section": "components",
+      "kind": "component",
+      "hash": "bda7326ee52db76f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/text/usage",
+      "path": "/components/web/react/core/text/usage",
+      "title": "Text Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "eaf188a7d58fa6b4"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/textarea/usage",
+      "path": "/components/web/react/core/textarea/usage",
+      "title": "Textarea Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "2677eb14ba7d3daa"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/toast/usage",
+      "path": "/components/web/react/core/toast/usage",
+      "title": "Toast",
+      "section": "components",
+      "kind": "component",
+      "hash": "2712490562ac2342"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/toolbar/usage",
+      "path": "/components/web/react/core/toolbar/usage",
+      "title": "Toolbar Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "49d64411641ae5c2"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/tooltip/usage",
+      "path": "/components/web/react/core/tooltip/usage",
+      "title": "Tooltip Preview",
+      "section": "components",
+      "kind": "component",
+      "hash": "be796b8477b3f942"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/tree/usage",
+      "path": "/components/web/react/core/tree/usage",
+      "title": "Tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "40cb7c4f3e241249"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/windows",
+      "path": "/components/windows",
+      "title": "Windows",
+      "section": "components",
+      "kind": "component",
+      "hash": "c60fd831eb5cdc85"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-design",
+      "path": "/content-design",
+      "title": "Content design",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "0c200de7c7f39641"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering",
+      "path": "/content-engineering",
+      "title": "Content engineering",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "a917a20cf8a63354"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/build-a-prompt-set-and-assertions-for-an-eval",
+      "path": "/content-engineering/build-a-prompt-set-and-assertions-for-an-eval",
+      "title": "Build a prompt set and assertions for an eval",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "e6d558c79749c189"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/decide-what-to-evaluate-first",
+      "path": "/content-engineering/decide-what-to-evaluate-first",
+      "title": "Decide what to evaluate first",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "15c5436f5faff97c"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-good-output-quality",
+      "path": "/content-engineering/define-good-output-quality",
+      "title": "Define good output quality",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "d186705338cac0f2"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-output-requirements-by-experience-type",
+      "path": "/content-engineering/define-output-requirements-by-experience-type",
+      "title": "Define output requirements by experience type",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "8f1de2fadc3514db"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-prompts-for-complex-tasks",
+      "path": "/content-engineering/define-prompts-for-complex-tasks",
+      "title": "Define prompts for complex tasks",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "1f8f58749ac6f3d6"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-system-level-behavior",
+      "path": "/content-engineering/define-system-level-behavior",
+      "title": "Define system-level behavior",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "6d5d0ebd482d8ac7"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-task-behavior-patterns",
+      "path": "/content-engineering/define-task-behavior-patterns",
+      "title": "Define task behavior patterns",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "1e9d0f0b6ee86149"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/define-tone-and-context-behavior",
+      "path": "/content-engineering/define-tone-and-context-behavior",
+      "title": "Define tone and context behavior",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "6b348ef0d5b38d24"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/design-interaction-behavior",
+      "path": "/content-engineering/design-interaction-behavior",
+      "title": "Design interaction behavior",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "c642fd4a1da71619"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/evaluating-output-quality",
+      "path": "/content-engineering/evaluating-output-quality",
+      "title": "Evaluating output quality",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "097c1f55b20b0d56"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/system-prompt-engineering",
+      "path": "/content-engineering/system-prompt-engineering",
+      "title": "System prompt engineering",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "c4b3725cd71e7739"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/track-quality-over-time",
+      "path": "/content-engineering/track-quality-over-time",
+      "title": "Track quality over time",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "41cb096c828bc1dc"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/turn-eval-results-into-the-right-fixes",
+      "path": "/content-engineering/turn-eval-results-into-the-right-fixes",
+      "title": "Turn eval results into the right fixes",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "ac5924bffde4e5f4"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/content-engineering/understand-eval-results",
+      "path": "/content-engineering/understand-eval-results",
+      "title": "Understand eval results",
+      "section": "content-engineering",
+      "kind": "doc",
+      "hash": "cadaf8d6efffc922"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/copilot-errors",
+      "path": "/copilot-errors",
+      "title": "Sign in to your account",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/data-usage-sharing",
+      "path": "/data-usage-sharing",
+      "title": "Sign in to your account",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/design-principles",
+      "path": "/design-principles",
+      "title": "Design principles",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "b6183ec839078025"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/design-tokens",
+      "path": "/design-tokens",
+      "title": "Design tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "8e5270ff86dbce1f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/elevation",
+      "path": "/elevation",
+      "title": "Elevation",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "7a03deac55ad9513"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/entry-points",
+      "path": "/entry-points",
+      "title": "Sign in to your account",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/fluent-helpdesk/gethelp",
+      "path": "/fluent-helpdesk/gethelp",
+      "title": "Fluent Helpdesk Gethelp",
+      "section": "helpdesk",
+      "kind": "helpdesk"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/fluent-helpdesk/selfhelp",
+      "path": "/fluent-helpdesk/selfhelp",
+      "title": "Fluent Helpdesk Selfhelp",
+      "section": "helpdesk",
+      "kind": "helpdesk"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/fluent-helpdesk/systemstatus",
+      "path": "/fluent-helpdesk/systemstatus",
+      "title": "Fluent Helpdesk Systemstatus",
+      "section": "helpdesk",
+      "kind": "helpdesk"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/fluent-helpdesk/theteam",
+      "path": "/fluent-helpdesk/theteam",
+      "title": "Fluent Helpdesk Theteam",
+      "section": "helpdesk",
+      "kind": "helpdesk"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/get-started/contribute",
+      "path": "/get-started/contribute",
+      "title": "Sign in to your account",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/get-started/design",
+      "path": "/get-started/design",
+      "title": "Start designing",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "75d6976fc82c348a"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/get-started/develop",
+      "path": "/get-started/develop",
+      "title": "Start developing",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "a24c2da3c8fd4300"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/get-started/whatisnew",
+      "path": "/get-started/whatisnew",
+      "title": "What’s new in Fluent 2",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "cbab468fd9734f06"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/handoffs",
+      "path": "/handoffs",
+      "title": "Handoffs",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "f42dab5e7755195f"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/iconography",
+      "path": "/iconography",
+      "title": "Iconography",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "3d45fa9d121ff9ee"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/layout",
+      "path": "/layout",
+      "title": "Layout",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "62d7c00016da35f1"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/material",
+      "path": "/material",
+      "title": "Material",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "c100bbc945aefaef"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/motion",
+      "path": "/motion",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "7929625ef1133b72"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/onboarding",
+      "path": "/onboarding",
+      "title": "Onboarding",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "ea2c5a4205f2a55a"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/personality-principles",
+      "path": "/personality-principles",
+      "title": "Sign in to your account",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "54f9715d07d21af5"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/responsible-AI",
+      "path": "/responsible-AI",
+      "title": "Responsible AI",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "c659d7ad1cf9d7ac"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/shapes",
+      "path": "/shapes",
+      "title": "Shapes",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "9979535a98e1d4cd"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/typography",
+      "path": "/typography",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "0efc1eda84b90d2c"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/wait-ux",
+      "path": "/wait-ux",
+      "title": "Wait UX",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "924bb0f31a55ed5e"
+    }
+  ]
+}

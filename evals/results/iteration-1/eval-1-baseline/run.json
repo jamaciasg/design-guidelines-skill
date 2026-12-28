@@ -1,0 +1,17 @@
+{
+  "evalId": 1,
+  "configuration": "baseline",
+  "sessionId": "ses_d41cb6542ffdf18pTz54wrztfV",
+  "independentSession": true,
+  "harness": "OpenCode subagent (general)",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "durationSeconds": 24,
+  "tokens": {
+    "input": 18642,
+    "outputPlusReasoning": 4041
+  },
+  "timestamp": "2026-12-28T19:50:48.277Z",
+  "promptSource": "evals/evals.json",
+  "limitations": "Instructed not to read the skill directory or Agent Skill files; read the fixture only.",
+  "outputFile": "output.md"
+}

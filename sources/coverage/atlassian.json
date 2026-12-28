@@ -1,0 +1,3005 @@
+{
+  "schemaVersion": 1,
+  "system": "atlassian",
+  "name": "Atlassian Design System",
+  "entryUrl": "https://atlassian.design/",
+  "fetchedAt": "2026-12-28",
+  "totalPages": 372,
+  "bySection": {
+    "amp": 1,
+    "components": 313,
+    "design-system": 1,
+    "foundations": 32,
+    "getting-started": 10,
+    "overview": 1,
+    "release-phases": 1,
+    "rovo-ui": 12,
+    "tools": 1
+  },
+  "byKind": {
+    "component": 313,
+    "doc": 58,
+    "index": 1
+  },
+  "notes": [
+    "Atlassian pages are discovered by crawling official navigation links. License terms restrict reuse; reference-only."
+  ],
+  "pages": [
+    {
+      "url": "https://atlassian.design/",
+      "path": "/",
+      "title": "Better teamwork by design.",
+      "section": "overview",
+      "kind": "index",
+      "hash": "053d9ec1c5c86fbf"
+    },
+    {
+      "url": "https://atlassian.design/amp",
+      "path": "/amp",
+      "title": "AMP Patterns",
+      "section": "amp",
+      "kind": "doc",
+      "hash": "3ebee77cc74ae8d3"
+    },
+    {
+      "url": "https://atlassian.design/components/app-provider/changelog",
+      "path": "/components/app-provider/changelog",
+      "title": "App provider",
+      "section": "components",
+      "kind": "component",
+      "hash": "2b0c2219a88fd429"
+    },
+    {
+      "url": "https://atlassian.design/components/app-provider/code",
+      "path": "/components/app-provider/code",
+      "title": "App provider",
+      "section": "components",
+      "kind": "component",
+      "hash": "8efc0c0e60825423"
+    },
+    {
+      "url": "https://atlassian.design/components/app-provider/examples",
+      "path": "/components/app-provider/examples",
+      "title": "App provider",
+      "section": "components",
+      "kind": "component",
+      "hash": "a97a8f04ea463be2"
+    },
+    {
+      "url": "https://atlassian.design/components/app-provider/usage",
+      "path": "/components/app-provider/usage",
+      "title": "App provider",
+      "section": "components",
+      "kind": "component",
+      "hash": "819b293ff3e1fea7"
+    },
+    {
+      "url": "https://atlassian.design/components/atlassian-navigation/changelog",
+      "path": "/components/atlassian-navigation/changelog",
+      "title": "Atlassian navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "5af7ee6c5b4d93d3"
+    },
+    {
+      "url": "https://atlassian.design/components/atlassian-navigation/code",
+      "path": "/components/atlassian-navigation/code",
+      "title": "Atlassian navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "e42f0cc66af3749a"
+    },
+    {
+      "url": "https://atlassian.design/components/atlassian-navigation/examples",
+      "path": "/components/atlassian-navigation/examples",
+      "title": "Atlassian navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "89659c6ed6c01898"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar-group/changelog",
+      "path": "/components/avatar-group/changelog",
+      "title": "Avatar group",
+      "section": "components",
+      "kind": "component",
+      "hash": "5ecf9c2e53e920ae"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar-group/code",
+      "path": "/components/avatar-group/code",
+      "title": "Avatar group",
+      "section": "components",
+      "kind": "component",
+      "hash": "49de92a1d427cf05"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar-group/examples",
+      "path": "/components/avatar-group/examples",
+      "title": "Avatar group",
+      "section": "components",
+      "kind": "component",
+      "hash": "851b0d9f2e7ae286"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar-group/usage",
+      "path": "/components/avatar-group/usage",
+      "title": "Avatar group",
+      "section": "components",
+      "kind": "component",
+      "hash": "2b58de8eb9147179"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar/changelog",
+      "path": "/components/avatar/changelog",
+      "title": "Avatar",
+      "section": "components",
+      "kind": "component",
+      "hash": "759a50ef6b3b18a1"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar/code",
+      "path": "/components/avatar/code",
+      "title": "Avatar",
+      "section": "components",
+      "kind": "component",
+      "hash": "f2cfd38f9b305e4b"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar/examples",
+      "path": "/components/avatar/examples",
+      "title": "Avatar",
+      "section": "components",
+      "kind": "component",
+      "hash": "94c6aa1d3c20956a"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar/migration-guide",
+      "path": "/components/avatar/migration-guide",
+      "title": "Migration guide",
+      "section": "components",
+      "kind": "component",
+      "hash": "765059a17bb32ebb"
+    },
+    {
+      "url": "https://atlassian.design/components/avatar/usage",
+      "path": "/components/avatar/usage",
+      "title": "Avatar",
+      "section": "components",
+      "kind": "component",
+      "hash": "2b00f4839f3a1e65"
+    },
+    {
+      "url": "https://atlassian.design/components/badge/changelog",
+      "path": "/components/badge/changelog",
+      "title": "Badge",
+      "section": "components",
+      "kind": "component",
+      "hash": "1380ace48696512b"
+    },
+    {
+      "url": "https://atlassian.design/components/badge/code",
+      "path": "/components/badge/code",
+      "title": "Badge",
+      "section": "components",
+      "kind": "component",
+      "hash": "5b8fffac8d6f41bd"
+    },
+    {
+      "url": "https://atlassian.design/components/badge/examples",
+      "path": "/components/badge/examples",
+      "title": "Badge",
+      "section": "components",
+      "kind": "component",
+      "hash": "5bdecf100a794daa"
+    },
+    {
+      "url": "https://atlassian.design/components/badge/usage",
+      "path": "/components/badge/usage",
+      "title": "Badge",
+      "section": "components",
+      "kind": "component",
+      "hash": "d8d172864025ab95"
+    },
+    {
+      "url": "https://atlassian.design/components/banner/changelog",
+      "path": "/components/banner/changelog",
+      "title": "Banner",
+      "section": "components",
+      "kind": "component",
+      "hash": "6f61fd09266c7497"
+    },
+    {
+      "url": "https://atlassian.design/components/banner/code",
+      "path": "/components/banner/code",
+      "title": "Banner",
+      "section": "components",
+      "kind": "component",
+      "hash": "27fdfdb5e118154e"
+    },
+    {
+      "url": "https://atlassian.design/components/banner/examples",
+      "path": "/components/banner/examples",
+      "title": "Banner",
+      "section": "components",
+      "kind": "component",
+      "hash": "7bcc26d339f07136"
+    },
+    {
+      "url": "https://atlassian.design/components/banner/usage",
+      "path": "/components/banner/usage",
+      "title": "Banner",
+      "section": "components",
+      "kind": "component",
+      "hash": "afcc74846eb89548"
+    },
+    {
+      "url": "https://atlassian.design/components/blanket/changelog",
+      "path": "/components/blanket/changelog",
+      "title": "Blanket",
+      "section": "components",
+      "kind": "component",
+      "hash": "4b090e9d93216889"
+    },
+    {
+      "url": "https://atlassian.design/components/blanket/code",
+      "path": "/components/blanket/code",
+      "title": "Blanket",
+      "section": "components",
+      "kind": "component",
+      "hash": "06b3011223470520"
+    },
+    {
+      "url": "https://atlassian.design/components/blanket/examples",
+      "path": "/components/blanket/examples",
+      "title": "Blanket",
+      "section": "components",
+      "kind": "component",
+      "hash": "1ac1f9420f0c4636"
+    },
+    {
+      "url": "https://atlassian.design/components/blanket/usage",
+      "path": "/components/blanket/usage",
+      "title": "Blanket",
+      "section": "components",
+      "kind": "component",
+      "hash": "294e55658314531c"
+    },
+    {
+      "url": "https://atlassian.design/components/breadcrumbs/changelog",
+      "path": "/components/breadcrumbs/changelog",
+      "title": "Breadcrumbs",
+      "section": "components",
+      "kind": "component",
+      "hash": "693cdc96706b3806"
+    },
+    {
+      "url": "https://atlassian.design/components/breadcrumbs/code",
+      "path": "/components/breadcrumbs/code",
+      "title": "Breadcrumbs",
+      "section": "components",
+      "kind": "component",
+      "hash": "09500eaf16a2a016"
+    },
+    {
+      "url": "https://atlassian.design/components/breadcrumbs/examples",
+      "path": "/components/breadcrumbs/examples",
+      "title": "Breadcrumbs",
+      "section": "components",
+      "kind": "component",
+      "hash": "ac44e746827014f9"
+    },
+    {
+      "url": "https://atlassian.design/components/breadcrumbs/usage",
+      "path": "/components/breadcrumbs/usage",
+      "title": "Breadcrumbs",
+      "section": "components",
+      "kind": "component",
+      "hash": "1a94db966f02484d"
+    },
+    {
+      "url": "https://atlassian.design/components/button/changelog",
+      "path": "/components/button/changelog",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "hash": "8a60bace6140245a"
+    },
+    {
+      "url": "https://atlassian.design/components/button/code",
+      "path": "/components/button/code",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "hash": "10d057cbadf6f3fb"
+    },
+    {
+      "url": "https://atlassian.design/components/button/examples",
+      "path": "/components/button/examples",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "hash": "fb2b44852973a0df"
+    },
+    {
+      "url": "https://atlassian.design/components/button/usage",
+      "path": "/components/button/usage",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "hash": "ff6ccc694d92af3b"
+    },
+    {
+      "url": "https://atlassian.design/components/calendar/changelog",
+      "path": "/components/calendar/changelog",
+      "title": "Calendar",
+      "section": "components",
+      "kind": "component",
+      "hash": "2c6c16eb8e6f3e21"
+    },
+    {
+      "url": "https://atlassian.design/components/calendar/code",
+      "path": "/components/calendar/code",
+      "title": "Calendar",
+      "section": "components",
+      "kind": "component",
+      "hash": "25396a7e6e0f2b98"
+    },
+    {
+      "url": "https://atlassian.design/components/calendar/examples",
+      "path": "/components/calendar/examples",
+      "title": "Calendar",
+      "section": "components",
+      "kind": "component",
+      "hash": "4b814dc356ee863f"
+    },
+    {
+      "url": "https://atlassian.design/components/calendar/usage",
+      "path": "/components/calendar/usage",
+      "title": "Calendar",
+      "section": "components",
+      "kind": "component",
+      "hash": "0b0b8e92ff0ca2c6"
+    },
+    {
+      "url": "https://atlassian.design/components/checkbox/changelog",
+      "path": "/components/checkbox/changelog",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "hash": "8e52c204cfec4e16"
+    },
+    {
+      "url": "https://atlassian.design/components/checkbox/code",
+      "path": "/components/checkbox/code",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "hash": "cf8d5d168baef802"
+    },
+    {
+      "url": "https://atlassian.design/components/checkbox/examples",
+      "path": "/components/checkbox/examples",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "hash": "3c668084079e347a"
+    },
+    {
+      "url": "https://atlassian.design/components/checkbox/usage",
+      "path": "/components/checkbox/usage",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "hash": "414c94a849265237"
+    },
+    {
+      "url": "https://atlassian.design/components/code/changelog",
+      "path": "/components/code/changelog",
+      "title": "Code",
+      "section": "components",
+      "kind": "component",
+      "hash": "e9ccb6f35dbd3cdf"
+    },
+    {
+      "url": "https://atlassian.design/components/code/code",
+      "path": "/components/code/code",
+      "title": "Code",
+      "section": "components",
+      "kind": "component",
+      "hash": "80fd6557215a352b"
+    },
+    {
+      "url": "https://atlassian.design/components/code/examples",
+      "path": "/components/code/examples",
+      "title": "Code",
+      "section": "components",
+      "kind": "component",
+      "hash": "f39827ff2153e010"
+    },
+    {
+      "url": "https://atlassian.design/components/code/usage",
+      "path": "/components/code/usage",
+      "title": "Code",
+      "section": "components",
+      "kind": "component",
+      "hash": "e55160375a2ec137"
+    },
+    {
+      "url": "https://atlassian.design/components/comment/changelog",
+      "path": "/components/comment/changelog",
+      "title": "Comment",
+      "section": "components",
+      "kind": "component",
+      "hash": "51038a2506529a2b"
+    },
+    {
+      "url": "https://atlassian.design/components/comment/code",
+      "path": "/components/comment/code",
+      "title": "Comment",
+      "section": "components",
+      "kind": "component",
+      "hash": "f4f12351e43a3077"
+    },
+    {
+      "url": "https://atlassian.design/components/comment/examples",
+      "path": "/components/comment/examples",
+      "title": "Comment",
+      "section": "components",
+      "kind": "component",
+      "hash": "aeac0376ef00c9bb"
+    },
+    {
+      "url": "https://atlassian.design/components/comment/usage",
+      "path": "/components/comment/usage",
+      "title": "Comment",
+      "section": "components",
+      "kind": "component",
+      "hash": "c53628aec121623e"
+    },
+    {
+      "url": "https://atlassian.design/components/css-reset/changelog",
+      "path": "/components/css-reset/changelog",
+      "title": "CSS reset",
+      "section": "components",
+      "kind": "component",
+      "hash": "bae98a9dc432858d"
+    },
+    {
+      "url": "https://atlassian.design/components/css-reset/code",
+      "path": "/components/css-reset/code",
+      "title": "CSS reset",
+      "section": "components",
+      "kind": "component",
+      "hash": "eb8130472b37007c"
+    },
+    {
+      "url": "https://atlassian.design/components/css-reset/examples",
+      "path": "/components/css-reset/examples",
+      "title": "CSS reset",
+      "section": "components",
+      "kind": "component",
+      "hash": "a7dac968111805d6"
+    },
+    {
+      "url": "https://atlassian.design/components/css/changelog",
+      "path": "/components/css/changelog",
+      "title": "CSS",
+      "section": "components",
+      "kind": "component",
+      "hash": "eb6810d209648db1"
+    },
+    {
+      "url": "https://atlassian.design/components/css/migration",
+      "path": "/components/css/migration",
+      "title": "CSS",
+      "section": "components",
+      "kind": "component",
+      "hash": "a536942471f0837f"
+    },
+    {
+      "url": "https://atlassian.design/components/css/overview",
+      "path": "/components/css/overview",
+      "title": "CSS",
+      "section": "components",
+      "kind": "component",
+      "hash": "689bd9f62701f002"
+    },
+    {
+      "url": "https://atlassian.design/components/date-label/changelog",
+      "path": "/components/date-label/changelog",
+      "title": "Date label",
+      "section": "components",
+      "kind": "component",
+      "hash": "d1d62e6f59ad7d7b"
+    },
+    {
+      "url": "https://atlassian.design/components/date-label/code",
+      "path": "/components/date-label/code",
+      "title": "Date label",
+      "section": "components",
+      "kind": "component",
+      "hash": "c867e20567184b8d"
+    },
+    {
+      "url": "https://atlassian.design/components/date-label/examples",
+      "path": "/components/date-label/examples",
+      "title": "Date label",
+      "section": "components",
+      "kind": "component",
+      "hash": "f7882295476f61e6"
+    },
+    {
+      "url": "https://atlassian.design/components/date-label/usage",
+      "path": "/components/date-label/usage",
+      "title": "Date label",
+      "section": "components",
+      "kind": "component",
+      "hash": "ec3d2aade2a63055"
+    },
+    {
+      "url": "https://atlassian.design/components/datetime-picker/changelog",
+      "path": "/components/datetime-picker/changelog",
+      "title": "Date time picker",
+      "section": "components",
+      "kind": "component",
+      "hash": "19bc38dd2d3cd741"
+    },
+    {
+      "url": "https://atlassian.design/components/datetime-picker/code",
+      "path": "/components/datetime-picker/code",
+      "title": "Date time picker",
+      "section": "components",
+      "kind": "component",
+      "hash": "2c8dc7bc6e43fafd"
+    },
+    {
+      "url": "https://atlassian.design/components/datetime-picker/examples",
+      "path": "/components/datetime-picker/examples",
+      "title": "Date time picker",
+      "section": "components",
+      "kind": "component",
+      "hash": "2a3ee765b4ea77ca"
+    },
+    {
+      "url": "https://atlassian.design/components/datetime-picker/usage",
+      "path": "/components/datetime-picker/usage",
+      "title": "Date time picker",
+      "section": "components",
+      "kind": "component",
+      "hash": "3037754f97f11805"
+    },
+    {
+      "url": "https://atlassian.design/components/drawer/changelog",
+      "path": "/components/drawer/changelog",
+      "title": "Drawer",
+      "section": "components",
+      "kind": "component",
+      "hash": "4217fcca6eaa347f"
+    },
+    {
+      "url": "https://atlassian.design/components/drawer/code",
+      "path": "/components/drawer/code",
+      "title": "Drawer",
+      "section": "components",
+      "kind": "component",
+      "hash": "07b66274ea8af49f"
+    },
+    {
+      "url": "https://atlassian.design/components/drawer/examples",
+      "path": "/components/drawer/examples",
+      "title": "Drawer",
+      "section": "components",
+      "kind": "component",
+      "hash": "6a90782df96a23c7"
+    },
+    {
+      "url": "https://atlassian.design/components/drawer/migration-guide",
+      "path": "/components/drawer/migration-guide",
+      "title": "Drawer",
+      "section": "components",
+      "kind": "component",
+      "hash": "f767315456c4a8c2"
+    },
+    {
+      "url": "https://atlassian.design/components/drawer/usage",
+      "path": "/components/drawer/usage",
+      "title": "Drawer",
+      "section": "components",
+      "kind": "component",
+      "hash": "599b655d739fb509"
+    },
+    {
+      "url": "https://atlassian.design/components/dropdown-menu/changelog",
+      "path": "/components/dropdown-menu/changelog",
+      "title": "Dropdown menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "2a323b3ae7a0f50b"
+    },
+    {
+      "url": "https://atlassian.design/components/dropdown-menu/code",
+      "path": "/components/dropdown-menu/code",
+      "title": "Dropdown menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "1fab99fadca7d507"
+    },
+    {
+      "url": "https://atlassian.design/components/dropdown-menu/examples",
+      "path": "/components/dropdown-menu/examples",
+      "title": "Dropdown menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "affd5ca11e672238"
+    },
+    {
+      "url": "https://atlassian.design/components/dropdown-menu/usage",
+      "path": "/components/dropdown-menu/usage",
+      "title": "Dropdown menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "564d1b8e187b888e"
+    },
+    {
+      "url": "https://atlassian.design/components/dynamic-table/changelog",
+      "path": "/components/dynamic-table/changelog",
+      "title": "Dynamic table",
+      "section": "components",
+      "kind": "component",
+      "hash": "5b2ca56cd7cc0212"
+    },
+    {
+      "url": "https://atlassian.design/components/dynamic-table/code",
+      "path": "/components/dynamic-table/code",
+      "title": "Dynamic table",
+      "section": "components",
+      "kind": "component",
+      "hash": "f5cfa4028782068c"
+    },
+    {
+      "url": "https://atlassian.design/components/dynamic-table/examples",
+      "path": "/components/dynamic-table/examples",
+      "title": "Dynamic table",
+      "section": "components",
+      "kind": "component",
+      "hash": "386823dbf3f356c0"
+    },
+    {
+      "url": "https://atlassian.design/components/dynamic-table/usage",
+      "path": "/components/dynamic-table/usage",
+      "title": "Dynamic table",
+      "section": "components",
+      "kind": "component",
+      "hash": "e21e74365a7ec3d5"
+    },
+    {
+      "url": "https://atlassian.design/components/empty-state/changelog",
+      "path": "/components/empty-state/changelog",
+      "title": "Empty state",
+      "section": "components",
+      "kind": "component",
+      "hash": "7772992bc11dfde2"
+    },
+    {
+      "url": "https://atlassian.design/components/empty-state/code",
+      "path": "/components/empty-state/code",
+      "title": "Empty state",
+      "section": "components",
+      "kind": "component",
+      "hash": "73c456c3961508ee"
+    },
+    {
+      "url": "https://atlassian.design/components/empty-state/examples",
+      "path": "/components/empty-state/examples",
+      "title": "Empty state",
+      "section": "components",
+      "kind": "component",
+      "hash": "21ab65c6eb25620b"
+    },
+    {
+      "url": "https://atlassian.design/components/empty-state/usage",
+      "path": "/components/empty-state/usage",
+      "title": "Empty state",
+      "section": "components",
+      "kind": "component",
+      "hash": "5e9f6f9acd956551"
+    },
+    {
+      "url": "https://atlassian.design/components/entry-points/about",
+      "path": "/components/entry-points/about",
+      "title": "Entry Points",
+      "section": "components",
+      "kind": "component",
+      "hash": "604821b45ab8e206"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/changelog",
+      "path": "/components/eslint-plugin-design-system/changelog",
+      "title": "ESLint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "b964b32088fc9dd6"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/code",
+      "path": "/components/eslint-plugin-design-system/code",
+      "title": "ESLint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "1238d16c45e7e9d4"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/usage",
+      "path": "/components/eslint-plugin-design-system/usage",
+      "title": "ESLint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "306bcd2046b62652"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-ui-styling-standard/changelog",
+      "path": "/components/eslint-plugin-ui-styling-standard/changelog",
+      "title": "UI Styling Standard",
+      "section": "components",
+      "kind": "component",
+      "hash": "15ec6f04df6339e2"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-ui-styling-standard/code",
+      "path": "/components/eslint-plugin-ui-styling-standard/code",
+      "title": "UI Styling Standard",
+      "section": "components",
+      "kind": "component",
+      "hash": "53820b457399206e"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-ui-styling-standard/migration-guide",
+      "path": "/components/eslint-plugin-ui-styling-standard/migration-guide",
+      "title": "UI Styling Standard",
+      "section": "components",
+      "kind": "component",
+      "hash": "f44c4e5dcd81bd87"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-ui-styling-standard/overview",
+      "path": "/components/eslint-plugin-ui-styling-standard/overview",
+      "title": "UI Styling Standard",
+      "section": "components",
+      "kind": "component",
+      "hash": "bbbde882804e6ab9"
+    },
+    {
+      "url": "https://atlassian.design/components/flag/changelog",
+      "path": "/components/flag/changelog",
+      "title": "Flag",
+      "section": "components",
+      "kind": "component",
+      "hash": "c044df37323f7b59"
+    },
+    {
+      "url": "https://atlassian.design/components/flag/code",
+      "path": "/components/flag/code",
+      "title": "Flag",
+      "section": "components",
+      "kind": "component",
+      "hash": "79e45f2984fc9c3b"
+    },
+    {
+      "url": "https://atlassian.design/components/flag/examples",
+      "path": "/components/flag/examples",
+      "title": "Flag",
+      "section": "components",
+      "kind": "component",
+      "hash": "2cff7ab8ae9068f1"
+    },
+    {
+      "url": "https://atlassian.design/components/flag/usage",
+      "path": "/components/flag/usage",
+      "title": "Flag",
+      "section": "components",
+      "kind": "component",
+      "hash": "6dbd5538dd12508d"
+    },
+    {
+      "url": "https://atlassian.design/components/focus-ring/changelog",
+      "path": "/components/focus-ring/changelog",
+      "title": "Focus ring",
+      "section": "components",
+      "kind": "component",
+      "hash": "2819cb54ce025d7c"
+    },
+    {
+      "url": "https://atlassian.design/components/focus-ring/code",
+      "path": "/components/focus-ring/code",
+      "title": "Focus ring",
+      "section": "components",
+      "kind": "component",
+      "hash": "e0a9f72f253d00b8"
+    },
+    {
+      "url": "https://atlassian.design/components/focus-ring/examples",
+      "path": "/components/focus-ring/examples",
+      "title": "Focus ring",
+      "section": "components",
+      "kind": "component",
+      "hash": "d9901d52b314dd53"
+    },
+    {
+      "url": "https://atlassian.design/components/focus-ring/usage",
+      "path": "/components/focus-ring/usage",
+      "title": "Focus ring",
+      "section": "components",
+      "kind": "component",
+      "hash": "bd1c168e68cda74e"
+    },
+    {
+      "url": "https://atlassian.design/components/form/changelog",
+      "path": "/components/form/changelog",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "hash": "a31c799a6229bb44"
+    },
+    {
+      "url": "https://atlassian.design/components/form/code",
+      "path": "/components/form/code",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "hash": "03939243690da7a0"
+    },
+    {
+      "url": "https://atlassian.design/components/form/examples",
+      "path": "/components/form/examples",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "hash": "f5dba8625b7b4440"
+    },
+    {
+      "url": "https://atlassian.design/components/form/usage",
+      "path": "/components/form/usage",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "hash": "7281196d2b20d1ed"
+    },
+    {
+      "url": "https://atlassian.design/components/grid/changelog",
+      "path": "/components/grid/changelog",
+      "title": "Layout grid",
+      "section": "components",
+      "kind": "component",
+      "hash": "c23658dd3198b373"
+    },
+    {
+      "url": "https://atlassian.design/components/grid/code",
+      "path": "/components/grid/code",
+      "title": "Layout grid",
+      "section": "components",
+      "kind": "component",
+      "hash": "a1d10cfe513b7de0"
+    },
+    {
+      "url": "https://atlassian.design/components/grid/examples",
+      "path": "/components/grid/examples",
+      "title": "Layout grid",
+      "section": "components",
+      "kind": "component",
+      "hash": "3707ca2f36b9e265"
+    },
+    {
+      "url": "https://atlassian.design/components/grid/usage",
+      "path": "/components/grid/usage",
+      "title": "Layout grid",
+      "section": "components",
+      "kind": "component",
+      "hash": "3ea973a9f9c75c88"
+    },
+    {
+      "url": "https://atlassian.design/components/heading/changelog",
+      "path": "/components/heading/changelog",
+      "title": "Heading",
+      "section": "components",
+      "kind": "component",
+      "hash": "44be965bc0cd3717"
+    },
+    {
+      "url": "https://atlassian.design/components/heading/code",
+      "path": "/components/heading/code",
+      "title": "Heading",
+      "section": "components",
+      "kind": "component",
+      "hash": "f1a2342992c2586f"
+    },
+    {
+      "url": "https://atlassian.design/components/heading/examples",
+      "path": "/components/heading/examples",
+      "title": "Heading",
+      "section": "components",
+      "kind": "component",
+      "hash": "ecd8f880d60913d9"
+    },
+    {
+      "url": "https://atlassian.design/components/heading/migration-to-size-prop",
+      "path": "/components/heading/migration-to-size-prop",
+      "title": "Heading",
+      "section": "components",
+      "kind": "component",
+      "hash": "0a655f1d9921d3df"
+    },
+    {
+      "url": "https://atlassian.design/components/heading/usage",
+      "path": "/components/heading/usage",
+      "title": "Heading",
+      "section": "components",
+      "kind": "component",
+      "hash": "36f9703211d79ad6"
+    },
+    {
+      "url": "https://atlassian.design/components/icon/changelog",
+      "path": "/components/icon/changelog",
+      "title": "Icon",
+      "section": "components",
+      "kind": "component",
+      "hash": "d6adc4e191ecac5c"
+    },
+    {
+      "url": "https://atlassian.design/components/icon/code",
+      "path": "/components/icon/code",
+      "title": "Icon",
+      "section": "components",
+      "kind": "component",
+      "hash": "d8c56196632f127f"
+    },
+    {
+      "url": "https://atlassian.design/components/icon/examples",
+      "path": "/components/icon/examples",
+      "title": "Icon",
+      "section": "components",
+      "kind": "component",
+      "hash": "3c34473a835bb050"
+    },
+    {
+      "url": "https://atlassian.design/components/icon/icon-explorer",
+      "path": "/components/icon/icon-explorer",
+      "title": "Icon",
+      "section": "components",
+      "kind": "component",
+      "hash": "684dd573b7fb41c1"
+    },
+    {
+      "url": "https://atlassian.design/components/icon/usage",
+      "path": "/components/icon/usage",
+      "title": "Icon",
+      "section": "components",
+      "kind": "component",
+      "hash": "4b560781a06c5a91"
+    },
+    {
+      "url": "https://atlassian.design/components/image/changelog",
+      "path": "/components/image/changelog",
+      "title": "Image",
+      "section": "components",
+      "kind": "component",
+      "hash": "f6d81656124b574c"
+    },
+    {
+      "url": "https://atlassian.design/components/image/code",
+      "path": "/components/image/code",
+      "title": "Image",
+      "section": "components",
+      "kind": "component",
+      "hash": "2e2add59f885d66f"
+    },
+    {
+      "url": "https://atlassian.design/components/image/examples",
+      "path": "/components/image/examples",
+      "title": "Image",
+      "section": "components",
+      "kind": "component",
+      "hash": "ccdcb12119978e4f"
+    },
+    {
+      "url": "https://atlassian.design/components/image/usage",
+      "path": "/components/image/usage",
+      "title": "Image",
+      "section": "components",
+      "kind": "component",
+      "hash": "c8272d25ada92325"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-dialog/changelog",
+      "path": "/components/inline-dialog/changelog",
+      "title": "Inline dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "cedd68714de8820e"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-dialog/code",
+      "path": "/components/inline-dialog/code",
+      "title": "Inline dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "ba156cffc445f73c"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-dialog/examples",
+      "path": "/components/inline-dialog/examples",
+      "title": "Inline dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "16906809213a80e3"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-dialog/usage",
+      "path": "/components/inline-dialog/usage",
+      "title": "Inline dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "db37acbaf92f768a"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-edit/changelog",
+      "path": "/components/inline-edit/changelog",
+      "title": "Inline edit",
+      "section": "components",
+      "kind": "component",
+      "hash": "592c28278f257ed3"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-edit/code",
+      "path": "/components/inline-edit/code",
+      "title": "Inline edit",
+      "section": "components",
+      "kind": "component",
+      "hash": "17800aad716219de"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-edit/examples",
+      "path": "/components/inline-edit/examples",
+      "title": "Inline edit",
+      "section": "components",
+      "kind": "component",
+      "hash": "83c5628e5fb528b3"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-edit/upgrade-guide",
+      "path": "/components/inline-edit/upgrade-guide",
+      "title": "Inline edit",
+      "section": "components",
+      "kind": "component",
+      "hash": "6729e90427bd77c3"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-edit/usage",
+      "path": "/components/inline-edit/usage",
+      "title": "Inline edit",
+      "section": "components",
+      "kind": "component",
+      "hash": "725a84671f80d9bf"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-message/changelog",
+      "path": "/components/inline-message/changelog",
+      "title": "Inline message",
+      "section": "components",
+      "kind": "component",
+      "hash": "99cc0b6f32a2de9f"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-message/code",
+      "path": "/components/inline-message/code",
+      "title": "Inline message",
+      "section": "components",
+      "kind": "component",
+      "hash": "e1a4a2ab1a08a435"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-message/examples",
+      "path": "/components/inline-message/examples",
+      "title": "Inline message",
+      "section": "components",
+      "kind": "component",
+      "hash": "56f6e030fdaa8460"
+    },
+    {
+      "url": "https://atlassian.design/components/inline-message/usage",
+      "path": "/components/inline-message/usage",
+      "title": "Inline message",
+      "section": "components",
+      "kind": "component",
+      "hash": "16cacc9cbe729030"
+    },
+    {
+      "url": "https://atlassian.design/components/link/changelog",
+      "path": "/components/link/changelog",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "hash": "14c0b797a5693b6f"
+    },
+    {
+      "url": "https://atlassian.design/components/link/code",
+      "path": "/components/link/code",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "hash": "51665e62a0df7010"
+    },
+    {
+      "url": "https://atlassian.design/components/link/examples",
+      "path": "/components/link/examples",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "hash": "cf5e615489eeca19"
+    },
+    {
+      "url": "https://atlassian.design/components/link/migration-guide",
+      "path": "/components/link/migration-guide",
+      "title": "Migration guide",
+      "section": "components",
+      "kind": "component",
+      "hash": "2447dff597dc30d5"
+    },
+    {
+      "url": "https://atlassian.design/components/link/usage",
+      "path": "/components/link/usage",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "hash": "b4d408470a6d21b4"
+    },
+    {
+      "url": "https://atlassian.design/components/logo/changelog",
+      "path": "/components/logo/changelog",
+      "title": "Logo",
+      "section": "components",
+      "kind": "component",
+      "hash": "1fd70906960d3d23"
+    },
+    {
+      "url": "https://atlassian.design/components/logo/code",
+      "path": "/components/logo/code",
+      "title": "Logo",
+      "section": "components",
+      "kind": "component",
+      "hash": "e72297ed6e47648a"
+    },
+    {
+      "url": "https://atlassian.design/components/logo/examples",
+      "path": "/components/logo/examples",
+      "title": "Logo",
+      "section": "components",
+      "kind": "component",
+      "hash": "a2ada06812767b4d"
+    },
+    {
+      "url": "https://atlassian.design/components/logo/usage",
+      "path": "/components/logo/usage",
+      "title": "Logo",
+      "section": "components",
+      "kind": "component",
+      "hash": "449873285665e31a"
+    },
+    {
+      "url": "https://atlassian.design/components/lozenge/changelog",
+      "path": "/components/lozenge/changelog",
+      "title": "Lozenge",
+      "section": "components",
+      "kind": "component",
+      "hash": "997e30c6750751c5"
+    },
+    {
+      "url": "https://atlassian.design/components/lozenge/code",
+      "path": "/components/lozenge/code",
+      "title": "Lozenge",
+      "section": "components",
+      "kind": "component",
+      "hash": "6184108081833c1a"
+    },
+    {
+      "url": "https://atlassian.design/components/lozenge/examples",
+      "path": "/components/lozenge/examples",
+      "title": "Lozenge",
+      "section": "components",
+      "kind": "component",
+      "hash": "75d89bc6afc76dda"
+    },
+    {
+      "url": "https://atlassian.design/components/lozenge/usage",
+      "path": "/components/lozenge/usage",
+      "title": "Lozenge",
+      "section": "components",
+      "kind": "component",
+      "hash": "4f5f83055295048b"
+    },
+    {
+      "url": "https://atlassian.design/components/menu/changelog",
+      "path": "/components/menu/changelog",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "d3cf0994fa03e4ef"
+    },
+    {
+      "url": "https://atlassian.design/components/menu/code",
+      "path": "/components/menu/code",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "716b70b2751fa8d7"
+    },
+    {
+      "url": "https://atlassian.design/components/menu/examples",
+      "path": "/components/menu/examples",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "66a8055fb8ee8127"
+    },
+    {
+      "url": "https://atlassian.design/components/menu/usage",
+      "path": "/components/menu/usage",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "hash": "cfbe53e12076a846"
+    },
+    {
+      "url": "https://atlassian.design/components/modal-dialog/changelog",
+      "path": "/components/modal-dialog/changelog",
+      "title": "Modal dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "4a981afdb6ca8c87"
+    },
+    {
+      "url": "https://atlassian.design/components/modal-dialog/code",
+      "path": "/components/modal-dialog/code",
+      "title": "Modal dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "00ca076f0f79a457"
+    },
+    {
+      "url": "https://atlassian.design/components/modal-dialog/examples",
+      "path": "/components/modal-dialog/examples",
+      "title": "Modal dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "9178c41e46c8389c"
+    },
+    {
+      "url": "https://atlassian.design/components/modal-dialog/usage",
+      "path": "/components/modal-dialog/usage",
+      "title": "Modal dialog",
+      "section": "components",
+      "kind": "component",
+      "hash": "288831207de42d80"
+    },
+    {
+      "url": "https://atlassian.design/components/motion/about",
+      "path": "/components/motion/about",
+      "title": "Motion",
+      "section": "components",
+      "kind": "component",
+      "hash": "cdfe76764f6b252b"
+    },
+    {
+      "url": "https://atlassian.design/components/motion/changelog",
+      "path": "/components/motion/changelog",
+      "title": "Motion",
+      "section": "components",
+      "kind": "component",
+      "hash": "ae0b8492c774b9b8"
+    },
+    {
+      "url": "https://atlassian.design/components/motion/code",
+      "path": "/components/motion/code",
+      "title": "Motion",
+      "section": "components",
+      "kind": "component",
+      "hash": "65dfa888806adbf5"
+    },
+    {
+      "url": "https://atlassian.design/components/navigation-system/changelog",
+      "path": "/components/navigation-system/changelog",
+      "title": "Navigation system",
+      "section": "components",
+      "kind": "component",
+      "hash": "54229989ec4abe73"
+    },
+    {
+      "url": "https://atlassian.design/components/navigation-system/code",
+      "path": "/components/navigation-system/code",
+      "title": "Navigation system",
+      "section": "components",
+      "kind": "component",
+      "hash": "6c41d5b8ecd02690"
+    },
+    {
+      "url": "https://atlassian.design/components/navigation-system/examples",
+      "path": "/components/navigation-system/examples",
+      "title": "Navigation system",
+      "section": "components",
+      "kind": "component",
+      "hash": "0f01120296346320"
+    },
+    {
+      "url": "https://atlassian.design/components/navigation-system/migration-guide",
+      "path": "/components/navigation-system/migration-guide",
+      "title": "Migration guide",
+      "section": "components",
+      "kind": "component",
+      "hash": "9fa2b6181c162bf7"
+    },
+    {
+      "url": "https://atlassian.design/components/object/changelog",
+      "path": "/components/object/changelog",
+      "title": "Object",
+      "section": "components",
+      "kind": "component",
+      "hash": "bc9c1fdc4ae0e353"
+    },
+    {
+      "url": "https://atlassian.design/components/object/code",
+      "path": "/components/object/code",
+      "title": "Object",
+      "section": "components",
+      "kind": "component",
+      "hash": "3db176c0911cecb4"
+    },
+    {
+      "url": "https://atlassian.design/components/object/examples",
+      "path": "/components/object/examples",
+      "title": "Object",
+      "section": "components",
+      "kind": "component",
+      "hash": "64f8d8f0bc73ae84"
+    },
+    {
+      "url": "https://atlassian.design/components/object/object-explorer",
+      "path": "/components/object/object-explorer",
+      "title": "Object",
+      "section": "components",
+      "kind": "component",
+      "hash": "2ed960fbd9c0a78e"
+    },
+    {
+      "url": "https://atlassian.design/components/object/usage",
+      "path": "/components/object/usage",
+      "title": "Object",
+      "section": "components",
+      "kind": "component",
+      "hash": "f771c103c80ea45a"
+    },
+    {
+      "url": "https://atlassian.design/components/onboarding/changelog",
+      "path": "/components/onboarding/changelog",
+      "title": "Onboarding (spotlight)",
+      "section": "components",
+      "kind": "component",
+      "hash": "d0822d0cdb5aa931"
+    },
+    {
+      "url": "https://atlassian.design/components/onboarding/code",
+      "path": "/components/onboarding/code",
+      "title": "Onboarding (spotlight)",
+      "section": "components",
+      "kind": "component",
+      "hash": "71a54e856b641848"
+    },
+    {
+      "url": "https://atlassian.design/components/onboarding/examples",
+      "path": "/components/onboarding/examples",
+      "title": "Onboarding (spotlight)",
+      "section": "components",
+      "kind": "component",
+      "hash": "df79e47756877481"
+    },
+    {
+      "url": "https://atlassian.design/components/onboarding/usage",
+      "path": "/components/onboarding/usage",
+      "title": "Onboarding (spotlight)",
+      "section": "components",
+      "kind": "component",
+      "hash": "4defb02ebd2364ec"
+    },
+    {
+      "url": "https://atlassian.design/components/page-header/changelog",
+      "path": "/components/page-header/changelog",
+      "title": "Page header",
+      "section": "components",
+      "kind": "component",
+      "hash": "fc050ab5890aebcf"
+    },
+    {
+      "url": "https://atlassian.design/components/page-header/code",
+      "path": "/components/page-header/code",
+      "title": "Page header",
+      "section": "components",
+      "kind": "component",
+      "hash": "19cad1c93a34ec85"
+    },
+    {
+      "url": "https://atlassian.design/components/page-header/examples",
+      "path": "/components/page-header/examples",
+      "title": "Page header",
+      "section": "components",
+      "kind": "component",
+      "hash": "97237e9a99f1e3cf"
+    },
+    {
+      "url": "https://atlassian.design/components/page-header/usage",
+      "path": "/components/page-header/usage",
+      "title": "Page header",
+      "section": "components",
+      "kind": "component",
+      "hash": "e6def188bd11d3c3"
+    },
+    {
+      "url": "https://atlassian.design/components/page-layout/changelog",
+      "path": "/components/page-layout/changelog",
+      "title": "Page layout",
+      "section": "components",
+      "kind": "component",
+      "hash": "66aa4f3df80ec591"
+    },
+    {
+      "url": "https://atlassian.design/components/page-layout/code",
+      "path": "/components/page-layout/code",
+      "title": "Page layout",
+      "section": "components",
+      "kind": "component",
+      "hash": "86884e870a1c34e5"
+    },
+    {
+      "url": "https://atlassian.design/components/page-layout/examples",
+      "path": "/components/page-layout/examples",
+      "title": "Page layout",
+      "section": "components",
+      "kind": "component",
+      "hash": "e02ed1f109aa8231"
+    },
+    {
+      "url": "https://atlassian.design/components/page-layout/usage",
+      "path": "/components/page-layout/usage",
+      "title": "Page layout",
+      "section": "components",
+      "kind": "component",
+      "hash": "17aff27b3bce775a"
+    },
+    {
+      "url": "https://atlassian.design/components/page/changelog",
+      "path": "/components/page/changelog",
+      "title": "Page",
+      "section": "components",
+      "kind": "component",
+      "hash": "55580b50e738946c"
+    },
+    {
+      "url": "https://atlassian.design/components/page/code",
+      "path": "/components/page/code",
+      "title": "Page",
+      "section": "components",
+      "kind": "component",
+      "hash": "0934b04ce7928915"
+    },
+    {
+      "url": "https://atlassian.design/components/page/examples",
+      "path": "/components/page/examples",
+      "title": "Page",
+      "section": "components",
+      "kind": "component",
+      "hash": "efa80cf615c46067"
+    },
+    {
+      "url": "https://atlassian.design/components/pagination/changelog",
+      "path": "/components/pagination/changelog",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "hash": "666c4ecfcbef3cf6"
+    },
+    {
+      "url": "https://atlassian.design/components/pagination/code",
+      "path": "/components/pagination/code",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "hash": "f80de536d0a548c2"
+    },
+    {
+      "url": "https://atlassian.design/components/pagination/examples",
+      "path": "/components/pagination/examples",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "hash": "8419fa9903858675"
+    },
+    {
+      "url": "https://atlassian.design/components/pagination/usage",
+      "path": "/components/pagination/usage",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "hash": "ba845ba326c86f16"
+    },
+    {
+      "url": "https://atlassian.design/components/panel/changelog",
+      "path": "/components/panel/changelog",
+      "title": "Panel",
+      "section": "components",
+      "kind": "component",
+      "hash": "2b3f4d440bacc7e3"
+    },
+    {
+      "url": "https://atlassian.design/components/panel/code",
+      "path": "/components/panel/code",
+      "title": "Panel",
+      "section": "components",
+      "kind": "component",
+      "hash": "722cb54e72d5e3b7"
+    },
+    {
+      "url": "https://atlassian.design/components/panel/examples",
+      "path": "/components/panel/examples",
+      "title": "Panel",
+      "section": "components",
+      "kind": "component",
+      "hash": "6eea6a8875b2d43d"
+    },
+    {
+      "url": "https://atlassian.design/components/panel/usage",
+      "path": "/components/panel/usage",
+      "title": "Panel",
+      "section": "components",
+      "kind": "component",
+      "hash": "04146e2a36153c12"
+    },
+    {
+      "url": "https://atlassian.design/components/popper/changelog",
+      "path": "/components/popper/changelog",
+      "title": "Popper",
+      "section": "components",
+      "kind": "component",
+      "hash": "418a4337b2a72713"
+    },
+    {
+      "url": "https://atlassian.design/components/popper/code",
+      "path": "/components/popper/code",
+      "title": "Popper",
+      "section": "components",
+      "kind": "component",
+      "hash": "652ed3f0effb4dbb"
+    },
+    {
+      "url": "https://atlassian.design/components/popper/examples",
+      "path": "/components/popper/examples",
+      "title": "Popper",
+      "section": "components",
+      "kind": "component",
+      "hash": "95b3a2a08887f208"
+    },
+    {
+      "url": "https://atlassian.design/components/popper/usage",
+      "path": "/components/popper/usage",
+      "title": "Popper",
+      "section": "components",
+      "kind": "component",
+      "hash": "ebd310f3109a75c4"
+    },
+    {
+      "url": "https://atlassian.design/components/popup/changelog",
+      "path": "/components/popup/changelog",
+      "title": "Popup",
+      "section": "components",
+      "kind": "component",
+      "hash": "d3bfe6978edf1c54"
+    },
+    {
+      "url": "https://atlassian.design/components/popup/code",
+      "path": "/components/popup/code",
+      "title": "Popup",
+      "section": "components",
+      "kind": "component",
+      "hash": "35920e2e18ded76d"
+    },
+    {
+      "url": "https://atlassian.design/components/popup/examples",
+      "path": "/components/popup/examples",
+      "title": "Popup",
+      "section": "components",
+      "kind": "component",
+      "hash": "739b0de110f71e75"
+    },
+    {
+      "url": "https://atlassian.design/components/popup/usage",
+      "path": "/components/popup/usage",
+      "title": "Popup",
+      "section": "components",
+      "kind": "component",
+      "hash": "9abc860270be5d36"
+    },
+    {
+      "url": "https://atlassian.design/components/portal/changelog",
+      "path": "/components/portal/changelog",
+      "title": "Portal",
+      "section": "components",
+      "kind": "component",
+      "hash": "6fc97ad56743eeac"
+    },
+    {
+      "url": "https://atlassian.design/components/portal/code",
+      "path": "/components/portal/code",
+      "title": "Portal",
+      "section": "components",
+      "kind": "component",
+      "hash": "fbdb83e16250cf55"
+    },
+    {
+      "url": "https://atlassian.design/components/portal/examples",
+      "path": "/components/portal/examples",
+      "title": "Portal",
+      "section": "components",
+      "kind": "component",
+      "hash": "a1da814a37f86212"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/about",
+      "path": "/components/pragmatic-drag-and-drop/about",
+      "title": "Pragmatic drag and drop",
+      "section": "components",
+      "kind": "component",
+      "hash": "3df05d2ac6efd525"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/accessibility-guidelines",
+      "path": "/components/pragmatic-drag-and-drop/accessibility-guidelines",
+      "title": "Accessibility guidelines",
+      "section": "components",
+      "kind": "component",
+      "hash": "1f6a248ee64029eb"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/comparison",
+      "path": "/components/pragmatic-drag-and-drop/comparison",
+      "title": "Pragmatic drag and drop",
+      "section": "components",
+      "kind": "component",
+      "hash": "6703a21c3b75591a"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/core-package",
+      "path": "/components/pragmatic-drag-and-drop/core-package",
+      "title": "Pragmatic drag and drop",
+      "section": "components",
+      "kind": "component",
+      "hash": "114c9f3dfc856610"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/design-guidelines",
+      "path": "/components/pragmatic-drag-and-drop/design-guidelines",
+      "title": "Design guidelines",
+      "section": "components",
+      "kind": "component",
+      "hash": "4255fc99ddf7e20b"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/examples",
+      "path": "/components/pragmatic-drag-and-drop/examples",
+      "title": "Examples",
+      "section": "components",
+      "kind": "component",
+      "hash": "6a212539f3bb9a44"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/optional-packages",
+      "path": "/components/pragmatic-drag-and-drop/optional-packages",
+      "title": "Packages",
+      "section": "components",
+      "kind": "component",
+      "hash": "b11b8b683b22c501"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/tutorial",
+      "path": "/components/pragmatic-drag-and-drop/tutorial",
+      "title": "Tutorial",
+      "section": "components",
+      "kind": "component",
+      "hash": "bc60f58b95ac55ee"
+    },
+    {
+      "url": "https://atlassian.design/components/pragmatic-drag-and-drop/web-platform-design-constraints",
+      "path": "/components/pragmatic-drag-and-drop/web-platform-design-constraints",
+      "title": "Web platform design constraints",
+      "section": "components",
+      "kind": "component",
+      "hash": "3fc65b0c58c5faf1"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-bar/changelog",
+      "path": "/components/progress-bar/changelog",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "hash": "afe8395af930ade8"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-bar/code",
+      "path": "/components/progress-bar/code",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "hash": "194e3059900f8520"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-bar/examples",
+      "path": "/components/progress-bar/examples",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "hash": "fdc86fefe2ad6e83"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-bar/usage",
+      "path": "/components/progress-bar/usage",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "hash": "90e84b155215e70f"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-indicator/changelog",
+      "path": "/components/progress-indicator/changelog",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "hash": "e735cc7cd8a2f2e8"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-indicator/code",
+      "path": "/components/progress-indicator/code",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "hash": "92fb998a7397d5f7"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-indicator/examples",
+      "path": "/components/progress-indicator/examples",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "hash": "a21db50a441c02fa"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-indicator/usage",
+      "path": "/components/progress-indicator/usage",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "hash": "ebde013bd5c6e973"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-tracker/changelog",
+      "path": "/components/progress-tracker/changelog",
+      "title": "Progress tracker",
+      "section": "components",
+      "kind": "component",
+      "hash": "4a6cc217a8eccb35"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-tracker/code",
+      "path": "/components/progress-tracker/code",
+      "title": "Progress tracker",
+      "section": "components",
+      "kind": "component",
+      "hash": "770ac6426a74d7ef"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-tracker/examples",
+      "path": "/components/progress-tracker/examples",
+      "title": "Progress tracker",
+      "section": "components",
+      "kind": "component",
+      "hash": "c3d5895feac42fc6"
+    },
+    {
+      "url": "https://atlassian.design/components/progress-tracker/usage",
+      "path": "/components/progress-tracker/usage",
+      "title": "Progress tracker",
+      "section": "components",
+      "kind": "component",
+      "hash": "2a852854ec8eed43"
+    },
+    {
+      "url": "https://atlassian.design/components/radio/changelog",
+      "path": "/components/radio/changelog",
+      "title": "Radio",
+      "section": "components",
+      "kind": "component",
+      "hash": "2525cb5a7d5f8bfb"
+    },
+    {
+      "url": "https://atlassian.design/components/radio/code",
+      "path": "/components/radio/code",
+      "title": "Radio",
+      "section": "components",
+      "kind": "component",
+      "hash": "3f0085955c9b2f18"
+    },
+    {
+      "url": "https://atlassian.design/components/radio/examples",
+      "path": "/components/radio/examples",
+      "title": "Radio",
+      "section": "components",
+      "kind": "component",
+      "hash": "f049a3776f50c7d3"
+    },
+    {
+      "url": "https://atlassian.design/components/radio/upgrade-guide",
+      "path": "/components/radio/upgrade-guide",
+      "title": "Radio",
+      "section": "components",
+      "kind": "component",
+      "hash": "eae4910430325da4"
+    },
+    {
+      "url": "https://atlassian.design/components/radio/usage",
+      "path": "/components/radio/usage",
+      "title": "Radio",
+      "section": "components",
+      "kind": "component",
+      "hash": "23fd009071ff63a0"
+    },
+    {
+      "url": "https://atlassian.design/components/range/changelog",
+      "path": "/components/range/changelog",
+      "title": "Range",
+      "section": "components",
+      "kind": "component",
+      "hash": "e5d5869ee482ee50"
+    },
+    {
+      "url": "https://atlassian.design/components/range/code",
+      "path": "/components/range/code",
+      "title": "Range",
+      "section": "components",
+      "kind": "component",
+      "hash": "f0853b965af12e7d"
+    },
+    {
+      "url": "https://atlassian.design/components/range/examples",
+      "path": "/components/range/examples",
+      "title": "Range",
+      "section": "components",
+      "kind": "component",
+      "hash": "204f758dd182ed94"
+    },
+    {
+      "url": "https://atlassian.design/components/range/usage",
+      "path": "/components/range/usage",
+      "title": "Range",
+      "section": "components",
+      "kind": "component",
+      "hash": "2c41402a88a47169"
+    },
+    {
+      "url": "https://atlassian.design/components/section-message/changelog",
+      "path": "/components/section-message/changelog",
+      "title": "Section message",
+      "section": "components",
+      "kind": "component",
+      "hash": "0eb20ba901783205"
+    },
+    {
+      "url": "https://atlassian.design/components/section-message/code",
+      "path": "/components/section-message/code",
+      "title": "Section message",
+      "section": "components",
+      "kind": "component",
+      "hash": "916678d40404f74a"
+    },
+    {
+      "url": "https://atlassian.design/components/section-message/examples",
+      "path": "/components/section-message/examples",
+      "title": "Section message",
+      "section": "components",
+      "kind": "component",
+      "hash": "483cb7e264afbc13"
+    },
+    {
+      "url": "https://atlassian.design/components/section-message/usage",
+      "path": "/components/section-message/usage",
+      "title": "Section message",
+      "section": "components",
+      "kind": "component",
+      "hash": "eabc9379b15a5d1c"
+    },
+    {
+      "url": "https://atlassian.design/components/select/changelog",
+      "path": "/components/select/changelog",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "hash": "b355c82d47f4b239"
+    },
+    {
+      "url": "https://atlassian.design/components/select/code",
+      "path": "/components/select/code",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "hash": "4346dfbad6bae01f"
+    },
+    {
+      "url": "https://atlassian.design/components/select/examples",
+      "path": "/components/select/examples",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "hash": "2a6d61080dc655c9"
+    },
+    {
+      "url": "https://atlassian.design/components/select/migration-guide",
+      "path": "/components/select/migration-guide",
+      "title": "Migration guide",
+      "section": "components",
+      "kind": "component",
+      "hash": "0dc61a5b53fa2c0c"
+    },
+    {
+      "url": "https://atlassian.design/components/select/testing",
+      "path": "/components/select/testing",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "hash": "4ef3684cb51c777d"
+    },
+    {
+      "url": "https://atlassian.design/components/select/usage",
+      "path": "/components/select/usage",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "hash": "cb0010150b699d2b"
+    },
+    {
+      "url": "https://atlassian.design/components/side-navigation/changelog",
+      "path": "/components/side-navigation/changelog",
+      "title": "Side navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "082a6c33ac9996fe"
+    },
+    {
+      "url": "https://atlassian.design/components/side-navigation/code",
+      "path": "/components/side-navigation/code",
+      "title": "Side navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "59a1b659aa0b95ef"
+    },
+    {
+      "url": "https://atlassian.design/components/side-navigation/examples",
+      "path": "/components/side-navigation/examples",
+      "title": "Side navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "638ec9188f1d75c5"
+    },
+    {
+      "url": "https://atlassian.design/components/side-navigation/usage",
+      "path": "/components/side-navigation/usage",
+      "title": "Side navigation",
+      "section": "components",
+      "kind": "component",
+      "hash": "80bcc4b7754739e1"
+    },
+    {
+      "url": "https://atlassian.design/components/skeleton/changelog",
+      "path": "/components/skeleton/changelog",
+      "title": "Skeleton",
+      "section": "components",
+      "kind": "component",
+      "hash": "e830a1c300d0cbcf"
+    },
+    {
+      "url": "https://atlassian.design/components/skeleton/code",
+      "path": "/components/skeleton/code",
+      "title": "Skeleton",
+      "section": "components",
+      "kind": "component",
+      "hash": "9b8eefe3557a472a"
+    },
+    {
+      "url": "https://atlassian.design/components/skeleton/examples",
+      "path": "/components/skeleton/examples",
+      "title": "Skeleton",
+      "section": "components",
+      "kind": "component",
+      "hash": "138ab95325cd1bed"
+    },
+    {
+      "url": "https://atlassian.design/components/skeleton/usage",
+      "path": "/components/skeleton/usage",
+      "title": "Skeleton",
+      "section": "components",
+      "kind": "component",
+      "hash": "b0421628d328bd7d"
+    },
+    {
+      "url": "https://atlassian.design/components/spinner/changelog",
+      "path": "/components/spinner/changelog",
+      "title": "Spinner",
+      "section": "components",
+      "kind": "component",
+      "hash": "0a810710c4491980"
+    },
+    {
+      "url": "https://atlassian.design/components/spinner/code",
+      "path": "/components/spinner/code",
+      "title": "Spinner",
+      "section": "components",
+      "kind": "component",
+      "hash": "2201940298c69f9f"
+    },
+    {
+      "url": "https://atlassian.design/components/spinner/examples",
+      "path": "/components/spinner/examples",
+      "title": "Spinner",
+      "section": "components",
+      "kind": "component",
+      "hash": "c0242c3c3ba75e4c"
+    },
+    {
+      "url": "https://atlassian.design/components/spinner/usage",
+      "path": "/components/spinner/usage",
+      "title": "Spinner",
+      "section": "components",
+      "kind": "component",
+      "hash": "95ce7e97a13c6142"
+    },
+    {
+      "url": "https://atlassian.design/components/spotlight/changelog",
+      "path": "/components/spotlight/changelog",
+      "title": "Spotlight",
+      "section": "components",
+      "kind": "component",
+      "hash": "efa109a3c9463271"
+    },
+    {
+      "url": "https://atlassian.design/components/spotlight/code",
+      "path": "/components/spotlight/code",
+      "title": "Spotlight",
+      "section": "components",
+      "kind": "component",
+      "hash": "9d3a6754decec135"
+    },
+    {
+      "url": "https://atlassian.design/components/spotlight/examples",
+      "path": "/components/spotlight/examples",
+      "title": "Spotlight",
+      "section": "components",
+      "kind": "component",
+      "hash": "50ce71010bcc4f86"
+    },
+    {
+      "url": "https://atlassian.design/components/spotlight/usage",
+      "path": "/components/spotlight/usage",
+      "title": "Spotlight",
+      "section": "components",
+      "kind": "component",
+      "hash": "bbc39b7aa0b61b61"
+    },
+    {
+      "url": "https://atlassian.design/components/storybook-addon-design-system/changelog",
+      "path": "/components/storybook-addon-design-system/changelog",
+      "title": "Storybook addon",
+      "section": "components",
+      "kind": "component",
+      "hash": "3af17866c0b47d0c"
+    },
+    {
+      "url": "https://atlassian.design/components/storybook-addon-design-system/code",
+      "path": "/components/storybook-addon-design-system/code",
+      "title": "Storybook addon",
+      "section": "components",
+      "kind": "component",
+      "hash": "9b05a6328a9e79b5"
+    },
+    {
+      "url": "https://atlassian.design/components/storybook-addon-design-system/usage",
+      "path": "/components/storybook-addon-design-system/usage",
+      "title": "Storybook addon",
+      "section": "components",
+      "kind": "component",
+      "hash": "26adbb65fa3167aa"
+    },
+    {
+      "url": "https://atlassian.design/components/stylelint-design-system/changelog",
+      "path": "/components/stylelint-design-system/changelog",
+      "title": "Stylelint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "5938099527da8f1c"
+    },
+    {
+      "url": "https://atlassian.design/components/stylelint-design-system/code",
+      "path": "/components/stylelint-design-system/code",
+      "title": "Stylelint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "ab7ca9b4523c5eac"
+    },
+    {
+      "url": "https://atlassian.design/components/stylelint-design-system/configuration-and-setup",
+      "path": "/components/stylelint-design-system/configuration-and-setup",
+      "title": "Stylelint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "9a062423f618413a"
+    },
+    {
+      "url": "https://atlassian.design/components/stylelint-design-system/usage",
+      "path": "/components/stylelint-design-system/usage",
+      "title": "Stylelint plugin",
+      "section": "components",
+      "kind": "component",
+      "hash": "163fe3f35f624de2"
+    },
+    {
+      "url": "https://atlassian.design/components/table-tree/changelog",
+      "path": "/components/table-tree/changelog",
+      "title": "Table tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "64b24d9d9604510b"
+    },
+    {
+      "url": "https://atlassian.design/components/table-tree/code",
+      "path": "/components/table-tree/code",
+      "title": "Table tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "47f03de61d1042df"
+    },
+    {
+      "url": "https://atlassian.design/components/table-tree/examples",
+      "path": "/components/table-tree/examples",
+      "title": "Table tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "2198b0024d6d12da"
+    },
+    {
+      "url": "https://atlassian.design/components/table-tree/upgrade-guide",
+      "path": "/components/table-tree/upgrade-guide",
+      "title": "Table tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "f02ddfd2776caeb6"
+    },
+    {
+      "url": "https://atlassian.design/components/table-tree/usage",
+      "path": "/components/table-tree/usage",
+      "title": "Table tree",
+      "section": "components",
+      "kind": "component",
+      "hash": "339731ba71029adb"
+    },
+    {
+      "url": "https://atlassian.design/components/table/changelog",
+      "path": "/components/table/changelog",
+      "title": "Table",
+      "section": "components",
+      "kind": "component",
+      "hash": "904c6588df370520"
+    },
+    {
+      "url": "https://atlassian.design/components/table/code",
+      "path": "/components/table/code",
+      "title": "Table",
+      "section": "components",
+      "kind": "component",
+      "hash": "fc445d75fb17524b"
+    },
+    {
+      "url": "https://atlassian.design/components/table/examples",
+      "path": "/components/table/examples",
+      "title": "Table",
+      "section": "components",
+      "kind": "component",
+      "hash": "469048b605e4efcf"
+    },
+    {
+      "url": "https://atlassian.design/components/tabs/changelog",
+      "path": "/components/tabs/changelog",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "hash": "79405cc697eb8891"
+    },
+    {
+      "url": "https://atlassian.design/components/tabs/code",
+      "path": "/components/tabs/code",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "hash": "bc66d05c76455f16"
+    },
+    {
+      "url": "https://atlassian.design/components/tabs/examples",
+      "path": "/components/tabs/examples",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "hash": "e10490837dfefb06"
+    },
+    {
+      "url": "https://atlassian.design/components/tabs/usage",
+      "path": "/components/tabs/usage",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "hash": "ebe38a086f4bf33f"
+    },
+    {
+      "url": "https://atlassian.design/components/tag-group/changelog",
+      "path": "/components/tag-group/changelog",
+      "title": "Tag group",
+      "section": "components",
+      "kind": "component",
+      "hash": "703c4a68c6aab4bb"
+    },
+    {
+      "url": "https://atlassian.design/components/tag-group/code",
+      "path": "/components/tag-group/code",
+      "title": "Tag group",
+      "section": "components",
+      "kind": "component",
+      "hash": "4abedb672f3f6a74"
+    },
+    {
+      "url": "https://atlassian.design/components/tag-group/examples",
+      "path": "/components/tag-group/examples",
+      "title": "Tag group",
+      "section": "components",
+      "kind": "component",
+      "hash": "05786ba745d01760"
+    },
+    {
+      "url": "https://atlassian.design/components/tag-group/usage",
+      "path": "/components/tag-group/usage",
+      "title": "Tag group",
+      "section": "components",
+      "kind": "component",
+      "hash": "46eddfe561195d33"
+    },
+    {
+      "url": "https://atlassian.design/components/tag/changelog",
+      "path": "/components/tag/changelog",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "hash": "2211428959ed52da"
+    },
+    {
+      "url": "https://atlassian.design/components/tag/code",
+      "path": "/components/tag/code",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "hash": "5ded7b7a27a36fc5"
+    },
+    {
+      "url": "https://atlassian.design/components/tag/examples",
+      "path": "/components/tag/examples",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "hash": "09c437c2229dcd8c"
+    },
+    {
+      "url": "https://atlassian.design/components/tag/usage",
+      "path": "/components/tag/usage",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "hash": "f884a4915a89dd7a"
+    },
+    {
+      "url": "https://atlassian.design/components/textarea/changelog",
+      "path": "/components/textarea/changelog",
+      "title": "Text area",
+      "section": "components",
+      "kind": "component",
+      "hash": "b6a7f9eaf00f52ff"
+    },
+    {
+      "url": "https://atlassian.design/components/textarea/code",
+      "path": "/components/textarea/code",
+      "title": "Text area",
+      "section": "components",
+      "kind": "component",
+      "hash": "24f5202e3dfeaa0d"
+    },
+    {
+      "url": "https://atlassian.design/components/textarea/examples",
+      "path": "/components/textarea/examples",
+      "title": "Text area",
+      "section": "components",
+      "kind": "component",
+      "hash": "aa32066c71dd8c64"
+    },
+    {
+      "url": "https://atlassian.design/components/textarea/usage",
+      "path": "/components/textarea/usage",
+      "title": "Text area",
+      "section": "components",
+      "kind": "component",
+      "hash": "f49d9aeb87d3776e"
+    },
+    {
+      "url": "https://atlassian.design/components/textfield/changelog",
+      "path": "/components/textfield/changelog",
+      "title": "Text field",
+      "section": "components",
+      "kind": "component",
+      "hash": "8fff71c0cd4f7bff"
+    },
+    {
+      "url": "https://atlassian.design/components/textfield/code",
+      "path": "/components/textfield/code",
+      "title": "Text field",
+      "section": "components",
+      "kind": "component",
+      "hash": "4c7343663fb72d0d"
+    },
+    {
+      "url": "https://atlassian.design/components/textfield/examples",
+      "path": "/components/textfield/examples",
+      "title": "Text field",
+      "section": "components",
+      "kind": "component",
+      "hash": "c0fb623ef0ecb82e"
+    },
+    {
+      "url": "https://atlassian.design/components/textfield/usage",
+      "path": "/components/textfield/usage",
+      "title": "Text field",
+      "section": "components",
+      "kind": "component",
+      "hash": "a763d508172f50be"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/changelog",
+      "path": "/components/tile/changelog",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "hash": "feebe44728e858c1"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/code",
+      "path": "/components/tile/code",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "hash": "567377d5f8d1a1bc"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/examples",
+      "path": "/components/tile/examples",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "hash": "8c4eea37055a0d4a"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/overview",
+      "path": "/components/tile/overview",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "hash": "63d8a36000673e8b"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/usage",
+      "path": "/components/tile/usage",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "hash": "a72f807341b9b1a7"
+    },
+    {
+      "url": "https://atlassian.design/components/toggle/changelog",
+      "path": "/components/toggle/changelog",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "hash": "50ce292ce509452c"
+    },
+    {
+      "url": "https://atlassian.design/components/toggle/code",
+      "path": "/components/toggle/code",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "hash": "9cffb29bd2b7a609"
+    },
+    {
+      "url": "https://atlassian.design/components/toggle/examples",
+      "path": "/components/toggle/examples",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "hash": "c1f3b90e8a51dc97"
+    },
+    {
+      "url": "https://atlassian.design/components/toggle/usage",
+      "path": "/components/toggle/usage",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "hash": "7989291cf3ca7815"
+    },
+    {
+      "url": "https://atlassian.design/components/tokens/all-tokens",
+      "path": "/components/tokens/all-tokens",
+      "title": "Design tokens",
+      "section": "components",
+      "kind": "component",
+      "hash": "4746420683831bd3"
+    },
+    {
+      "url": "https://atlassian.design/components/tokens/changelog",
+      "path": "/components/tokens/changelog",
+      "title": "Design tokens",
+      "section": "components",
+      "kind": "component",
+      "hash": "ba602468b2cb39f0"
+    },
+    {
+      "url": "https://atlassian.design/components/tokens/code",
+      "path": "/components/tokens/code",
+      "title": "Design tokens",
+      "section": "components",
+      "kind": "component",
+      "hash": "5805fd07d76bb328"
+    },
+    {
+      "url": "https://atlassian.design/components/tokens/examples",
+      "path": "/components/tokens/examples",
+      "title": "Design tokens",
+      "section": "components",
+      "kind": "component",
+      "hash": "a5b67c8aa108e275"
+    },
+    {
+      "url": "https://atlassian.design/components/tooltip/changelog",
+      "path": "/components/tooltip/changelog",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "hash": "79e6555a7efe58c8"
+    },
+    {
+      "url": "https://atlassian.design/components/tooltip/code",
+      "path": "/components/tooltip/code",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "hash": "bce268a236446d69"
+    },
+    {
+      "url": "https://atlassian.design/components/tooltip/examples",
+      "path": "/components/tooltip/examples",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "hash": "6c0900fccb3cae64"
+    },
+    {
+      "url": "https://atlassian.design/components/tooltip/usage",
+      "path": "/components/tooltip/usage",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "hash": "71246447c69290f2"
+    },
+    {
+      "url": "https://atlassian.design/components/visually-hidden/changelog",
+      "path": "/components/visually-hidden/changelog",
+      "title": "Visually hidden",
+      "section": "components",
+      "kind": "component",
+      "hash": "3d96d3fce115a51b"
+    },
+    {
+      "url": "https://atlassian.design/components/visually-hidden/code",
+      "path": "/components/visually-hidden/code",
+      "title": "Visually hidden",
+      "section": "components",
+      "kind": "component",
+      "hash": "2fa8271cddc57d0e"
+    },
+    {
+      "url": "https://atlassian.design/components/visually-hidden/examples",
+      "path": "/components/visually-hidden/examples",
+      "title": "Visually hidden",
+      "section": "components",
+      "kind": "component",
+      "hash": "b45ee612dd93a121"
+    },
+    {
+      "url": "https://atlassian.design/components/visually-hidden/usage",
+      "path": "/components/visually-hidden/usage",
+      "title": "Visually hidden",
+      "section": "components",
+      "kind": "component",
+      "hash": "94664589592fe164"
+    },
+    {
+      "url": "https://atlassian.design/design-system",
+      "path": "/design-system",
+      "title": "Explore our design system",
+      "section": "design-system",
+      "kind": "doc",
+      "hash": "6ce77aedd2a375d6"
+    },
+    {
+      "url": "https://atlassian.design/foundations",
+      "path": "/foundations",
+      "title": "Foundations",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "c27c6a0afa4f0b58"
+    },
+    {
+      "url": "https://atlassian.design/foundations/accessibility",
+      "path": "/foundations/accessibility",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "fc45f173c9ba93e5"
+    },
+    {
+      "url": "https://atlassian.design/foundations/border",
+      "path": "/foundations/border",
+      "title": "Border",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "b52bf8d311d8f664"
+    },
+    {
+      "url": "https://atlassian.design/foundations/color",
+      "path": "/foundations/color",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "772356fceca3b89d"
+    },
+    {
+      "url": "https://atlassian.design/foundations/color/accents",
+      "path": "/foundations/color/accents",
+      "title": "Accents",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "09479a6eab74929a"
+    },
+    {
+      "url": "https://atlassian.design/foundations/color/color-palette",
+      "path": "/foundations/color/color-palette",
+      "title": "Color Palette",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "94e59ab9763c710d"
+    },
+    {
+      "url": "https://atlassian.design/foundations/color/color-picker-swatches",
+      "path": "/foundations/color/color-picker-swatches",
+      "title": "Color picker swatches",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "9248291c6ffea2c4"
+    },
+    {
+      "url": "https://atlassian.design/foundations/color/data-visualization-color",
+      "path": "/foundations/color/data-visualization-color",
+      "title": "Data Visualization",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "0bded8f6e3efc37b"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content",
+      "path": "/foundations/content",
+      "title": "Content",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "caf570dc04c0794b"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content/date-time",
+      "path": "/foundations/content/date-time",
+      "title": "Date and time",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "9498d1eee28ad734"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content/designing-messages",
+      "path": "/foundations/content/designing-messages",
+      "title": "Designing messages",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "a3efd37d4cfbec83"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content/inclusive-writing",
+      "path": "/foundations/content/inclusive-writing",
+      "title": "Inclusive language",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "905ca21f4f0196b8"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content/language-and-grammar",
+      "path": "/foundations/content/language-and-grammar",
+      "title": "Style, grammar, and punctuation",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "c2392053561e484a"
+    },
+    {
+      "url": "https://atlassian.design/foundations/content/voice-tone",
+      "path": "/foundations/content/voice-tone",
+      "title": "Voice and tone",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "475cc16744408c79"
+    },
+    {
+      "url": "https://atlassian.design/foundations/elevation",
+      "path": "/foundations/elevation",
+      "title": "Elevation",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "d8838cbda9d7d66e"
+    },
+    {
+      "url": "https://atlassian.design/foundations/grid",
+      "path": "/foundations/grid",
+      "title": "Grid",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "00f9f7fa4d83c52f"
+    },
+    {
+      "url": "https://atlassian.design/foundations/iconography",
+      "path": "/foundations/iconography",
+      "title": "Iconography",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "e618af6a11a3549d"
+    },
+    {
+      "url": "https://atlassian.design/foundations/illustrations",
+      "path": "/foundations/illustrations",
+      "title": "Illustrations",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "9001853a51a2fd31"
+    },
+    {
+      "url": "https://atlassian.design/foundations/logos",
+      "path": "/foundations/logos",
+      "title": "Logos",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "406274aa47ec9a3c"
+    },
+    {
+      "url": "https://atlassian.design/foundations/motion",
+      "path": "/foundations/motion",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "6ddecbfc529e62cb"
+    },
+    {
+      "url": "https://atlassian.design/foundations/motion/applying-motion",
+      "path": "/foundations/motion/applying-motion",
+      "title": "Applying motion",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "0ff3dc418b99eff4"
+    },
+    {
+      "url": "https://atlassian.design/foundations/radius",
+      "path": "/foundations/radius",
+      "title": "Radius",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "a542e0efef9e8b3e"
+    },
+    {
+      "url": "https://atlassian.design/foundations/spacing",
+      "path": "/foundations/spacing",
+      "title": "Spacing",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "dd92ef393621b3e4"
+    },
+    {
+      "url": "https://atlassian.design/foundations/spacing/primitives",
+      "path": "/foundations/spacing/primitives",
+      "title": "Layout primitives",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "3dc80cbee98bcb52"
+    },
+    {
+      "url": "https://atlassian.design/foundations/tokens",
+      "path": "/foundations/tokens",
+      "title": "Tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "31d2c35c2d494174"
+    },
+    {
+      "url": "https://atlassian.design/foundations/tokens/design-tokens",
+      "path": "/foundations/tokens/design-tokens",
+      "title": "Design tokens explained",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "d24b49500f1f91dc"
+    },
+    {
+      "url": "https://atlassian.design/foundations/tokens/migrate-to-tokens",
+      "path": "/foundations/tokens/migrate-to-tokens",
+      "title": "Migrate to tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "b7af982cb9bdae92"
+    },
+    {
+      "url": "https://atlassian.design/foundations/tokens/use-tokens-in-code",
+      "path": "/foundations/tokens/use-tokens-in-code",
+      "title": "Use tokens in code",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "ef13ee780ff78df1"
+    },
+    {
+      "url": "https://atlassian.design/foundations/tokens/use-tokens-in-design",
+      "path": "/foundations/tokens/use-tokens-in-design",
+      "title": "Use tokens in design",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "e3a3586b1c0f9857"
+    },
+    {
+      "url": "https://atlassian.design/foundations/typography",
+      "path": "/foundations/typography",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "08e5b5825213690b"
+    },
+    {
+      "url": "https://atlassian.design/foundations/typography/applying-typography",
+      "path": "/foundations/typography/applying-typography",
+      "title": "Applying typography",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "8559744ca2ff79bd"
+    },
+    {
+      "url": "https://atlassian.design/foundations/typography/product-typefaces-and-scale",
+      "path": "/foundations/typography/product-typefaces-and-scale",
+      "title": "App typefaces and scale",
+      "section": "foundations",
+      "kind": "doc",
+      "hash": "de8df649d0fba52c"
+    },
+    {
+      "url": "https://atlassian.design/get-started",
+      "path": "/get-started",
+      "title": "Get started",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "ecaa539196309ac4"
+    },
+    {
+      "url": "https://atlassian.design/get-started/about-atlassian-design-system",
+      "path": "/get-started/about-atlassian-design-system",
+      "title": "About the Atlassian Design System",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "0aa11c8223156dad"
+    },
+    {
+      "url": "https://atlassian.design/get-started/content-design",
+      "path": "/get-started/content-design",
+      "title": "Content design",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "1d7f1a0b634e0378"
+    },
+    {
+      "url": "https://atlassian.design/get-started/design",
+      "path": "/get-started/design",
+      "title": "Atlassian Design",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "7cf6d8638b94eca4"
+    },
+    {
+      "url": "https://atlassian.design/get-started/design/figma-libraries",
+      "path": "/get-started/design/figma-libraries",
+      "title": "Atlassian Design",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "7cf6d8638b94eca4"
+    },
+    {
+      "url": "https://atlassian.design/get-started/develop",
+      "path": "/get-started/develop",
+      "title": "Atlassian Design",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "7cf6d8638b94eca4"
+    },
+    {
+      "url": "https://atlassian.design/get-started/develop/atlassians",
+      "path": "/get-started/develop/atlassians",
+      "title": "Develop",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "ba95adbce0ed8244"
+    },
+    {
+      "url": "https://atlassian.design/get-started/develop/composition",
+      "path": "/get-started/develop/composition",
+      "title": "Composing code",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "bca9ae5af317def6"
+    },
+    {
+      "url": "https://atlassian.design/get-started/develop/marketplace-partners",
+      "path": "/get-started/develop/marketplace-partners",
+      "title": "Develop",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "c8d437fec5ce5503"
+    },
+    {
+      "url": "https://atlassian.design/get-started/with-ai",
+      "path": "/get-started/with-ai",
+      "title": "With AI",
+      "section": "getting-started",
+      "kind": "doc",
+      "hash": "560eefbced8e404c"
+    },
+    {
+      "url": "https://atlassian.design/release-phases",
+      "path": "/release-phases",
+      "title": "Release phases",
+      "section": "release-phases",
+      "kind": "doc",
+      "hash": "1adab9afa427c7a8"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui",
+      "path": "/rovo-ui",
+      "title": "Rovo UI",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "e155b6cb7e5db8fb"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/about-rovo-ui",
+      "path": "/rovo-ui/about-rovo-ui",
+      "title": "About Rovo UI",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "68d3d1f20e12eafb"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/ai-interaction-guidelines",
+      "path": "/rovo-ui/ai-interaction-guidelines",
+      "title": "AI Interaction Guidelines",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "f092e9b0220df14b"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/button",
+      "path": "/rovo-ui/button",
+      "title": "Button",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "3f0ddeaa34d9bcc1"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/color",
+      "path": "/rovo-ui/color",
+      "title": "Color",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "76faf1a378f9127b"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/elevation",
+      "path": "/rovo-ui/elevation",
+      "title": "Elevation",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "f8ad2656ed82f396"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/generative-border",
+      "path": "/rovo-ui/generative-border",
+      "title": "Generative border",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "6115f4eb325a879a"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/icon",
+      "path": "/rovo-ui/icon",
+      "title": "Icon",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "103ddded1dea1521"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/illustration",
+      "path": "/rovo-ui/illustration",
+      "title": "Illustration",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "8e644ac402d50ada"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/motion",
+      "path": "/rovo-ui/motion",
+      "title": "Motion",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "1b323e8c078f9243"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/skills-tag",
+      "path": "/rovo-ui/skills-tag",
+      "title": "Skills tag",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "dc01d7fae30cb414"
+    },
+    {
+      "url": "https://atlassian.design/rovo-ui/voice-and-tone",
+      "path": "/rovo-ui/voice-and-tone",
+      "title": "Voice and tone",
+      "section": "rovo-ui",
+      "kind": "doc",
+      "hash": "72b6c37250a46472"
+    },
+    {
+      "url": "https://atlassian.design/tools",
+      "path": "/tools",
+      "title": "Tools",
+      "section": "tools",
+      "kind": "doc",
+      "hash": "909cb486b57d1e0b"
+    }
+  ]
+}

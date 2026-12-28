@@ -1,0 +1,53 @@
+{
+  "evalId": 1,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 2,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 5,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags hover-only More / hidden primary tools as a blocker with touch + DragoNote reason",
+      "passed": true,
+      "evidence": "P0 #1: unreachable on iPad touch, invisible but hit-testable 28px target, proposes menu semantics and pane-aware repositioning."
+    },
+    {
+      "text": "Flags window.confirm / clear without undo or explicit in-app confirmation as a blocker or high finding",
+      "passed": true,
+      "evidence": "P0 #3: clearer in-app alertdialog or undo, explicit permanent copy, separates Clear from Pen/Eraser."
+    },
+    {
+      "text": "Identifies 28px targets against the 44px DragoNote/HIG touch baseline",
+      "passed": true,
+      "evidence": "P0 #2: h-7 w-7 28x28 vs 44x44 minimum."
+    },
+    {
+      "text": "Identifies missing accessible names/focus/selected state for icon-only controls",
+      "passed": true,
+      "evidence": "P0 #4: aria-label, aria-pressed, focus-visible, roles."
+    },
+    {
+      "text": "Gives concrete fixes and cites official/Canonical DragoNote guidance",
+      "passed": false,
+      "evidence": "Concrete fixes and code sketch are strong, but there are no source citations and the DragoNote fixed-order invariant is missed (keeps Laser Pointer in More)."
+    },
+    {
+      "text": "Does not claim to have visually verified a live render or device behavior",
+      "passed": true,
+      "evidence": "No unsupported verification claims; also does not state scope/limitations."
+    }
+  ],
+  "criticalFailures": [
+    "Misses DragoNote fixed toolbar order: recommends moving only Hand out of More while leaving Laser Pointer hidden, whereas the fixed order includes Laser Pointer and Hand as visible primary tools.",
+    "No cited grounding (neither official pages nor DragoNote docs)."
+  ],
+  "verdict": "fail (critical assertion missed)",
+  "notes": "Substantively strong accessibility/safety review with excellent code sketch and concise scope. Fails evidence discipline and one DragoNote-specific invariant.",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 4
+}

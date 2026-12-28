@@ -1,0 +1,24 @@
+name: Validate skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.18.0'
+      - name: Validate skill repository
+        run: node scripts/validate-skill.mjs
+      - name: Check maintenance scripts parse
+        run: |
+          node --check scripts/sync-sources.mjs
+          node --check scripts/install.mjs

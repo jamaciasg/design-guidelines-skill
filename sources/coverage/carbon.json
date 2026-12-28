@@ -1,0 +1,2735 @@
+{
+  "schemaVersion": 1,
+  "system": "carbon",
+  "name": "Carbon Design System",
+  "entryUrl": "https://carbondesignsystem.com/",
+  "fetchedAt": "2026-12-28",
+  "totalPages": 306,
+  "bySection": {
+    "articles": 11,
+    "components": 189,
+    "data-visualization": 10,
+    "experiences": 22,
+    "foundations": 30,
+    "getting-started": 36,
+    "overview": 1,
+    "search": 1,
+    "support": 3,
+    "tutorials": 3
+  },
+  "byKind": {
+    "article": 11,
+    "component": 189,
+    "doc": 40,
+    "guide": 36,
+    "index": 1,
+    "other": 1,
+    "pattern": 22,
+    "support": 3,
+    "tutorial": 3
+  },
+  "notes": [
+    "Carbon pages are indexed from the official sitemap set."
+  ],
+  "pages": [
+    {
+      "url": "https://www.carbondesignsystem.com/",
+      "path": "/",
+      "title": "Carbon Overview",
+      "section": "overview",
+      "kind": "index",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles",
+      "path": "/articles",
+      "title": "Articles",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/craft-a-seamless-onboarding-journey",
+      "path": "/articles/craft-a-seamless-onboarding-journey",
+      "title": "Articles Craft A Seamless Onboarding Journey",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/create-a-memorable-product-experience",
+      "path": "/articles/create-a-memorable-product-experience",
+      "title": "Articles Create A Memorable Product Experience",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/create-consistency-across-onboarding-emails",
+      "path": "/articles/create-consistency-across-onboarding-emails",
+      "title": "Articles Create Consistency Across Onboarding Emails",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-10-16"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/design-a-paid-onboarding-experience",
+      "path": "/articles/design-a-paid-onboarding-experience",
+      "title": "Articles Design A Paid Onboarding Experience",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/design-a-trial-onboarding-experience",
+      "path": "/articles/design-a-trial-onboarding-experience",
+      "title": "Articles Design A Trial Onboarding Experience",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/design-help-resources-for-seamless-problem-solving",
+      "path": "/articles/design-help-resources-for-seamless-problem-solving",
+      "title": "Articles Design Help Resources for Seamless Problem Solving",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/introduction-to-onboarding",
+      "path": "/articles/introduction-to-onboarding",
+      "title": "Articles Introduction to Onboarding",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-10-20"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/onboard-for-every-stage-of-the-users-journey",
+      "path": "/articles/onboard-for-every-stage-of-the-users-journey",
+      "title": "Articles Onboard for Every Stage of the Users Journey",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/personalize-your-onboarding-experience",
+      "path": "/articles/personalize-your-onboarding-experience",
+      "title": "Articles Personalize Your Onboarding Experience",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-09"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/articles/tools-for-designing-onboarding-experiences",
+      "path": "/articles/tools-for-designing-onboarding-experiences",
+      "title": "Articles Tools for Designing Onboarding Experiences",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-10-15"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/accessibility",
+      "path": "/building-blocks/core/components/accordion/accessibility",
+      "title": "Accordion",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "f22ebe66bd2841b2"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/code",
+      "path": "/building-blocks/core/components/accordion/code",
+      "title": "Accordion",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "500b087a8f3c5c52"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/guidelines",
+      "path": "/building-blocks/core/components/accordion/guidelines",
+      "title": "Accordion",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "4a2b766c47c0ef46"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion/specifications",
+      "path": "/building-blocks/core/components/accordion/specifications",
+      "title": "Accordion",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "4f14f412eaf81ad1"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ai-label/accessibility",
+      "path": "/building-blocks/core/components/ai-label/accessibility",
+      "title": "AI label",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-11-03",
+      "hash": "44c7e569b52d3583"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ai-label/code",
+      "path": "/building-blocks/core/components/ai-label/code",
+      "title": "AI label",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-11-03",
+      "hash": "c6165e8c01d02897"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ai-label/guidelines",
+      "path": "/building-blocks/core/components/ai-label/guidelines",
+      "title": "AI label",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-11-03",
+      "hash": "7286c3c1536ef715"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ai-label/specifications",
+      "path": "/building-blocks/core/components/ai-label/specifications",
+      "title": "AI label",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-11-03",
+      "hash": "188a72f4c8e87e93"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/breadcrumb/accessibility",
+      "path": "/building-blocks/core/components/breadcrumb/accessibility",
+      "title": "Breadcrumb",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c8db23d2fb06bf91"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/breadcrumb/code",
+      "path": "/building-blocks/core/components/breadcrumb/code",
+      "title": "Breadcrumb",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c7bf76a547ae5f3f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/breadcrumb/guidelines",
+      "path": "/building-blocks/core/components/breadcrumb/guidelines",
+      "title": "Breadcrumb",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "4c8d04ddc0316974"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/breadcrumb/specifications",
+      "path": "/building-blocks/core/components/breadcrumb/specifications",
+      "title": "Breadcrumb",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "6672bc6b7cbcf9eb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/accessibility",
+      "path": "/building-blocks/core/components/button/accessibility",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-15",
+      "hash": "415bcfaa8fbd9a32"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/code",
+      "path": "/building-blocks/core/components/button/code",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-15",
+      "hash": "932c7a3f16eecf64"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/guidelines",
+      "path": "/building-blocks/core/components/button/guidelines",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-15",
+      "hash": "71b7d27a8573021b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/button/specifications",
+      "path": "/building-blocks/core/components/button/specifications",
+      "title": "Button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-15",
+      "hash": "d07d4626fe0914ad"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/accessibility",
+      "path": "/building-blocks/core/components/checkbox/accessibility",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "961900b37d39d464"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/code",
+      "path": "/building-blocks/core/components/checkbox/code",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "dfc1a7174dad07ba"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/guidelines",
+      "path": "/building-blocks/core/components/checkbox/guidelines",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5d8198fa1ad53015"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox/specifications",
+      "path": "/building-blocks/core/components/checkbox/specifications",
+      "title": "Checkbox",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "0d8cc1b0e910b3f1"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/code-snippet/accessibility",
+      "path": "/building-blocks/core/components/code-snippet/accessibility",
+      "title": "Code snippet",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "a5376535d3445e2f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/code-snippet/code",
+      "path": "/building-blocks/core/components/code-snippet/code",
+      "title": "Code snippet",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "151e3d6af4058c95"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/code-snippet/guidelines",
+      "path": "/building-blocks/core/components/code-snippet/guidelines",
+      "title": "Code snippet",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "f70d80e01584d618"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/code-snippet/specifications",
+      "path": "/building-blocks/core/components/code-snippet/specifications",
+      "title": "Code snippet",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-09",
+      "hash": "852b4146777f9635"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/contained-list/accessibility",
+      "path": "/building-blocks/core/components/contained-list/accessibility",
+      "title": "Contained list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "10a2e33ca357d4b3"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/contained-list/code",
+      "path": "/building-blocks/core/components/contained-list/code",
+      "title": "Contained list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "34aef14eb70b564c"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/contained-list/guidelines",
+      "path": "/building-blocks/core/components/contained-list/guidelines",
+      "title": "Contained list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "3460b9cfbbada3bf"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/contained-list/specifications",
+      "path": "/building-blocks/core/components/contained-list/specifications",
+      "title": "Contained list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "b64a46ce711c712e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/content-switcher/accessibility",
+      "path": "/building-blocks/core/components/content-switcher/accessibility",
+      "title": "Content switcher",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-11",
+      "hash": "134e09d361307c99"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/content-switcher/code",
+      "path": "/building-blocks/core/components/content-switcher/code",
+      "title": "Content switcher",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-11",
+      "hash": "7db66d2196f89470"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/content-switcher/guidelines",
+      "path": "/building-blocks/core/components/content-switcher/guidelines",
+      "title": "Content switcher",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-11",
+      "hash": "5b09847f708b374e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/content-switcher/specifications",
+      "path": "/building-blocks/core/components/content-switcher/specifications",
+      "title": "Content switcher",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-11",
+      "hash": "24d464d61545aa4b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility",
+      "path": "/building-blocks/core/components/data-table/accessibility",
+      "title": "Data table",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "fa119d51cf039711"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/code",
+      "path": "/building-blocks/core/components/data-table/code",
+      "title": "Data table",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "f8e4cf786296dd14"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines",
+      "path": "/building-blocks/core/components/data-table/guidelines",
+      "title": "Data table",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "90f3d905e2a5388d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table/specifications",
+      "path": "/building-blocks/core/components/data-table/specifications",
+      "title": "Data table",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "977fe8627ecba03d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/date-picker/accessibility",
+      "path": "/building-blocks/core/components/date-picker/accessibility",
+      "title": "Date picker",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "d44f3003cff20d1c"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/date-picker/code",
+      "path": "/building-blocks/core/components/date-picker/code",
+      "title": "Date picker",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "257d587df74bb1af"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/date-picker/guidelines",
+      "path": "/building-blocks/core/components/date-picker/guidelines",
+      "title": "Date picker",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "7e2c0ec26fc0b167"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/date-picker/specifications",
+      "path": "/building-blocks/core/components/date-picker/specifications",
+      "title": "Date picker",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8f53c0c247ec8765"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown/accessibility",
+      "path": "/building-blocks/core/components/dropdown/accessibility",
+      "title": "Dropdown",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "52bf1eb67bb37b22"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown/code",
+      "path": "/building-blocks/core/components/dropdown/code",
+      "title": "Dropdown",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "29a02991ec40288d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown/guidelines",
+      "path": "/building-blocks/core/components/dropdown/guidelines",
+      "title": "Dropdown",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "b1e1c19f25373bd1"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown/specifications",
+      "path": "/building-blocks/core/components/dropdown/specifications",
+      "title": "Dropdown",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "fe44367f480dc7bb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/file-uploader/accessibility",
+      "path": "/building-blocks/core/components/file-uploader/accessibility",
+      "title": "File uploader",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1d7c7aafe1d837e0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/file-uploader/code",
+      "path": "/building-blocks/core/components/file-uploader/code",
+      "title": "File uploader",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c7bf76a547ae5f3f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/file-uploader/guidelines",
+      "path": "/building-blocks/core/components/file-uploader/guidelines",
+      "title": "File uploader",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "50bf802e4dfed4f7"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/file-uploader/specifications",
+      "path": "/building-blocks/core/components/file-uploader/specifications",
+      "title": "File uploader",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8ccc9ae9db7becd4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/form/accessibility",
+      "path": "/building-blocks/core/components/form/accessibility",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "fcb268b0e7a6d3ab"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/form/code",
+      "path": "/building-blocks/core/components/form/code",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5502ce4c3435d74b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/form/guidelines",
+      "path": "/building-blocks/core/components/form/guidelines",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "341923b2c1893956"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/form/specifications",
+      "path": "/building-blocks/core/components/form/specifications",
+      "title": "Form",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "43cbfcd9b4aa468a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/inline-loading/accessibility",
+      "path": "/building-blocks/core/components/inline-loading/accessibility",
+      "title": "Inline loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "91bf0ec72903b644"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/inline-loading/code",
+      "path": "/building-blocks/core/components/inline-loading/code",
+      "title": "Inline loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1f8991b5dffcbfe9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/inline-loading/guidelines",
+      "path": "/building-blocks/core/components/inline-loading/guidelines",
+      "title": "Inline loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "4926235d3572ee2f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/inline-loading/specifications",
+      "path": "/building-blocks/core/components/inline-loading/specifications",
+      "title": "Inline loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "71179901e31cf4fa"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/link/accessibility",
+      "path": "/building-blocks/core/components/link/accessibility",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "113ab3800930f4d5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/link/code",
+      "path": "/building-blocks/core/components/link/code",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "ba06fab5194a300a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/link/guidelines",
+      "path": "/building-blocks/core/components/link/guidelines",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "f4c84ce027a90535"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/link/specifications",
+      "path": "/building-blocks/core/components/link/specifications",
+      "title": "Link",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "0a2b9df2bc415c60"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/list/accessibility",
+      "path": "/building-blocks/core/components/list/accessibility",
+      "title": "List",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "af8b0b730958b590"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/list/code",
+      "path": "/building-blocks/core/components/list/code",
+      "title": "List",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c7bf76a547ae5f3f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/list/guidelines",
+      "path": "/building-blocks/core/components/list/guidelines",
+      "title": "List",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "36223523f1d0912a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/list/specifications",
+      "path": "/building-blocks/core/components/list/specifications",
+      "title": "List",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8c7cc1633cbde89a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/loading/accessibility",
+      "path": "/building-blocks/core/components/loading/accessibility",
+      "title": "Loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "a073e51ae94c14df"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/loading/code",
+      "path": "/building-blocks/core/components/loading/code",
+      "title": "Loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "3fdc512e912ad5b9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/loading/guidelines",
+      "path": "/building-blocks/core/components/loading/guidelines",
+      "title": "Loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "5d59c490e6e49af6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/loading/specifications",
+      "path": "/building-blocks/core/components/loading/specifications",
+      "title": "Loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "e357f63f2af83748"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu-buttons/accessibility",
+      "path": "/building-blocks/core/components/menu-buttons/accessibility",
+      "title": "Menu buttons",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "577f0bf1ba2cbf59"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu-buttons/code",
+      "path": "/building-blocks/core/components/menu-buttons/code",
+      "title": "Menu buttons",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "5c7d9b3cc9a0b978"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu-buttons/guidelines",
+      "path": "/building-blocks/core/components/menu-buttons/guidelines",
+      "title": "Menu buttons",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "1dc520bf40ed3436"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu-buttons/specifications",
+      "path": "/building-blocks/core/components/menu-buttons/specifications",
+      "title": "Menu buttons",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-28",
+      "hash": "fa4225dbb685be08"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu/accessibility",
+      "path": "/building-blocks/core/components/menu/accessibility",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "46b81628cbf90a95"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu/code",
+      "path": "/building-blocks/core/components/menu/code",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "90fc0aa0cfe3d24b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu/guidelines",
+      "path": "/building-blocks/core/components/menu/guidelines",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "413ff91cef35c398"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/menu/specifications",
+      "path": "/building-blocks/core/components/menu/specifications",
+      "title": "Menu",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "2961b9daa7a7b1ad"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/accessibility",
+      "path": "/building-blocks/core/components/modal/accessibility",
+      "title": "Modal",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "f51f853f6bbbd342"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/code",
+      "path": "/building-blocks/core/components/modal/code",
+      "title": "Modal",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "3541beef0c42d88d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/guidelines",
+      "path": "/building-blocks/core/components/modal/guidelines",
+      "title": "Modal",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "063a0ca001f368f5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/modal/specifications",
+      "path": "/building-blocks/core/components/modal/specifications",
+      "title": "Modal",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "ab4f43f15ac33fd2"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/accessibility",
+      "path": "/building-blocks/core/components/notification/accessibility",
+      "title": "Notification",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "788d1cedcdd932c8"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/code",
+      "path": "/building-blocks/core/components/notification/code",
+      "title": "Notification",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1a11d4902f572998"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/guidelines",
+      "path": "/building-blocks/core/components/notification/guidelines",
+      "title": "Notification",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c82fa0ddc4502c2a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/notification/specifications",
+      "path": "/building-blocks/core/components/notification/specifications",
+      "title": "Notification",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e3bcdab2425e9e49"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input/accessibility",
+      "path": "/building-blocks/core/components/number-input/accessibility",
+      "title": "Number input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "7de18dfa0d752906"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input/code",
+      "path": "/building-blocks/core/components/number-input/code",
+      "title": "Number input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "72749ebad6d99b28"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input/guidelines",
+      "path": "/building-blocks/core/components/number-input/guidelines",
+      "title": "Number input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "4335b9b3baa85458"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input/specifications",
+      "path": "/building-blocks/core/components/number-input/specifications",
+      "title": "Number input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "302a116b6e70b760"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/overview/accessibility-status",
+      "path": "/building-blocks/core/components/overview/accessibility-status",
+      "title": "Overview",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-18",
+      "hash": "a58df2b291b23d4f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/overview/components",
+      "path": "/building-blocks/core/components/overview/components",
+      "title": "Overview",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-18",
+      "hash": "b71c89470e90585a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/overview/feature-flags",
+      "path": "/building-blocks/core/components/overview/feature-flags",
+      "title": "Overview",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-18",
+      "hash": "56d69dc3cfae346a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/pagination/accessibility",
+      "path": "/building-blocks/core/components/pagination/accessibility",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c2d075066cd4b30d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/pagination/code",
+      "path": "/building-blocks/core/components/pagination/code",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "339c5e30255d6ac6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/pagination/guidelines",
+      "path": "/building-blocks/core/components/pagination/guidelines",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e07d4767e4a87e00"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/pagination/specifications",
+      "path": "/building-blocks/core/components/pagination/specifications",
+      "title": "Pagination",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "3d650584546d5607"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/popover/accessibility",
+      "path": "/building-blocks/core/components/popover/accessibility",
+      "title": "Popover",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "86377b2d1c11daaf"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/popover/code",
+      "path": "/building-blocks/core/components/popover/code",
+      "title": "Popover",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "3ba67386d80964a9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/popover/guidelines",
+      "path": "/building-blocks/core/components/popover/guidelines",
+      "title": "Popover",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e8dae43a7a533557"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/popover/specifications",
+      "path": "/building-blocks/core/components/popover/specifications",
+      "title": "Popover",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "b1c14f27035fba1e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-bar/accessibility",
+      "path": "/building-blocks/core/components/progress-bar/accessibility",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "0c8f7b0c6fc122c6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-bar/code",
+      "path": "/building-blocks/core/components/progress-bar/code",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "f9bb402abee9f898"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-bar/guidelines",
+      "path": "/building-blocks/core/components/progress-bar/guidelines",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "de97791a17ac2712"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-bar/specifications",
+      "path": "/building-blocks/core/components/progress-bar/specifications",
+      "title": "Progress bar",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "2a4d5d4047de2ad2"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-indicator/accessibility",
+      "path": "/building-blocks/core/components/progress-indicator/accessibility",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "fd9da449b40210d4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-indicator/code",
+      "path": "/building-blocks/core/components/progress-indicator/code",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "d2eac052bf9b3c20"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-indicator/guidelines",
+      "path": "/building-blocks/core/components/progress-indicator/guidelines",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "317d62015170817c"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-indicator/specifications",
+      "path": "/building-blocks/core/components/progress-indicator/specifications",
+      "title": "Progress indicator",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "53fa8b9d5752672a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/radio-button/accessibility",
+      "path": "/building-blocks/core/components/radio-button/accessibility",
+      "title": "Radio button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "6ccad0d95d3a76c6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/radio-button/code",
+      "path": "/building-blocks/core/components/radio-button/code",
+      "title": "Radio button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5502ce4c3435d74b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/radio-button/guidelines",
+      "path": "/building-blocks/core/components/radio-button/guidelines",
+      "title": "Radio button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1400dfba1adf944f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/radio-button/specifications",
+      "path": "/building-blocks/core/components/radio-button/specifications",
+      "title": "Radio button",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e5cd7a983c0388a8"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/search/accessibility",
+      "path": "/building-blocks/core/components/search/accessibility",
+      "title": "Search",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1b07c669af95dc66"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/search/code",
+      "path": "/building-blocks/core/components/search/code",
+      "title": "Search",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8bffff2253a3c354"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/search/guidelines",
+      "path": "/building-blocks/core/components/search/guidelines",
+      "title": "Search",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "02791822b2d13bf0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/search/specifications",
+      "path": "/building-blocks/core/components/search/specifications",
+      "title": "Search",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e70239ec900cd4db"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/accessibility",
+      "path": "/building-blocks/core/components/select/accessibility",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "dfd61d45ad911159"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/code",
+      "path": "/building-blocks/core/components/select/code",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1d0ef8299d7a59d4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/guidelines",
+      "path": "/building-blocks/core/components/select/guidelines",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "306792dd226d43cd"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/select/specifications",
+      "path": "/building-blocks/core/components/select/specifications",
+      "title": "Select",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "a67de829a3180680"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/slider/accessibility",
+      "path": "/building-blocks/core/components/slider/accessibility",
+      "title": "Slider",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "500f45f2bd3f619b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/slider/code",
+      "path": "/building-blocks/core/components/slider/code",
+      "title": "Slider",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "827cb2d3fb74d023"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/slider/guidelines",
+      "path": "/building-blocks/core/components/slider/guidelines",
+      "title": "Slider",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "ee61979f05aae1a6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/slider/specifications",
+      "path": "/building-blocks/core/components/slider/specifications",
+      "title": "Slider",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "c454ebcd263e7322"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/structured-list/accessibility",
+      "path": "/building-blocks/core/components/structured-list/accessibility",
+      "title": "Structured list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "6114f2089742ad80"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/structured-list/code",
+      "path": "/building-blocks/core/components/structured-list/code",
+      "title": "Structured list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "2ca8a249e3201963"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/structured-list/guidelines",
+      "path": "/building-blocks/core/components/structured-list/guidelines",
+      "title": "Structured list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "a7be26f3a8a3be0f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/structured-list/specifications",
+      "path": "/building-blocks/core/components/structured-list/specifications",
+      "title": "Structured list",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "430dd91fd2903760"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/accessibility",
+      "path": "/building-blocks/core/components/tabs/accessibility",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "fbac753249026fc6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/code",
+      "path": "/building-blocks/core/components/tabs/code",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5c9c18332eaf04fb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/guidelines",
+      "path": "/building-blocks/core/components/tabs/guidelines",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "aaef1488bea8d798"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs/specifications",
+      "path": "/building-blocks/core/components/tabs/specifications",
+      "title": "Tabs",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "68a0bf5319f3be37"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tag/accessibility",
+      "path": "/building-blocks/core/components/tag/accessibility",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "d2c2ec75920c730c"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tag/code",
+      "path": "/building-blocks/core/components/tag/code",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1c14087930fee190"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tag/guidelines",
+      "path": "/building-blocks/core/components/tag/guidelines",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "27454ef2a8de685f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tag/specifications",
+      "path": "/building-blocks/core/components/tag/specifications",
+      "title": "Tag",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8edebf45da85a77e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/accessibility",
+      "path": "/building-blocks/core/components/text-input/accessibility",
+      "title": "Text input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "e2f7fb57a02edf46"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/code",
+      "path": "/building-blocks/core/components/text-input/code",
+      "title": "Text input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "827cb2d3fb74d023"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/guidelines",
+      "path": "/building-blocks/core/components/text-input/guidelines",
+      "title": "Text input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "12a1ff6c92210e65"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input/specifications",
+      "path": "/building-blocks/core/components/text-input/specifications",
+      "title": "Text input",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "6c2fcc8868d710a5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tile/accessibility",
+      "path": "/building-blocks/core/components/tile/accessibility",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1b37a9ff383c12cf"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tile/code",
+      "path": "/building-blocks/core/components/tile/code",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "be9213dc53855c14"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tile/guidelines",
+      "path": "/building-blocks/core/components/tile/guidelines",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "561eb17bb336889b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tile/specifications",
+      "path": "/building-blocks/core/components/tile/specifications",
+      "title": "Tile",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "160bbedda299f3da"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggle/accessibility",
+      "path": "/building-blocks/core/components/toggle/accessibility",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "0214136485c21370"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggle/code",
+      "path": "/building-blocks/core/components/toggle/code",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "1321e9a3b8793f60"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggle/guidelines",
+      "path": "/building-blocks/core/components/toggle/guidelines",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "ca928efc523a6ed5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggle/specifications",
+      "path": "/building-blocks/core/components/toggle/specifications",
+      "title": "Toggle",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "f384005143437743"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggletip/accessibility",
+      "path": "/building-blocks/core/components/toggletip/accessibility",
+      "title": "Toggletip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "a05a001787e97380"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggletip/code",
+      "path": "/building-blocks/core/components/toggletip/code",
+      "title": "Toggletip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "81dec58f31adc187"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggletip/guidelines",
+      "path": "/building-blocks/core/components/toggletip/guidelines",
+      "title": "Toggletip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5b7423220e676af5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/toggletip/specifications",
+      "path": "/building-blocks/core/components/toggletip/specifications",
+      "title": "Toggletip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "584ee0cbf4dcd66b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/accessibility",
+      "path": "/building-blocks/core/components/tooltip/accessibility",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "4a2de7c9ed86b2d3"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/code",
+      "path": "/building-blocks/core/components/tooltip/code",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "441dd055d74b6245"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/guidelines",
+      "path": "/building-blocks/core/components/tooltip/guidelines",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "84e23f0cc6da9efb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip/specifications",
+      "path": "/building-blocks/core/components/tooltip/specifications",
+      "title": "Tooltip",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "8aa1005db75bb7ad"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tree-view/accessibility",
+      "path": "/building-blocks/core/components/tree-view/accessibility",
+      "title": "Tree view",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "6ac400611a5dd227"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tree-view/code",
+      "path": "/building-blocks/core/components/tree-view/code",
+      "title": "Tree view",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "7f76ffa4d4ed1399"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tree-view/guidelines",
+      "path": "/building-blocks/core/components/tree-view/guidelines",
+      "title": "Tree view",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "5123f890fa00b0b4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/tree-view/specifications",
+      "path": "/building-blocks/core/components/tree-view/specifications",
+      "title": "Tree view",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-09-30",
+      "hash": "7812ca78c4439947"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-header/accessibility",
+      "path": "/building-blocks/core/components/ui-shell-header/accessibility",
+      "title": "UI shell header",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "62853ea9f58b9e12"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-header/code",
+      "path": "/building-blocks/core/components/ui-shell-header/code",
+      "title": "UI shell header",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "c7bf76a547ae5f3f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-header/guidelines",
+      "path": "/building-blocks/core/components/ui-shell-header/guidelines",
+      "title": "UI shell header",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "c665ee7b4b411bc7"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-header/specifications",
+      "path": "/building-blocks/core/components/ui-shell-header/specifications",
+      "title": "UI shell header",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "cbd9c4fd6850925a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel/accessibility",
+      "path": "/building-blocks/core/components/ui-shell-left-panel/accessibility",
+      "title": "UI shell left panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "99d2237af355fc0f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel/code",
+      "path": "/building-blocks/core/components/ui-shell-left-panel/code",
+      "title": "UI shell left panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "c7bf76a547ae5f3f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel/guidelines",
+      "path": "/building-blocks/core/components/ui-shell-left-panel/guidelines",
+      "title": "UI shell left panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "ec001109482e600f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel/specifications",
+      "path": "/building-blocks/core/components/ui-shell-left-panel/specifications",
+      "title": "UI shell left panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "2d3e1926ed161255"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel/accessibility",
+      "path": "/building-blocks/core/components/ui-shell-right-panel/accessibility",
+      "title": "UI shell right panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "a2e10c3c3d4612a5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel/code",
+      "path": "/building-blocks/core/components/ui-shell-right-panel/code",
+      "title": "UI shell right panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "32d34f494be4e470"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel/guidelines",
+      "path": "/building-blocks/core/components/ui-shell-right-panel/guidelines",
+      "title": "UI shell right panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "b256409b23ee1a50"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel/specifications",
+      "path": "/building-blocks/core/components/ui-shell-right-panel/specifications",
+      "title": "UI shell right panel",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-10-02",
+      "hash": "0dc51e8774bbc7d0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/common-actions",
+      "path": "/building-blocks/core/patterns/common-actions",
+      "title": "Common actions",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "996d98d1c6da8857"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/dialogs",
+      "path": "/building-blocks/core/patterns/dialogs",
+      "title": "Dialogs",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "77645df086c9f9d0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/disabled-states",
+      "path": "/building-blocks/core/patterns/disabled-states",
+      "title": "Disabled states",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "1cf2dca8f13e8e2b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/disclosures",
+      "path": "/building-blocks/core/patterns/disclosures",
+      "title": "Disclosures",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "69b84d82e55e67a5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states",
+      "path": "/building-blocks/core/patterns/empty-states",
+      "title": "Empty states",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "a9602995580a1457"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/filtering",
+      "path": "/building-blocks/core/patterns/filtering",
+      "title": "Filtering",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "fb1e1716de1afdd0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/fluid-styles",
+      "path": "/building-blocks/core/patterns/fluid-styles",
+      "title": "Fluid styles",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "50c2b448f5aaa6a1"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/forms",
+      "path": "/building-blocks/core/patterns/forms",
+      "title": "Forms",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "0fa34d093cb8fc7d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/global-header",
+      "path": "/building-blocks/core/patterns/global-header",
+      "title": "Global header",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "476662734e94fe33"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/loading",
+      "path": "/building-blocks/core/patterns/loading",
+      "title": "Loading",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-11",
+      "hash": "f1077f5559270b20"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/login",
+      "path": "/building-blocks/core/patterns/login",
+      "title": "Login",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "9ada9655c11d257b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/notifications",
+      "path": "/building-blocks/core/patterns/notifications",
+      "title": "Notifications",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "990dea5534789983"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/overflow-content",
+      "path": "/building-blocks/core/patterns/overflow-content",
+      "title": "Overflow content",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "d383c107546c752b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/overview",
+      "path": "/building-blocks/core/patterns/overview",
+      "title": "Overview",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "aee8528cf7a4c723"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/read-only-states",
+      "path": "/building-blocks/core/patterns/read-only-states",
+      "title": "Read-only states",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "1dc3effc0e2386af"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/search",
+      "path": "/building-blocks/core/patterns/search",
+      "title": "Search",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "2d4648410dec0f15"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/status-indicators",
+      "path": "/building-blocks/core/patterns/status-indicators",
+      "title": "Status indicators",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "a191bd90593fa43b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/core/patterns/text-toolbar",
+      "path": "/building-blocks/core/patterns/text-toolbar",
+      "title": "Text toolbar",
+      "section": "components",
+      "kind": "component",
+      "lastmod": "2026-08-12",
+      "hash": "dc63eecc1afb7772"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/axes-and-labels",
+      "path": "/building-blocks/data-visualization/axes-and-labels",
+      "title": "Axes and labels",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "faa37184119771d8"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/chart-anatomy",
+      "path": "/building-blocks/data-visualization/chart-anatomy",
+      "title": "Chart anatomy",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "80474324c2d10eea"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/color-palettes",
+      "path": "/building-blocks/data-visualization/color-palettes",
+      "title": "Color palettes",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "9e6fcd9ad5708496"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/dashboards",
+      "path": "/building-blocks/data-visualization/dashboards",
+      "title": "Dashboards",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "625dfab37a3e6386"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/flow-charts",
+      "path": "/building-blocks/data-visualization/flow-charts",
+      "title": "Flow charts",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-10-06",
+      "hash": "7a9b57f61c469a7d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/gantt-charts",
+      "path": "/building-blocks/data-visualization/gantt-charts",
+      "title": "Gantt charts",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "ba87dc7d27f4a033"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/legends",
+      "path": "/building-blocks/data-visualization/legends",
+      "title": "Legends",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "ac398f8e76978157"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/overview",
+      "path": "/building-blocks/data-visualization/overview",
+      "title": "Overview",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-10-06",
+      "hash": "a83f94dc548b8fe7"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/simple-charts",
+      "path": "/building-blocks/data-visualization/simple-charts",
+      "title": "Simple charts",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "5b3487d6cf59c51d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/data-visualization/spatial-charts",
+      "path": "/building-blocks/data-visualization/spatial-charts",
+      "title": "Spatial charts",
+      "section": "data-visualization",
+      "kind": "doc",
+      "lastmod": "2026-09-17",
+      "hash": "8e1eefdd2c03cbe6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/code",
+      "path": "/building-blocks/foundations/2x-grid/code",
+      "title": "2x Grid",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "2d0cedbe4ab5d061"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/guidelines",
+      "path": "/building-blocks/foundations/2x-grid/guidelines",
+      "title": "2x Grid",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "0a96d206e913156f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/overview",
+      "path": "/building-blocks/foundations/2x-grid/overview",
+      "title": "2x Grid",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "8b9a87c44a0d5cc9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/color",
+      "path": "/building-blocks/foundations/accessibility/color",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "552f16dcc893f37d"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/developers",
+      "path": "/building-blocks/foundations/accessibility/developers",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "eb4f1d183cb6f0c2"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/keyboard",
+      "path": "/building-blocks/foundations/accessibility/keyboard",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "40cefdd829ae07ba"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/overview",
+      "path": "/building-blocks/foundations/accessibility/overview",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "f175bc7a4f522b84"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+      "path": "/building-blocks/foundations/carbon-for-ai",
+      "title": "Carbon for AI",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "85b835dda781ab02"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/code",
+      "path": "/building-blocks/foundations/color/code",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "444587f091eebfb9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/guidelines",
+      "path": "/building-blocks/foundations/color/guidelines",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "f89638dd33a43355"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/overview",
+      "path": "/building-blocks/foundations/color/overview",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "5e6c93d37481f1ce"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/color/tokens",
+      "path": "/building-blocks/foundations/color/tokens",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "a45a1414b9940584"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/content",
+      "path": "/building-blocks/foundations/content",
+      "title": "Content",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-30",
+      "hash": "a604bfb46c9756c0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/icons/code",
+      "path": "/building-blocks/foundations/icons/code",
+      "title": "Icons",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "88a36f2d4bad00af"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/icons/guidelines",
+      "path": "/building-blocks/foundations/icons/guidelines",
+      "title": "Icons",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "64911721e9a76c0a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/icons/library",
+      "path": "/building-blocks/foundations/icons/library",
+      "title": "Icons",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "2d3f9cf456a89ea5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/choreography",
+      "path": "/building-blocks/foundations/motion/choreography",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "d60efb56330c72c8"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/code",
+      "path": "/building-blocks/foundations/motion/code",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "16f8ba4350af4385"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
+      "path": "/building-blocks/foundations/motion/overview",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "9bf534226c7b1ea5"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/pictograms/code",
+      "path": "/building-blocks/foundations/pictograms/code",
+      "title": "Pictograms",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "c7c8be4b96ed306b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/pictograms/guidelines",
+      "path": "/building-blocks/foundations/pictograms/guidelines",
+      "title": "Pictograms",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "3537ddf6c0158365"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/pictograms/library",
+      "path": "/building-blocks/foundations/pictograms/library",
+      "title": "Pictograms",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-25",
+      "hash": "dda081b8b3c6460f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/code",
+      "path": "/building-blocks/foundations/spacing/code",
+      "title": "Spacing",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-30",
+      "hash": "7a05d8ebe914aa1b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview",
+      "path": "/building-blocks/foundations/spacing/overview",
+      "title": "Spacing",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-30",
+      "hash": "52a7d42630b581cc"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/code",
+      "path": "/building-blocks/foundations/themes/code",
+      "title": "Themes",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "6c89d6c0da6e08bf"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+      "path": "/building-blocks/foundations/themes/overview",
+      "title": "Themes",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-12",
+      "hash": "a80623cfb1a33c10"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/code",
+      "path": "/building-blocks/foundations/typography/code",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-29",
+      "hash": "6db08d190bba74d1"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview",
+      "path": "/building-blocks/foundations/typography/overview",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-29",
+      "hash": "34fe33717ac9695f"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies",
+      "path": "/building-blocks/foundations/typography/style-strategies",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-29",
+      "hash": "3b37b6020e5c8b1e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets",
+      "path": "/building-blocks/foundations/typography/type-sets",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-29",
+      "hash": "967f0ef5b249c5bb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/buy",
+      "path": "/building-experiences/buy",
+      "title": "Buy",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "eec92056f8425bf0"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/discover",
+      "path": "/building-experiences/discover",
+      "title": "Discover",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "9980db7f6c7eaabc"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/end-use",
+      "path": "/building-experiences/end-use",
+      "title": "End use",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-08-19",
+      "hash": "1943a82197fac969"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/expand",
+      "path": "/building-experiences/expand",
+      "title": "Expand",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "ba9c6983b42a1695"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/get-help",
+      "path": "/building-experiences/get-help",
+      "title": "Get help",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-08-19",
+      "hash": "67ee26974076490a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/learn",
+      "path": "/building-experiences/learn",
+      "title": "Learn",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "ec92e71f7e1dd137"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard",
+      "path": "/building-experiences/onboard",
+      "title": "Onboard",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-08-14",
+      "hash": "1acce41d4820c7cb"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/craft-a-seamless-onboarding-journey",
+      "path": "/building-experiences/onboard/articles/craft-a-seamless-onboarding-journey",
+      "title": "Craft a seamless onboarding journey",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "cc6285a2fb7ef4d6"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/create-a-memorable-product-experience",
+      "path": "/building-experiences/onboard/articles/create-a-memorable-product-experience",
+      "title": "Create a memorable product experience",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "7f7635d61db76489"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/create-consistency-across-onboarding-emails",
+      "path": "/building-experiences/onboard/articles/create-consistency-across-onboarding-emails",
+      "title": "Create consistency across onboarding emails",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "8e9c329e6e6b9433"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/design-a-paid-onboarding-experience",
+      "path": "/building-experiences/onboard/articles/design-a-paid-onboarding-experience",
+      "title": "Design a paid onboarding experience",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "896d0df21db33c95"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/design-a-trial-onboarding-experience",
+      "path": "/building-experiences/onboard/articles/design-a-trial-onboarding-experience",
+      "title": "Design a trial onboarding experience",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "f8c8c1e271d5b442"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/design-help-resources-for-seamless-problem-solving",
+      "path": "/building-experiences/onboard/articles/design-help-resources-for-seamless-problem-solving",
+      "title": "Design help resources for seamless problem solving",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "1b34b3b5d9793a50"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/introduction-to-onboarding",
+      "path": "/building-experiences/onboard/articles/introduction-to-onboarding",
+      "title": "Introduction to onboarding",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "54b7c1dbc59d626b"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/onboard-for-every-stage-of-the-users-journey",
+      "path": "/building-experiences/onboard/articles/onboard-for-every-stage-of-the-users-journey",
+      "title": "Onboard for every stage of the user’s journey",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "5f233d45725b6f74"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/personalize-your-onboarding-experience",
+      "path": "/building-experiences/onboard/articles/personalize-your-onboarding-experience",
+      "title": "Personalize your onboarding experience",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "80cf4b9b0dfd4b7a"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/articles/tools-for-designing-onboarding-experiences",
+      "path": "/building-experiences/onboard/articles/tools-for-designing-onboarding-experiences",
+      "title": "Tools for designing onboarding experiences",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "86da800dcbf660a4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/tutorials/show-whats-new-to-maintain-user-engagement",
+      "path": "/building-experiences/onboard/tutorials/show-whats-new-to-maintain-user-engagement",
+      "title": "Show What’s new to maintain user engagement",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "b504c4691e15ddab"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/onboard/tutorials/use-personalization-to-tailor-a-users-first-product-steps",
+      "path": "/building-experiences/onboard/tutorials/use-personalization-to-tailor-a-users-first-product-steps",
+      "title": "Use personalization to tailor a user’s first product steps",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-12-21",
+      "hash": "bd1aa52f51650a5e"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/overview",
+      "path": "/building-experiences/overview",
+      "title": "Overview",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-10",
+      "hash": "5f55e2e5e850f8c4"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/try",
+      "path": "/building-experiences/try",
+      "title": "Try",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "9d1691a4f03e1c23"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/building-experiences/use",
+      "path": "/building-experiences/use",
+      "title": "Use",
+      "section": "experiences",
+      "kind": "pattern",
+      "lastmod": "2026-07-09",
+      "hash": "0e57d8323d9e61a9"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+      "path": "/getting-started/about-carbon",
+      "title": "Getting Started About Carbon",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-25"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/concepts",
+      "path": "/getting-started/carbon-mcp/concepts",
+      "title": "Getting Started Carbon Mcp Concepts",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-25"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/onboarding-and-setup",
+      "path": "/getting-started/carbon-mcp/onboarding-and-setup",
+      "title": "Getting Started Carbon Mcp Onboarding and Setup",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview",
+      "path": "/getting-started/carbon-mcp/overview",
+      "title": "Getting Started Carbon Mcp Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-28"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/prompts",
+      "path": "/getting-started/carbon-mcp/prompts",
+      "title": "Getting Started Carbon Mcp Prompts",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-28"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/token-conservation",
+      "path": "/getting-started/carbon-mcp/token-conservation",
+      "title": "Getting Started Carbon Mcp Token Conservation",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/contributing/carbon-labs",
+      "path": "/getting-started/contributing/carbon-labs",
+      "title": "Getting Started Contributing Carbon Labs",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/contributing/component-checklist",
+      "path": "/getting-started/contributing/component-checklist",
+      "title": "Getting Started Contributing Component Checklist",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/contributing/enhancing-components",
+      "path": "/getting-started/contributing/enhancing-components",
+      "title": "Getting Started Contributing Enhancing Components",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-26"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+      "path": "/getting-started/contributing/overview",
+      "title": "Getting Started Contributing Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/contributing/product-development-lifecycle",
+      "path": "/getting-started/contributing/product-development-lifecycle",
+      "title": "Getting Started Contributing Product Development Lifecycle",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-10-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/designing/design-resources",
+      "path": "/getting-started/designing/design-resources",
+      "title": "Getting Started Designing Design Resources",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-07-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/designing/overview",
+      "path": "/getting-started/designing/overview",
+      "title": "Getting Started Designing Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-25"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/additional-resources",
+      "path": "/getting-started/developing/additional-resources",
+      "title": "Getting Started Developing Additional Resources",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-27"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/carbon-core/community",
+      "path": "/getting-started/developing/carbon-core/community",
+      "title": "Getting Started Developing Carbon Core Community",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/carbon-core/react",
+      "path": "/getting-started/developing/carbon-core/react",
+      "title": "Getting Started Developing Carbon Core React",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/carbon-core/web-components",
+      "path": "/getting-started/developing/carbon-core/web-components",
+      "title": "Getting Started Developing Carbon Core Web Components",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/overview",
+      "path": "/getting-started/developing/overview",
+      "title": "Getting Started Developing Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/faq",
+      "path": "/getting-started/developing/react-tutorial/faq",
+      "title": "Getting Started Developing React Tutorial Faq",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/overview",
+      "path": "/getting-started/developing/react-tutorial/overview",
+      "title": "Getting Started Developing React Tutorial Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/step-1",
+      "path": "/getting-started/developing/react-tutorial/step-1",
+      "title": "Getting Started Developing React Tutorial Step 1",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/step-2",
+      "path": "/getting-started/developing/react-tutorial/step-2",
+      "title": "Getting Started Developing React Tutorial Step 2",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/step-3",
+      "path": "/getting-started/developing/react-tutorial/step-3",
+      "title": "Getting Started Developing React Tutorial Step 3",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/step-4",
+      "path": "/getting-started/developing/react-tutorial/step-4",
+      "title": "Getting Started Developing React Tutorial Step 4",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/step-5",
+      "path": "/getting-started/developing/react-tutorial/step-5",
+      "title": "Getting Started Developing React Tutorial Step 5",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/react-tutorial/wrapping-up",
+      "path": "/getting-started/developing/react-tutorial/wrapping-up",
+      "title": "Getting Started Developing React Tutorial Wrapping Up",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-06-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/overview",
+      "path": "/getting-started/developing/web-components-tutorial/overview",
+      "title": "Getting Started Developing Web Components Tutorial Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/step-1",
+      "path": "/getting-started/developing/web-components-tutorial/step-1",
+      "title": "Getting Started Developing Web Components Tutorial Step 1",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/step-2",
+      "path": "/getting-started/developing/web-components-tutorial/step-2",
+      "title": "Getting Started Developing Web Components Tutorial Step 2",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/step-3",
+      "path": "/getting-started/developing/web-components-tutorial/step-3",
+      "title": "Getting Started Developing Web Components Tutorial Step 3",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/step-4",
+      "path": "/getting-started/developing/web-components-tutorial/step-4",
+      "title": "Getting Started Developing Web Components Tutorial Step 4",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/developing/web-components-tutorial/step-5",
+      "path": "/getting-started/developing/web-components-tutorial/step-5",
+      "title": "Getting Started Developing Web Components Tutorial Step 5",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/migrating/faqs",
+      "path": "/getting-started/migrating/faqs",
+      "title": "Getting Started Migrating Faqs",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/migrating/guide/design",
+      "path": "/getting-started/migrating/guide/design",
+      "title": "Getting Started Migrating Guide Design",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/migrating/guide/develop",
+      "path": "/getting-started/migrating/guide/develop",
+      "title": "Getting Started Migrating Guide Develop",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/getting-started/migrating/guide/overview",
+      "path": "/getting-started/migrating/guide/overview",
+      "title": "Getting Started Migrating Guide Overview",
+      "section": "getting-started",
+      "kind": "guide",
+      "lastmod": "2026-09-30"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/search",
+      "path": "/search",
+      "title": "Search",
+      "section": "search",
+      "kind": "other",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/support/certificate-of-originality",
+      "path": "/support/certificate-of-originality",
+      "title": "Support Certificate of Originality",
+      "section": "support",
+      "kind": "support",
+      "lastmod": "2026-07-01"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/support/contact-us",
+      "path": "/support/contact-us",
+      "title": "Support Contact Us",
+      "section": "support",
+      "kind": "support",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/support/faqs",
+      "path": "/support/faqs",
+      "title": "Support Faqs",
+      "section": "support",
+      "kind": "support",
+      "lastmod": "2026-09-17"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/tutorials",
+      "path": "/tutorials",
+      "title": "Tutorials",
+      "section": "tutorials",
+      "kind": "tutorial",
+      "lastmod": "2026-12-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/tutorials/show-whats-new-to-maintain-user-engagement",
+      "path": "/tutorials/show-whats-new-to-maintain-user-engagement",
+      "title": "Tutorials Show Whats New to Maintain User Engagement",
+      "section": "tutorials",
+      "kind": "tutorial",
+      "lastmod": "2026-11-18"
+    },
+    {
+      "url": "https://www.carbondesignsystem.com/tutorials/use-personalization-to-tailor-a-users-first-product-steps",
+      "path": "/tutorials/use-personalization-to-tailor-a-users-first-product-steps",
+      "title": "Tutorials Use Personalization to Tailor A Users First Product Steps",
+      "section": "tutorials",
+      "kind": "tutorial",
+      "lastmod": "2026-10-20"
+    }
+  ]
+}

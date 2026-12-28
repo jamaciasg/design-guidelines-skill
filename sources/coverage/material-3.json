@@ -1,0 +1,3165 @@
+{
+  "schemaVersion": 1,
+  "system": "material-3",
+  "name": "Material Design 3",
+  "entryUrl": "https://m3.material.io/",
+  "fetchedAt": "2026-12-28",
+  "firstIndexedAt": "2026-12-28",
+  "sourceVersion": "2026-12-17_12-20-16",
+  "totalPages": 386,
+  "bySection": {
+    "articles": 7,
+    "blog": 113,
+    "components": 150,
+    "develop": 5,
+    "foundations": 72,
+    "overview": 1,
+    "styles": 38
+  },
+  "byKind": {
+    "article": 7,
+    "blog": 113,
+    "doc": 265,
+    "index": 1
+  },
+  "notes": [
+    "Material content version: 2026-12-17_12-20-16.",
+    "Documentation text is read from grouped page JSON; sitemap tab URLs may share one content file."
+  ],
+  "pages": [
+    {
+      "url": "https://m3.material.io/",
+      "path": "/",
+      "title": "Material Design 3 overview",
+      "section": "overview",
+      "kind": "index",
+      "lastmod": "2026-12-17",
+      "contentId": "a513b32c-174e-4b85-8553-60701c021797.json"
+    },
+    {
+      "url": "https://m3.material.io/2026-wrapped",
+      "path": "/2026-wrapped",
+      "title": "2026 Wrapped",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-12-16",
+      "contentId": "00f3ffbd-d863-48fb-b8be-21ff5951b155.json"
+    },
+    {
+      "url": "https://m3.material.io/blog",
+      "path": "/blog",
+      "title": "Blog",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2026-12-17",
+      "contentId": "3d61a289-baf3-444d-8ed7-f2ad681ea9a5.json"
+    },
+    {
+      "url": "https://m3.material.io/blog/2023-google-fonts-redesign",
+      "path": "/blog/2023-google-fonts-redesign",
+      "title": "Blog 2023 Google Fonts Redesign",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-09-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/24-hour-clock-design-research",
+      "path": "/blog/24-hour-clock-design-research",
+      "title": "Blog 24 Hour Clock Design Research",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-12-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/5-steps-large-screen-apps",
+      "path": "/blog/5-steps-large-screen-apps",
+      "title": "Blog 5 Steps Large Screen Apps",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-05-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/accessibility-awareness-day-2022",
+      "path": "/blog/accessibility-awareness-day-2022",
+      "title": "Blog Accessibility Awareness Day 2022",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-dark-theme-tutorial",
+      "path": "/blog/android-dark-theme-tutorial",
+      "title": "Blog Android Dark Theme Tutorial",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-08-26"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-material-motion",
+      "path": "/blog/android-material-motion",
+      "title": "Blog Android Material Motion",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-material-theme-color",
+      "path": "/blog/android-material-theme-color",
+      "title": "Blog Android Material Theme Color",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-material-theme-shape",
+      "path": "/blog/android-material-theme-shape",
+      "title": "Blog Android Material Theme Shape",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-material-theme-type",
+      "path": "/blog/android-material-theme-type",
+      "title": "Blog Android Material Theme Type",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-10-0",
+      "path": "/blog/android-stable-release-1-10-0",
+      "title": "Blog Android Stable Release 1 10 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-10-25"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-12-0",
+      "path": "/blog/android-stable-release-1-12-0",
+      "title": "Blog Android Stable Release 1 12 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-05-08"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-2",
+      "path": "/blog/android-stable-release-1-2",
+      "title": "Blog Android Stable Release 1 2",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-08-04"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-3-0",
+      "path": "/blog/android-stable-release-1-3-0",
+      "title": "Blog Android Stable Release 1 3 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-02-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-4",
+      "path": "/blog/android-stable-release-1-4",
+      "title": "Blog Android Stable Release 1 4",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-07-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-5",
+      "path": "/blog/android-stable-release-1-5",
+      "title": "Blog Android Stable Release 1 5",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-02-17"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-6-1",
+      "path": "/blog/android-stable-release-1-6-1",
+      "title": "Blog Android Stable Release 1 6 1",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-07-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-7-0",
+      "path": "/blog/android-stable-release-1-7-0",
+      "title": "Blog Android Stable Release 1 7 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-20"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-8-0",
+      "path": "/blog/android-stable-release-1-8-0",
+      "title": "Blog Android Stable Release 1 8 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-02-02"
+    },
+    {
+      "url": "https://m3.material.io/blog/android-stable-release-1-9-0",
+      "path": "/blog/android-stable-release-1-9-0",
+      "title": "Blog Android Stable Release 1 9 0",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-17"
+    },
+    {
+      "url": "https://m3.material.io/blog/announcing-material-you",
+      "path": "/blog/announcing-material-you",
+      "title": "Blog Announcing Material You",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-05-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/asset-people-1",
+      "path": "/blog/asset-people-1",
+      "title": "Blog Asset People 1",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-03-17"
+    },
+    {
+      "url": "https://m3.material.io/blog/asset-people-2",
+      "path": "/blog/asset-people-2",
+      "title": "Blog Asset People 2",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-03-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/asset-people-3",
+      "path": "/blog/asset-people-3",
+      "title": "Blog Asset People 3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-03-31"
+    },
+    {
+      "url": "https://m3.material.io/blog/atkinson-hyperlegible-design",
+      "path": "/blog/atkinson-hyperlegible-design",
+      "title": "Blog Atkinson Hyperlegible Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-06-09"
+    },
+    {
+      "url": "https://m3.material.io/blog/color-fonts-are-here",
+      "path": "/blog/color-fonts-are-here",
+      "title": "Blog Color Fonts Are Here",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-09-13"
+    },
+    {
+      "url": "https://m3.material.io/blog/dark-theme-design-tutorial-video",
+      "path": "/blog/dark-theme-design-tutorial-video",
+      "title": "Blog Dark Theme Design Tutorial Video",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-06-30"
+    },
+    {
+      "url": "https://m3.material.io/blog/data-visualization-accessibility",
+      "path": "/blog/data-visualization-accessibility",
+      "title": "Blog Data Visualization Accessibility",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-11-08"
+    },
+    {
+      "url": "https://m3.material.io/blog/derek-brahney-interview",
+      "path": "/blog/derek-brahney-interview",
+      "title": "Blog Derek Brahney Interview",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-07-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/design-material-theme-color",
+      "path": "/blog/design-material-theme-color",
+      "title": "Blog Design Material Theme Color",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/design-material-theme-shape",
+      "path": "/blog/design-material-theme-shape",
+      "title": "Blog Design Material Theme Shape",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/design-material-theme-type",
+      "path": "/blog/design-material-theme-type",
+      "title": "Blog Design Material Theme Type",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/designer-toolbox-figma-android-studio-relay",
+      "path": "/blog/designer-toolbox-figma-android-studio-relay",
+      "title": "Blog Designer Toolbox Figma Android Studio Relay",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-26"
+    },
+    {
+      "url": "https://m3.material.io/blog/designing-text-visual-acuity-research",
+      "path": "/blog/designing-text-visual-acuity-research",
+      "title": "Blog Designing Text Visual Acuity Research",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-03-11"
+    },
+    {
+      "url": "https://m3.material.io/blog/designtocode",
+      "path": "/blog/designtocode",
+      "title": "Blog Designtocode",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-10-27"
+    },
+    {
+      "url": "https://m3.material.io/blog/device-metrics",
+      "path": "/blog/device-metrics",
+      "title": "Blog Device Metrics",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-05-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/digital-wellbeing-design-systems",
+      "path": "/blog/digital-wellbeing-design-systems",
+      "title": "Blog Digital Wellbeing Design Systems",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/digital-wellbeing-face-retouching",
+      "path": "/blog/digital-wellbeing-face-retouching",
+      "title": "Blog Digital Wellbeing Face Retouching",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-10-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/digital-wellbeing-ux-principles",
+      "path": "/blog/digital-wellbeing-ux-principles",
+      "title": "Blog Digital Wellbeing Ux Principles",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-17"
+    },
+    {
+      "url": "https://m3.material.io/blog/dynamic-color-harmony",
+      "path": "/blog/dynamic-color-harmony",
+      "title": "Blog Dynamic Color Harmony",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-02-10"
+    },
+    {
+      "url": "https://m3.material.io/blog/finding-ethical-design",
+      "path": "/blog/finding-ethical-design",
+      "title": "Blog Finding Ethical Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-12-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/fonts-are-software-video",
+      "path": "/blog/fonts-are-software-video",
+      "title": "Blog Fonts Are Software Video",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-08-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/get-google-fonts-update",
+      "path": "/blog/get-google-fonts-update",
+      "title": "Blog Get Google Fonts Update",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-02-12"
+    },
+    {
+      "url": "https://m3.material.io/blog/get-started",
+      "path": "/blog/get-started",
+      "title": "Blog Get Started",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2026-11-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-design-tutorial-video",
+      "path": "/blog/google-design-tutorial-video",
+      "title": "Blog Google Design Tutorial Video",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2019-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-fonts-dark-theme",
+      "path": "/blog/google-fonts-dark-theme",
+      "title": "Blog Google Fonts Dark Theme",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-02-22"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-fonts-knowledge",
+      "path": "/blog/google-fonts-knowledge",
+      "title": "Blog Google Fonts Knowledge",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-12-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-fonts-material-icons",
+      "path": "/blog/google-fonts-material-icons",
+      "title": "Blog Google Fonts Material Icons",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-03-02"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-fonts-pairing-figma",
+      "path": "/blog/google-fonts-pairing-figma",
+      "title": "Blog Google Fonts Pairing Figma",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-06-02"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-io-2024",
+      "path": "/blog/google-io-2024",
+      "title": "Blog Google Io 2024",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-04-30"
+    },
+    {
+      "url": "https://m3.material.io/blog/google-material-custom-theme",
+      "path": "/blog/google-material-custom-theme",
+      "title": "Blog Google Material Custom Theme",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2018-05-09"
+    },
+    {
+      "url": "https://m3.material.io/blog/how-to-gemini-app-compose-material-design-3",
+      "path": "/blog/how-to-gemini-app-compose-material-design-3",
+      "title": "Blog How to Gemini App Compose Material Design 3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-05-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/how-to-make-text-more-accessible",
+      "path": "/blog/how-to-make-text-more-accessible",
+      "title": "Blog How to Make Text More Accessible",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-12"
+    },
+    {
+      "url": "https://m3.material.io/blog/inclusive-imagery-at-google",
+      "path": "/blog/inclusive-imagery-at-google",
+      "title": "Blog Inclusive Imagery At Google",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-09-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/interview-oddfellows-m3-art-style",
+      "path": "/blog/interview-oddfellows-m3-art-style",
+      "title": "Blog Interview Oddfellows M3 Art Style",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-01-27"
+    },
+    {
+      "url": "https://m3.material.io/blog/introducing-symbols",
+      "path": "/blog/introducing-symbols",
+      "title": "Blog Introducing Symbols",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-04-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/jamie-chung-photography-interview",
+      "path": "/blog/jamie-chung-photography-interview",
+      "title": "Blog Jamie Chung Photography Interview",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-08-25"
+    },
+    {
+      "url": "https://m3.material.io/blog/jetpack-compose-beta",
+      "path": "/blog/jetpack-compose-beta",
+      "title": "Blog Jetpack Compose Beta",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-02-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/jetpack-compose-catalog",
+      "path": "/blog/jetpack-compose-catalog",
+      "title": "Blog Jetpack Compose Catalog",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-05-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/localization-principles-techniques",
+      "path": "/blog/localization-principles-techniques",
+      "title": "Blog Localization Principles Techniques",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-08-30"
+    },
+    {
+      "url": "https://m3.material.io/blog/m3-a11y",
+      "path": "/blog/m3-a11y",
+      "title": "Blog M3 A11y",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-11"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-carousel-research-design",
+      "path": "/blog/material-3-carousel-research-design",
+      "title": "Blog Material 3 Carousel Research Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-10"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-compose-1-1",
+      "path": "/blog/material-3-compose-1-1",
+      "title": "Blog Material 3 Compose 1 1",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-10"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-compose-1-2",
+      "path": "/blog/material-3-compose-1-2",
+      "title": "Blog Material 3 Compose 1 2",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-02-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-compose-1-3",
+      "path": "/blog/material-3-compose-1-3",
+      "title": "Blog Material 3 Compose 1 3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-09-10"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-compose-stable",
+      "path": "/blog/material-3-compose-stable",
+      "title": "Blog Material 3 Compose Stable",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-figma-design-kit",
+      "path": "/blog/material-3-figma-design-kit",
+      "title": "Blog Material 3 Figma Design Kit",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-3-slot-components-figma",
+      "path": "/blog/material-3-slot-components-figma",
+      "title": "Blog Material 3 Slot Components Figma",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-11-04"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-ads-2022",
+      "path": "/blog/material-ads-2022",
+      "title": "Blog Material Ads 2022",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-density-web",
+      "path": "/blog/material-density-web",
+      "title": "Blog Material Density Web",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-01-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-2022-roundup",
+      "path": "/blog/material-design-2022-roundup",
+      "title": "Blog Material Design 2022 Roundup",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-12-15"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-awards-2021",
+      "path": "/blog/material-design-awards-2021",
+      "title": "Blog Material Design Awards 2021",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-09-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-blog-welcome",
+      "path": "/blog/material-design-blog-welcome",
+      "title": "Blog Material Design Blog Welcome",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-09-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-for-large-screens",
+      "path": "/blog/material-design-for-large-screens",
+      "title": "Blog Material Design for Large Screens",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-05-14"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-wordpress-plugin",
+      "path": "/blog/material-design-wordpress-plugin",
+      "title": "Blog Material Design Wordpress Plugin",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-02-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-wordpress-plugin-030",
+      "path": "/blog/material-design-wordpress-plugin-030",
+      "title": "Blog Material Design Wordpress Plugin 030",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-01-05"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-xr-dev-preview",
+      "path": "/blog/material-design-xr-dev-preview",
+      "title": "Blog Material Design Xr Dev Preview",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-12-12"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-design-youtube-channel",
+      "path": "/blog/material-design-youtube-channel",
+      "title": "Blog Material Design Youtube Channel",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-10-20"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-google-io21",
+      "path": "/blog/material-google-io21",
+      "title": "Blog Material Google Io21",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-05-06"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-google-io22",
+      "path": "/blog/material-google-io22",
+      "title": "Blog Material Google Io22",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-11"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-google-io23",
+      "path": "/blog/material-google-io23",
+      "title": "Blog Material Google Io23",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-01"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-icons-sehee-lee-interview",
+      "path": "/blog/material-icons-sehee-lee-interview",
+      "title": "Blog Material Icons Sehee Lee Interview",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-11"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-io-redesign",
+      "path": "/blog/material-io-redesign",
+      "title": "Blog Material Io Redesign",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-partner-studies",
+      "path": "/blog/material-partner-studies",
+      "title": "Blog Material Partner Studies",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2018-05-08"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-theme-builder",
+      "path": "/blog/material-theme-builder",
+      "title": "Blog Material Theme Builder",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-10-27"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-theme-builder-2-color-match",
+      "path": "/blog/material-theme-builder-2-color-match",
+      "title": "Blog Material Theme Builder 2 Color Match",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-12-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/material-you-large-screens",
+      "path": "/blog/material-you-large-screens",
+      "title": "Blog Material You Large Screens",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-04-29"
+    },
+    {
+      "url": "https://m3.material.io/blog/mda-2020-winners",
+      "path": "/blog/mda-2020-winners",
+      "title": "Blog Mda 2020 Winners",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-12-14"
+    },
+    {
+      "url": "https://m3.material.io/blog/mda-2021-winners",
+      "path": "/blog/mda-2021-winners",
+      "title": "Blog Mda 2021 Winners",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-12-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/migrate-android-material-components",
+      "path": "/blog/migrate-android-material-components",
+      "title": "Blog Migrate Android Material Components",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-04-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/migrating-material-3",
+      "path": "/blog/migrating-material-3",
+      "title": "Blog Migrating Material 3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-10-27"
+    },
+    {
+      "url": "https://m3.material.io/blog/motion-research-container-transform",
+      "path": "/blog/motion-research-container-transform",
+      "title": "Blog Motion Research Container Transform",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-01-20"
+    },
+    {
+      "url": "https://m3.material.io/blog/noto-announcement",
+      "path": "/blog/noto-announcement",
+      "title": "Blog Noto Announcement",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-09-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/readability-consortium",
+      "path": "/blog/readability-consortium",
+      "title": "Blog Readability Consortium",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-02-15"
+    },
+    {
+      "url": "https://m3.material.io/blog/readability-research",
+      "path": "/blog/readability-research",
+      "title": "Blog Readability Research",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-11"
+    },
+    {
+      "url": "https://m3.material.io/blog/readex-pro-legibility-arabic-type-design",
+      "path": "/blog/readex-pro-legibility-arabic-type-design",
+      "title": "Blog Readex Pro Legibility Arabic Type Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-03-09"
+    },
+    {
+      "url": "https://m3.material.io/blog/reduce-reflow-with-web-fonts",
+      "path": "/blog/reduce-reflow-with-web-fonts",
+      "title": "Blog Reduce Reflow With Web Fonts",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-09-09"
+    },
+    {
+      "url": "https://m3.material.io/blog/relay-in-alpha",
+      "path": "/blog/relay-in-alpha",
+      "title": "Blog Relay in Alpha",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-10-24"
+    },
+    {
+      "url": "https://m3.material.io/blog/relay-ravn-case-study",
+      "path": "/blog/relay-ravn-case-study",
+      "title": "Blog Relay Ravn Case Study",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-02-02"
+    },
+    {
+      "url": "https://m3.material.io/blog/research-state-of-design-systems-2020",
+      "path": "/blog/research-state-of-design-systems-2020",
+      "title": "Blog Research State of Design Systems 2020",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-12-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/roboto-flex",
+      "path": "/blog/roboto-flex",
+      "title": "Blog Roboto Flex",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-05-05"
+    },
+    {
+      "url": "https://m3.material.io/blog/roboto-serif",
+      "path": "/blog/roboto-serif",
+      "title": "Blog Roboto Serif",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-02-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/science-of-color-design",
+      "path": "/blog/science-of-color-design",
+      "title": "Blog Science of Color Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2022-02-17"
+    },
+    {
+      "url": "https://m3.material.io/blog/search.html",
+      "path": "/blog/search.html",
+      "title": "Blog Search",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2026-11-18"
+    },
+    {
+      "url": "https://m3.material.io/blog/shantell-martin-variable-font",
+      "path": "/blog/shantell-martin-variable-font",
+      "title": "Blog Shantell Martin Variable Font",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-03-07"
+    },
+    {
+      "url": "https://m3.material.io/blog/sil-typefaces",
+      "path": "/blog/sil-typefaces",
+      "title": "Blog Sil Typefaces",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-03-22"
+    },
+    {
+      "url": "https://m3.material.io/blog/start-building-with-material-you",
+      "path": "/blog/start-building-with-material-you",
+      "title": "Blog Start Building With Material You",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-10-27"
+    },
+    {
+      "url": "https://m3.material.io/blog/ten-steps-ios-android-design",
+      "path": "/blog/ten-steps-ios-android-design",
+      "title": "Blog Ten Steps Ios Android Design",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-04-16"
+    },
+    {
+      "url": "https://m3.material.io/blog/testing-material-3",
+      "path": "/blog/testing-material-3",
+      "title": "Blog Testing Material 3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2024-05-13"
+    },
+    {
+      "url": "https://m3.material.io/blog/tone-based-surface-color-m3",
+      "path": "/blog/tone-based-surface-color-m3",
+      "title": "Blog Tone Based Surface Color M3",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-03-23"
+    },
+    {
+      "url": "https://m3.material.io/blog/whats-new-design-kit",
+      "path": "/blog/whats-new-design-kit",
+      "title": "Blog Whats New Design Kit",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2023-05-19"
+    },
+    {
+      "url": "https://m3.material.io/blog/why-we-recommend-material-design-components-android",
+      "path": "/blog/why-we-recommend-material-design-components-android",
+      "title": "Blog Why We Recommend Material Design Components Android",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2020-08-25"
+    },
+    {
+      "url": "https://m3.material.io/blog/year-in-the-life-material-design-advocate",
+      "path": "/blog/year-in-the-life-material-design-advocate",
+      "title": "Blog Year in the Life Material Design Advocate",
+      "section": "blog",
+      "kind": "blog",
+      "lastmod": "2021-04-22"
+    },
+    {
+      "url": "https://m3.material.io/building-with-m3-expressive",
+      "path": "/building-with-m3-expressive",
+      "title": "Building With M3 Expressive",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-12-15",
+      "contentId": "dd671163-5c9d-42c2-9737-048c191ed507.json"
+    },
+    {
+      "url": "https://m3.material.io/components",
+      "path": "/components",
+      "title": "Overview — Components",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17",
+      "contentId": "763ccaaf-ec58-403b-b025-a10cd080fd97.json",
+      "hash": "b1df33f3110cd26d"
+    },
+    {
+      "url": "https://m3.material.io/components/all-buttons",
+      "path": "/components/all-buttons",
+      "title": "All Buttons — All buttons",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17",
+      "contentId": "276f1bd7-d048-49fd-8483-f267f2ece13d.json",
+      "hash": "9e170867234cdc01"
+    },
+    {
+      "url": "https://m3.material.io/components/app-bars/accessibility",
+      "path": "/components/app-bars/accessibility",
+      "title": "App Bars — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/app-bars/guidelines",
+      "path": "/components/app-bars/guidelines",
+      "title": "App Bars — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/app-bars/overview",
+      "path": "/components/app-bars/overview",
+      "title": "App Bars — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/app-bars/specs",
+      "path": "/components/app-bars/specs",
+      "title": "App Bars — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/badges/accessibility",
+      "path": "/components/badges/accessibility",
+      "title": "Badges — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/badges/guidelines",
+      "path": "/components/badges/guidelines",
+      "title": "Badges — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/badges/overview",
+      "path": "/components/badges/overview",
+      "title": "Badges — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/badges/specs",
+      "path": "/components/badges/specs",
+      "title": "Badges — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/bottom-sheets/accessibility",
+      "path": "/components/bottom-sheets/accessibility",
+      "title": "Bottom Sheets — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/bottom-sheets/guidelines",
+      "path": "/components/bottom-sheets/guidelines",
+      "title": "Bottom Sheets — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/bottom-sheets/overview",
+      "path": "/components/bottom-sheets/overview",
+      "title": "Bottom Sheets — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/bottom-sheets/specs",
+      "path": "/components/bottom-sheets/specs",
+      "title": "Bottom Sheets — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/button-groups/accessibility",
+      "path": "/components/button-groups/accessibility",
+      "title": "Button Groups — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/button-groups/guidelines",
+      "path": "/components/button-groups/guidelines",
+      "title": "Button Groups — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/button-groups/overview",
+      "path": "/components/button-groups/overview",
+      "title": "Button Groups — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/button-groups/specs",
+      "path": "/components/button-groups/specs",
+      "title": "Button Groups — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/buttons/accessibility",
+      "path": "/components/buttons/accessibility",
+      "title": "Buttons — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/buttons/guidelines",
+      "path": "/components/buttons/guidelines",
+      "title": "Buttons — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/buttons/overview",
+      "path": "/components/buttons/overview",
+      "title": "Buttons — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/buttons/specs",
+      "path": "/components/buttons/specs",
+      "title": "Buttons — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/cards/accessibility",
+      "path": "/components/cards/accessibility",
+      "title": "Cards — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/cards/guidelines",
+      "path": "/components/cards/guidelines",
+      "title": "Cards — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/cards/overview",
+      "path": "/components/cards/overview",
+      "title": "Cards — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/cards/specs",
+      "path": "/components/cards/specs",
+      "title": "Cards — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/carousel/accessibility",
+      "path": "/components/carousel/accessibility",
+      "title": "Carousel — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/carousel/guidelines",
+      "path": "/components/carousel/guidelines",
+      "title": "Carousel — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/carousel/overview",
+      "path": "/components/carousel/overview",
+      "title": "Carousel — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/carousel/specs",
+      "path": "/components/carousel/specs",
+      "title": "Carousel — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/checkbox/accessibility",
+      "path": "/components/checkbox/accessibility",
+      "title": "Checkbox — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-12"
+    },
+    {
+      "url": "https://m3.material.io/components/checkbox/guidelines",
+      "path": "/components/checkbox/guidelines",
+      "title": "Checkbox — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-12"
+    },
+    {
+      "url": "https://m3.material.io/components/checkbox/overview",
+      "path": "/components/checkbox/overview",
+      "title": "Checkbox — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-12"
+    },
+    {
+      "url": "https://m3.material.io/components/checkbox/specs",
+      "path": "/components/checkbox/specs",
+      "title": "Checkbox — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-12"
+    },
+    {
+      "url": "https://m3.material.io/components/chips/accessibility",
+      "path": "/components/chips/accessibility",
+      "title": "Chips — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/chips/guidelines",
+      "path": "/components/chips/guidelines",
+      "title": "Chips — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/chips/overview",
+      "path": "/components/chips/overview",
+      "title": "Chips — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/chips/specs",
+      "path": "/components/chips/specs",
+      "title": "Chips — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/date-pickers/accessibility",
+      "path": "/components/date-pickers/accessibility",
+      "title": "Date Pickers — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-10-22"
+    },
+    {
+      "url": "https://m3.material.io/components/date-pickers/guidelines",
+      "path": "/components/date-pickers/guidelines",
+      "title": "Date Pickers — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-10-22"
+    },
+    {
+      "url": "https://m3.material.io/components/date-pickers/overview",
+      "path": "/components/date-pickers/overview",
+      "title": "Date Pickers — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-10-22"
+    },
+    {
+      "url": "https://m3.material.io/components/date-pickers/specs",
+      "path": "/components/date-pickers/specs",
+      "title": "Date Pickers — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-10-22"
+    },
+    {
+      "url": "https://m3.material.io/components/dialogs/accessibility",
+      "path": "/components/dialogs/accessibility",
+      "title": "Dialogs — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/dialogs/guidelines",
+      "path": "/components/dialogs/guidelines",
+      "title": "Dialogs — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/dialogs/overview",
+      "path": "/components/dialogs/overview",
+      "title": "Dialogs — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/dialogs/specs",
+      "path": "/components/dialogs/specs",
+      "title": "Dialogs — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/divider/accessibility",
+      "path": "/components/divider/accessibility",
+      "title": "Divider — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/divider/guidelines",
+      "path": "/components/divider/guidelines",
+      "title": "Divider — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/divider/overview",
+      "path": "/components/divider/overview",
+      "title": "Divider — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/divider/specs",
+      "path": "/components/divider/specs",
+      "title": "Divider — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/extended-fab/accessibility",
+      "path": "/components/extended-fab/accessibility",
+      "title": "Extended Fab — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-27"
+    },
+    {
+      "url": "https://m3.material.io/components/extended-fab/guidelines",
+      "path": "/components/extended-fab/guidelines",
+      "title": "Extended Fab — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-27"
+    },
+    {
+      "url": "https://m3.material.io/components/extended-fab/overview",
+      "path": "/components/extended-fab/overview",
+      "title": "Extended Fab — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-27"
+    },
+    {
+      "url": "https://m3.material.io/components/extended-fab/specs",
+      "path": "/components/extended-fab/specs",
+      "title": "Extended Fab — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-27"
+    },
+    {
+      "url": "https://m3.material.io/components/fab-menu/accessibility",
+      "path": "/components/fab-menu/accessibility",
+      "title": "Fab Menu — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/fab-menu/guidelines",
+      "path": "/components/fab-menu/guidelines",
+      "title": "Fab Menu — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/fab-menu/overview",
+      "path": "/components/fab-menu/overview",
+      "title": "Fab Menu — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/fab-menu/specs",
+      "path": "/components/fab-menu/specs",
+      "title": "Fab Menu — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/floating-action-button/accessibility",
+      "path": "/components/floating-action-button/accessibility",
+      "title": "Floating Action Button — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/floating-action-button/guidelines",
+      "path": "/components/floating-action-button/guidelines",
+      "title": "Floating Action Button — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/floating-action-button/overview",
+      "path": "/components/floating-action-button/overview",
+      "title": "Floating Action Button — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/floating-action-button/specs",
+      "path": "/components/floating-action-button/specs",
+      "title": "Floating Action Button — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/icon-buttons/accessibility",
+      "path": "/components/icon-buttons/accessibility",
+      "title": "Icon Buttons — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/icon-buttons/guidelines",
+      "path": "/components/icon-buttons/guidelines",
+      "title": "Icon Buttons — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/icon-buttons/overview",
+      "path": "/components/icon-buttons/overview",
+      "title": "Icon Buttons — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/icon-buttons/specs",
+      "path": "/components/icon-buttons/specs",
+      "title": "Icon Buttons — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/lists/accessibility",
+      "path": "/components/lists/accessibility",
+      "title": "Lists — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/lists/guidelines",
+      "path": "/components/lists/guidelines",
+      "title": "Lists — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/lists/overview",
+      "path": "/components/lists/overview",
+      "title": "Lists — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/lists/specs",
+      "path": "/components/lists/specs",
+      "title": "Lists — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/components/loading-indicator/accessibility",
+      "path": "/components/loading-indicator/accessibility",
+      "title": "Loading Indicator — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/loading-indicator/guidelines",
+      "path": "/components/loading-indicator/guidelines",
+      "title": "Loading Indicator — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/loading-indicator/overview",
+      "path": "/components/loading-indicator/overview",
+      "title": "Loading Indicator — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/loading-indicator/specs",
+      "path": "/components/loading-indicator/specs",
+      "title": "Loading Indicator — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/menus/accessibility",
+      "path": "/components/menus/accessibility",
+      "title": "Menus — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/menus/guidelines",
+      "path": "/components/menus/guidelines",
+      "title": "Menus — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/menus/overview",
+      "path": "/components/menus/overview",
+      "title": "Menus — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/menus/specs",
+      "path": "/components/menus/specs",
+      "title": "Menus — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-bar/accessibility",
+      "path": "/components/navigation-bar/accessibility",
+      "title": "Navigation Bar — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-bar/guidelines",
+      "path": "/components/navigation-bar/guidelines",
+      "title": "Navigation Bar — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-bar/overview",
+      "path": "/components/navigation-bar/overview",
+      "title": "Navigation Bar — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-bar/specs",
+      "path": "/components/navigation-bar/specs",
+      "title": "Navigation Bar — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-drawer/accessibility",
+      "path": "/components/navigation-drawer/accessibility",
+      "title": "Navigation Drawer — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-30"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-drawer/guidelines",
+      "path": "/components/navigation-drawer/guidelines",
+      "title": "Navigation Drawer — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-30"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-drawer/overview",
+      "path": "/components/navigation-drawer/overview",
+      "title": "Navigation Drawer — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-30"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-drawer/specs",
+      "path": "/components/navigation-drawer/specs",
+      "title": "Navigation Drawer — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-30"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-rail/accessibility",
+      "path": "/components/navigation-rail/accessibility",
+      "title": "Navigation Rail — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-rail/guidelines",
+      "path": "/components/navigation-rail/guidelines",
+      "title": "Navigation Rail — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-rail/overview",
+      "path": "/components/navigation-rail/overview",
+      "title": "Navigation Rail — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/navigation-rail/specs",
+      "path": "/components/navigation-rail/specs",
+      "title": "Navigation Rail — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-24"
+    },
+    {
+      "url": "https://m3.material.io/components/progress-indicators/accessibility",
+      "path": "/components/progress-indicators/accessibility",
+      "title": "Progress Indicators — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/progress-indicators/guidelines",
+      "path": "/components/progress-indicators/guidelines",
+      "title": "Progress Indicators — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/progress-indicators/overview",
+      "path": "/components/progress-indicators/overview",
+      "title": "Progress Indicators — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/progress-indicators/specs",
+      "path": "/components/progress-indicators/specs",
+      "title": "Progress Indicators — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-29"
+    },
+    {
+      "url": "https://m3.material.io/components/radio-button/accessibility",
+      "path": "/components/radio-button/accessibility",
+      "title": "Radio Button — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/components/radio-button/guidelines",
+      "path": "/components/radio-button/guidelines",
+      "title": "Radio Button — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/components/radio-button/overview",
+      "path": "/components/radio-button/overview",
+      "title": "Radio Button — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/components/radio-button/specs",
+      "path": "/components/radio-button/specs",
+      "title": "Radio Button — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/components/scroll-fields/accessibility",
+      "path": "/components/scroll-fields/accessibility",
+      "title": "Scroll Fields — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://m3.material.io/components/scroll-fields/guidelines",
+      "path": "/components/scroll-fields/guidelines",
+      "title": "Scroll Fields — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://m3.material.io/components/scroll-fields/overview",
+      "path": "/components/scroll-fields/overview",
+      "title": "Scroll Fields — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://m3.material.io/components/scroll-fields/specs",
+      "path": "/components/scroll-fields/specs",
+      "title": "Scroll Fields — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-17"
+    },
+    {
+      "url": "https://m3.material.io/components/search/accessibility",
+      "path": "/components/search/accessibility",
+      "title": "Search — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/components/search/guidelines",
+      "path": "/components/search/guidelines",
+      "title": "Search — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/components/search/overview",
+      "path": "/components/search/overview",
+      "title": "Search — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/components/search/specs",
+      "path": "/components/search/specs",
+      "title": "Search — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/components/segmented-buttons/accessibility",
+      "path": "/components/segmented-buttons/accessibility",
+      "title": "Segmented Buttons — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/segmented-buttons/guidelines",
+      "path": "/components/segmented-buttons/guidelines",
+      "title": "Segmented Buttons — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/segmented-buttons/overview",
+      "path": "/components/segmented-buttons/overview",
+      "title": "Segmented Buttons — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/segmented-buttons/specs",
+      "path": "/components/segmented-buttons/specs",
+      "title": "Segmented Buttons — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-16"
+    },
+    {
+      "url": "https://m3.material.io/components/side-sheets/accessibility",
+      "path": "/components/side-sheets/accessibility",
+      "title": "Side Sheets — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/side-sheets/guidelines",
+      "path": "/components/side-sheets/guidelines",
+      "title": "Side Sheets — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/side-sheets/overview",
+      "path": "/components/side-sheets/overview",
+      "title": "Side Sheets — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/side-sheets/specs",
+      "path": "/components/side-sheets/specs",
+      "title": "Side Sheets — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/sliders/accessibility",
+      "path": "/components/sliders/accessibility",
+      "title": "Sliders — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/sliders/guidelines",
+      "path": "/components/sliders/guidelines",
+      "title": "Sliders — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/sliders/overview",
+      "path": "/components/sliders/overview",
+      "title": "Sliders — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/sliders/specs",
+      "path": "/components/sliders/specs",
+      "title": "Sliders — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/snackbar/accessibility",
+      "path": "/components/snackbar/accessibility",
+      "title": "Snackbar — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/snackbar/guidelines",
+      "path": "/components/snackbar/guidelines",
+      "title": "Snackbar — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/snackbar/overview",
+      "path": "/components/snackbar/overview",
+      "title": "Snackbar — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/snackbar/specs",
+      "path": "/components/snackbar/specs",
+      "title": "Snackbar — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/split-button/accessibility",
+      "path": "/components/split-button/accessibility",
+      "title": "Split Button — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-08"
+    },
+    {
+      "url": "https://m3.material.io/components/split-button/guidelines",
+      "path": "/components/split-button/guidelines",
+      "title": "Split Button — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-08"
+    },
+    {
+      "url": "https://m3.material.io/components/split-button/overview",
+      "path": "/components/split-button/overview",
+      "title": "Split Button — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-08"
+    },
+    {
+      "url": "https://m3.material.io/components/split-button/specs",
+      "path": "/components/split-button/specs",
+      "title": "Split Button — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-09-08"
+    },
+    {
+      "url": "https://m3.material.io/components/switch/accessibility",
+      "path": "/components/switch/accessibility",
+      "title": "Switch — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/switch/guidelines",
+      "path": "/components/switch/guidelines",
+      "title": "Switch — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/switch/overview",
+      "path": "/components/switch/overview",
+      "title": "Switch — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/switch/specs",
+      "path": "/components/switch/specs",
+      "title": "Switch — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/components/tabs/accessibility",
+      "path": "/components/tabs/accessibility",
+      "title": "Tabs — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/tabs/guidelines",
+      "path": "/components/tabs/guidelines",
+      "title": "Tabs — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/tabs/overview",
+      "path": "/components/tabs/overview",
+      "title": "Tabs — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/tabs/specs",
+      "path": "/components/tabs/specs",
+      "title": "Tabs — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/components/text-fields/accessibility",
+      "path": "/components/text-fields/accessibility",
+      "title": "Text Fields — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/components/text-fields/guidelines",
+      "path": "/components/text-fields/guidelines",
+      "title": "Text Fields — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/components/text-fields/overview",
+      "path": "/components/text-fields/overview",
+      "title": "Text Fields — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/components/text-fields/specs",
+      "path": "/components/text-fields/specs",
+      "title": "Text Fields — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/components/time-pickers/accessibility",
+      "path": "/components/time-pickers/accessibility",
+      "title": "Time Pickers — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/time-pickers/guidelines",
+      "path": "/components/time-pickers/guidelines",
+      "title": "Time Pickers — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/time-pickers/overview",
+      "path": "/components/time-pickers/overview",
+      "title": "Time Pickers — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/time-pickers/specs",
+      "path": "/components/time-pickers/specs",
+      "title": "Time Pickers — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/components/toolbars/accessibility",
+      "path": "/components/toolbars/accessibility",
+      "title": "Toolbars — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/toolbars/guidelines",
+      "path": "/components/toolbars/guidelines",
+      "title": "Toolbars — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/toolbars/overview",
+      "path": "/components/toolbars/overview",
+      "title": "Toolbars — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/toolbars/specs",
+      "path": "/components/toolbars/specs",
+      "title": "Toolbars — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-07-28"
+    },
+    {
+      "url": "https://m3.material.io/components/tooltips/accessibility",
+      "path": "/components/tooltips/accessibility",
+      "title": "Tooltips — Accessibility",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/tooltips/guidelines",
+      "path": "/components/tooltips/guidelines",
+      "title": "Tooltips — Guidelines",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/tooltips/overview",
+      "path": "/components/tooltips/overview",
+      "title": "Tooltips — Overview",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/components/tooltips/specs",
+      "path": "/components/tooltips/specs",
+      "title": "Tooltips — Specs",
+      "section": "components",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/compose-material-3-is-stable",
+      "path": "/compose-material-3-is-stable",
+      "title": "Compose Material 3 Is Stable",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-11-18",
+      "contentId": "f22e4e25-3683-482a-8b35-b0a064a3ffe5.json"
+    },
+    {
+      "url": "https://m3.material.io/develop",
+      "path": "/develop",
+      "title": "Overview",
+      "section": "develop",
+      "kind": "doc",
+      "lastmod": "2026-11-18",
+      "contentId": "c3d29ede-a66a-427b-8efc-afe353e8d513.json"
+    },
+    {
+      "url": "https://m3.material.io/develop/android/jetpack-compose",
+      "path": "/develop/android/jetpack-compose",
+      "title": "Android Jetpack Compose",
+      "section": "develop",
+      "kind": "doc",
+      "lastmod": "2026-11-18",
+      "contentId": "dfec5d08-385a-4b2d-ad23-e44cc3410cef.json"
+    },
+    {
+      "url": "https://m3.material.io/develop/android/mdc-android",
+      "path": "/develop/android/mdc-android",
+      "title": "Android Mdc Android",
+      "section": "develop",
+      "kind": "doc",
+      "lastmod": "2026-08-04",
+      "contentId": "dc7f3bb6-9507-43d3-b8f8-7c68888fc7fa.json"
+    },
+    {
+      "url": "https://m3.material.io/develop/flutter",
+      "path": "/develop/flutter",
+      "title": "Flutter",
+      "section": "develop",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "d1fb318b-1f4a-43bf-b3b5-35543257b935.json"
+    },
+    {
+      "url": "https://m3.material.io/develop/web",
+      "path": "/develop/web",
+      "title": "Web",
+      "section": "develop",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "510dbdc8-6dae-4e5e-8d5f-dd93176cc7dd.json"
+    },
+    {
+      "url": "https://m3.material.io/enhance-your-component-designs-with-parametric-prototyping",
+      "path": "/enhance-your-component-designs-with-parametric-prototyping",
+      "title": "Enhance Your Component Designs With Parametric Prototyping",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-11-15",
+      "contentId": "3f65dd8a-6971-4060-87c2-7f8edce64317.json"
+    },
+    {
+      "url": "https://m3.material.io/foundations",
+      "path": "/foundations",
+      "title": "Overview — Foundations",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "4b25a580-a734-4c2c-9f51-90c7431d2a66.json",
+      "hash": "b585b2c1f4473d73"
+    },
+    {
+      "url": "https://m3.material.io/foundations/building-for-all/co-design",
+      "path": "/foundations/building-for-all/co-design",
+      "title": "Building for All Co Design",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/building-for-all/user-needs",
+      "path": "/foundations/building-for-all/user-needs",
+      "title": "Building for All User Needs",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/alt-text",
+      "path": "/foundations/content-design/alt-text",
+      "title": "Content Design Alt Text — Alt text",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "5a576ba1-d2c8-4708-a167-2a10d0260f72.json",
+      "hash": "f557de25a0c97d6d"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/global-writing/overview",
+      "path": "/foundations/content-design/global-writing/overview",
+      "title": "Global Writing — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/global-writing/word-choice",
+      "path": "/foundations/content-design/global-writing/word-choice",
+      "title": "Global Writing — Word Choice",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/notifications",
+      "path": "/foundations/content-design/notifications",
+      "title": "Content Design Notifications",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "844999f2-e85f-4f25-bca4-6fb422a3853d.json",
+      "hash": "772f393609f290c5"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/overview",
+      "path": "/foundations/content-design/overview",
+      "title": "Content Design Overview — Content design",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "e34bf326-f486-4b48-8b76-db3b0ce8a7a7.json",
+      "hash": "d920c71132e4467b"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/style-guide/grammar-and-punctuation",
+      "path": "/foundations/content-design/style-guide/grammar-and-punctuation",
+      "title": "Style Guide — Grammar and Punctuation",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices",
+      "path": "/foundations/content-design/style-guide/ux-writing-best-practices",
+      "title": "Style Guide — Ux Writing Best Practices",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/foundations/content-design/style-guide/word-choice",
+      "path": "/foundations/content-design/style-guide/word-choice",
+      "title": "Style Guide — Word Choice",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-04"
+    },
+    {
+      "url": "https://m3.material.io/foundations/customization",
+      "path": "/foundations/customization",
+      "title": "Customization — Customizing Material",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "d82ab2cd-75e3-4cd0-8117-ff5ccbc8de85.json",
+      "hash": "0614fd67c35792f4"
+    },
+    {
+      "url": "https://m3.material.io/foundations/design-tokens/how-to-use-tokens",
+      "path": "/foundations/design-tokens/how-to-use-tokens",
+      "title": "Design Tokens How to Use Tokens",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/design-tokens/overview",
+      "path": "/foundations/design-tokens/overview",
+      "title": "Design Tokens Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/designing/color-contrast",
+      "path": "/foundations/designing/color-contrast",
+      "title": "Designing Color Contrast",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/designing/elements",
+      "path": "/foundations/designing/elements",
+      "title": "Designing Elements",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/designing/flow",
+      "path": "/foundations/designing/flow",
+      "title": "Designing Flow",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/designing/overview",
+      "path": "/foundations/designing/overview",
+      "title": "Designing Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/designing/structure",
+      "path": "/foundations/designing/structure",
+      "title": "Designing Structure",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/desktop/components",
+      "path": "/foundations/desktop/components",
+      "title": "Desktop Components",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://m3.material.io/foundations/desktop/interaction",
+      "path": "/foundations/desktop/interaction",
+      "title": "Desktop Interaction",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://m3.material.io/foundations/desktop/layout",
+      "path": "/foundations/desktop/layout",
+      "title": "Desktop Layout",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://m3.material.io/foundations/desktop/overview",
+      "path": "/foundations/desktop/overview",
+      "title": "Desktop Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-11-16"
+    },
+    {
+      "url": "https://m3.material.io/foundations/glossary",
+      "path": "/foundations/glossary",
+      "title": "Glossary — Material A-Z",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-09-28",
+      "contentId": "e168c820-1e32-47af-8b0f-8960299aff3c.json",
+      "hash": "4d9cdcd00581f835"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/gestures",
+      "path": "/foundations/interaction/gestures",
+      "title": "Interaction Gestures",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "0f6a68e6-a217-4f0e-8a7e-3f292c84a230.json",
+      "hash": "3778e6d377299316"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/inputs",
+      "path": "/foundations/interaction/inputs",
+      "title": "Interaction Inputs",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-01",
+      "contentId": "e82cd926-292d-409b-892a-1553f01be9a8.json",
+      "hash": "2645b85030f7c960"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/selection",
+      "path": "/foundations/interaction/selection",
+      "title": "Interaction Selection",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-11-30",
+      "contentId": "0dfa5930-0695-4d99-a58a-2a7705c79d66.json",
+      "hash": "8f805a5082cc2299"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/states/applying-states",
+      "path": "/foundations/interaction/states/applying-states",
+      "title": "States — Applying States",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/states/overview",
+      "path": "/foundations/interaction/states/overview",
+      "title": "States — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/interaction/states/state-layers",
+      "path": "/foundations/interaction/states/state-layers",
+      "title": "States — State Layers",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/bidirectionality-rtl",
+      "path": "/foundations/layout/bidirectionality-rtl",
+      "title": "Layout Bidirectionality Rtl — Bidirectionality &amp; RTL",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-05",
+      "contentId": "35f8449d-9b29-4224-95ac-65a0708c8722.json",
+      "hash": "ca737a601a3e61ed"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/breakpoints/compact",
+      "path": "/foundations/layout/breakpoints/compact",
+      "title": "Breakpoints — Compact",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/breakpoints/expanded",
+      "path": "/foundations/layout/breakpoints/expanded",
+      "title": "Breakpoints — Expanded",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/breakpoints/large-extra-large",
+      "path": "/foundations/layout/breakpoints/large-extra-large",
+      "title": "Breakpoints — Large Extra Large",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/breakpoints/medium",
+      "path": "/foundations/layout/breakpoints/medium",
+      "title": "Breakpoints — Medium",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/breakpoints/overview",
+      "path": "/foundations/layout/breakpoints/overview",
+      "title": "Breakpoints — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-15"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/canonical-examples/feed",
+      "path": "/foundations/layout/canonical-examples/feed",
+      "title": "Canonical Examples — Feed",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/canonical-examples/list-detail",
+      "path": "/foundations/layout/canonical-examples/list-detail",
+      "title": "Canonical Examples — List Detail",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/canonical-examples/overview",
+      "path": "/foundations/layout/canonical-examples/overview",
+      "title": "Canonical Examples — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/canonical-examples/supporting-pane",
+      "path": "/foundations/layout/canonical-examples/supporting-pane",
+      "title": "Canonical Examples — Supporting Pane",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/grids-spacing/density",
+      "path": "/foundations/layout/grids-spacing/density",
+      "title": "Grids Spacing — Density",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/grids-spacing/grids",
+      "path": "/foundations/layout/grids-spacing/grids",
+      "title": "Grids Spacing — Grids",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/grids-spacing/overview",
+      "path": "/foundations/layout/grids-spacing/overview",
+      "title": "Grids Spacing — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/grids-spacing/spacing",
+      "path": "/foundations/layout/grids-spacing/spacing",
+      "title": "Grids Spacing — Spacing",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-12-14"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/layout-overview/adaptive-design",
+      "path": "/foundations/layout/layout-overview/adaptive-design",
+      "title": "Layout Overview — Adaptive Design",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/layout-overview/overview",
+      "path": "/foundations/layout/layout-overview/overview",
+      "title": "Layout Overview — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/layout-overview/parts-of-layout",
+      "path": "/foundations/layout/layout-overview/parts-of-layout",
+      "title": "Layout Overview — Parts of Layout",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-08-18"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/scaffold/bars",
+      "path": "/foundations/layout/scaffold/bars",
+      "title": "Scaffold — Bars",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/scaffold/overview",
+      "path": "/foundations/layout/scaffold/overview",
+      "title": "Scaffold — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/scaffold/panes",
+      "path": "/foundations/layout/scaffold/panes",
+      "title": "Scaffold — Panes",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/layout/scaffold/rails",
+      "path": "/foundations/layout/scaffold/rails",
+      "title": "Scaffold — Rails",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/overview/assistive-technology",
+      "path": "/foundations/overview/assistive-technology",
+      "title": "Overview Assistive Technology",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/overview/principles",
+      "path": "/foundations/overview/principles",
+      "title": "Overview Principles",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/usability/applying-m3-expressive",
+      "path": "/foundations/usability/applying-m3-expressive",
+      "title": "Usability Applying M3 Expressive",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/usability/overview",
+      "path": "/foundations/usability/overview",
+      "title": "Usability Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/watches/foundations",
+      "path": "/foundations/watches/foundations",
+      "title": "Watches Foundations",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/watches/layout",
+      "path": "/foundations/watches/layout",
+      "title": "Watches Layout",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/watches/overview",
+      "path": "/foundations/watches/overview",
+      "title": "Watches Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/watches/styles",
+      "path": "/foundations/watches/styles",
+      "title": "Watches Styles",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/writing/best-practices",
+      "path": "/foundations/writing/best-practices",
+      "title": "Writing Best Practices",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/writing/text-resizing",
+      "path": "/foundations/writing/text-resizing",
+      "title": "Writing Text Resizing",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/writing/text-truncation",
+      "path": "/foundations/writing/text-truncation",
+      "title": "Writing Text Truncation",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/app-bars",
+      "path": "/foundations/xr/components/app-bars",
+      "title": "Components — App Bars",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/dialogs",
+      "path": "/foundations/xr/components/dialogs",
+      "title": "Components — Dialogs",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/nav-bar",
+      "path": "/foundations/xr/components/nav-bar",
+      "title": "Components — Nav Bar",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/nav-rail",
+      "path": "/foundations/xr/components/nav-rail",
+      "title": "Components — Nav Rail",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/overview",
+      "path": "/foundations/xr/components/overview",
+      "title": "Components — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/components/toolbars",
+      "path": "/foundations/xr/components/toolbars",
+      "title": "Components — Toolbars",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/design/accessibility",
+      "path": "/foundations/xr/design/accessibility",
+      "title": "Design — Accessibility",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/design/interaction",
+      "path": "/foundations/xr/design/interaction",
+      "title": "Design — Interaction",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/design/layout",
+      "path": "/foundations/xr/design/layout",
+      "title": "Design — Layout",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/foundations/xr/design/overview",
+      "path": "/foundations/xr/design/overview",
+      "title": "Design — Overview",
+      "section": "foundations",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/m3-expressive-motion-theming",
+      "path": "/m3-expressive-motion-theming",
+      "title": "M3 Expressive Motion Theming",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-08",
+      "contentId": "db985439-a4b8-4b9e-bb86-6fb113b99d92.json"
+    },
+    {
+      "url": "https://m3.material.io/material-is-compose-first",
+      "path": "/material-is-compose-first",
+      "title": "Material Is Compose First",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-07",
+      "contentId": "52808ced-97c2-4719-a022-baf4d5a60509.json"
+    },
+    {
+      "url": "https://m3.material.io/styles",
+      "path": "/styles",
+      "title": "Overview — Styles",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "fb17261d-e51b-4919-951b-1ac53484b19e.json",
+      "hash": "67ea7ffe1e5deb4f"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/advanced/adjust-existing-colors",
+      "path": "/styles/color/advanced/adjust-existing-colors",
+      "title": "Color — Advanced Adjust Existing Colors",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/advanced/apply-colors",
+      "path": "/styles/color/advanced/apply-colors",
+      "title": "Color — Advanced Apply Colors",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/advanced/define-new-colors",
+      "path": "/styles/color/advanced/define-new-colors",
+      "title": "Color — Advanced Define New Colors",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/advanced/overview",
+      "path": "/styles/color/advanced/overview",
+      "title": "Color — Advanced Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-02"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/choosing-a-scheme",
+      "path": "/styles/color/choosing-a-scheme",
+      "title": "Color — Choosing A Scheme — Choosing a scheme",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "a4aa0cf5-4017-4dea-ae51-edb8e950bd2c.json",
+      "hash": "35bd47b5029ad32b"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/dynamic/choosing-a-source",
+      "path": "/styles/color/dynamic/choosing-a-source",
+      "title": "Color — Dynamic Choosing A Source",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/dynamic/content-based-source",
+      "path": "/styles/color/dynamic/content-based-source",
+      "title": "Color — Dynamic Content Based Source",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/dynamic/user-generated-source",
+      "path": "/styles/color/dynamic/user-generated-source",
+      "title": "Color — Dynamic User Generated Source",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-08"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/resources",
+      "path": "/styles/color/resources",
+      "title": "Color — Resources — Color resources",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17",
+      "contentId": "e5cd1701-c004-498e-a4ec-620446227c51.json",
+      "hash": "de4c2273264fa7e2"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/roles",
+      "path": "/styles/color/roles",
+      "title": "Color — Roles — Color roles",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-27",
+      "contentId": "ced25aa3-a367-44c6-a47e-439bc9e59d68.json",
+      "hash": "ab8df1b2da74b6b7"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/static/baseline",
+      "path": "/styles/color/static/baseline",
+      "title": "Color — Static Baseline",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/static/custom-brand",
+      "path": "/styles/color/static/custom-brand",
+      "title": "Color — Static Custom Brand",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-03"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/system/how-the-system-works",
+      "path": "/styles/color/system/how-the-system-works",
+      "title": "Color — System How the System Works",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-09-25"
+    },
+    {
+      "url": "https://m3.material.io/styles/color/system/overview",
+      "path": "/styles/color/system/overview",
+      "title": "Color — System Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-09-25"
+    },
+    {
+      "url": "https://m3.material.io/styles/elevation/applying-elevation",
+      "path": "/styles/elevation/applying-elevation",
+      "title": "Elevation — Applying Elevation",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "url": "https://m3.material.io/styles/elevation/overview",
+      "path": "/styles/elevation/overview",
+      "title": "Elevation — Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "url": "https://m3.material.io/styles/elevation/tokens",
+      "path": "/styles/elevation/tokens",
+      "title": "Elevation — Tokens",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-01"
+    },
+    {
+      "url": "https://m3.material.io/styles/icons/applying-icons",
+      "path": "/styles/icons/applying-icons",
+      "title": "Icons — Applying Icons",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/icons/designing-icons",
+      "path": "/styles/icons/designing-icons",
+      "title": "Icons — Designing Icons",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/icons/overview",
+      "path": "/styles/icons/overview",
+      "title": "Icons — Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-duration",
+      "path": "/styles/motion/easing-and-duration/applying-easing-duration",
+      "title": "Motion — Easing and Duration Applying Easing Duration",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs",
+      "path": "/styles/motion/easing-and-duration/tokens-specs",
+      "title": "Motion — Easing and Duration Tokens Specs",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-12-09"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/overview/how-it-works",
+      "path": "/styles/motion/overview/how-it-works",
+      "title": "Motion — Overview How It Works",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/overview/specs",
+      "path": "/styles/motion/overview/specs",
+      "title": "Motion — Overview Specs",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/transitions/applying-transitions",
+      "path": "/styles/motion/transitions/applying-transitions",
+      "title": "Motion — Transitions Applying Transitions",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/motion/transitions/transition-patterns",
+      "path": "/styles/motion/transitions/transition-patterns",
+      "title": "Motion — Transitions Transition Patterns",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/shape/corner-radius-scale",
+      "path": "/styles/shape/corner-radius-scale",
+      "title": "Shape — Corner Radius Scale",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/shape/overview-principles",
+      "path": "/styles/shape/overview-principles",
+      "title": "Shape — Overview Principles",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/shape/shape-morph",
+      "path": "/styles/shape/shape-morph",
+      "title": "Shape — Shape Morph",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/spacing/applying-spacing",
+      "path": "/styles/spacing/applying-spacing",
+      "title": "Spacing — Applying Spacing",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/spacing/overview",
+      "path": "/styles/spacing/overview",
+      "title": "Spacing — Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/spacing/tokens",
+      "path": "/styles/spacing/tokens",
+      "title": "Spacing — Tokens",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-07-17"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/applying-type",
+      "path": "/styles/typography/applying-type",
+      "title": "Typography — Applying Type",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/editorial-treatments",
+      "path": "/styles/typography/editorial-treatments",
+      "title": "Typography — Editorial Treatments",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/fonts",
+      "path": "/styles/typography/fonts",
+      "title": "Typography — Fonts",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/overview",
+      "path": "/styles/typography/overview",
+      "title": "Typography — Overview",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/styles/typography/type-scale-tokens",
+      "path": "/styles/typography/type-scale-tokens",
+      "title": "Typography — Type Scale Tokens",
+      "section": "styles",
+      "kind": "doc",
+      "lastmod": "2026-11-23"
+    },
+    {
+      "url": "https://m3.material.io/whats-new-at-io26",
+      "path": "/whats-new-at-io26",
+      "title": "Whats New At Io26",
+      "section": "articles",
+      "kind": "article",
+      "lastmod": "2026-07-07",
+      "contentId": "b7e5c2b2-d343-45e6-8516-ca0ddf93c743.json"
+    }
+  ]
+}

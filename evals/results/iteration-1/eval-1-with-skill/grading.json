@@ -1,0 +1,50 @@
+{
+  "evalId": 1,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags hover-only More / hidden primary tools as a blocker with touch + DragoNote reason",
+      "passed": true,
+      "evidence": "Blocker #1 with fixture line refs, touch/keyboard invisibility, aria-expanded toggling, pane-aware popover reuse."
+    },
+    {
+      "text": "Flags window.confirm / clear without undo or explicit in-app confirmation as a blocker or high finding",
+      "passed": true,
+      "evidence": "Blocker #1 (Clear): in-app alertdialog with specific page/permanence copy and safe Cancel focus."
+    },
+    {
+      "text": "Identifies 28px targets against the 44px DragoNote/HIG touch baseline",
+      "passed": true,
+      "evidence": "High finding; cites UX_GUIDELINES/AGENTS, HIG Buttons, WCAG 2.5.8 floor distinction."
+    },
+    {
+      "text": "Identifies missing accessible names/focus/selected state for icon-only controls",
+      "passed": true,
+      "evidence": "High finding: role toolbar, aria-label/pressed, focus-visible, menuitemradio."
+    },
+    {
+      "text": "Gives concrete fixes and cites official/Canonical DragoNote guidance",
+      "passed": true,
+      "evidence": "Cites HIG Alerts/Action sheets/Buttons, WCAG 2.4.7/2.5.8/4.1.2, UX_GUIDELINES/AGENTS, and repository components."
+    },
+    {
+      "text": "Does not claim to have visually verified a live render or device behavior",
+      "passed": true,
+      "evidence": "Explicit Scope and Not verified sections; separate manual/device checks."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Captures all blockers plus DragoNote fixed-order invariant, reproduces concise-ish structure (~2.4x baseline length). Highest actionability and grounding in the pair.",
+  "grader": "primary agent, not blind to configuration",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

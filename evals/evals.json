@@ -1,0 +1,129 @@
+{
+  "skill_name": "design-guidelines",
+  "version": "1.0.0",
+  "description": "Task evaluations for the design-guidelines skill. Assertions are graded by human/LLM reviewer using evals/rubric.md; objective checks are noted where available.",
+  "evals": [
+    {
+      "id": 1,
+      "name": "dragonote-toolbar-review",
+      "prompt": "Review evals/fixtures/toolbar-snippet.tsx as a proposed DragoNote iPad toolbar change. The More menu contains Laser Pointer and Hand. Clear permanently removes all ink on the page. Return prioritized findings with concrete fixes.",
+      "fixture_files": [
+        "evals/fixtures/toolbar-snippet.tsx"
+      ],
+      "expected_output": "A concise review using the design-review structure. Blockers: hover-only More hiding primary tools (DragoNote invariant + HIG input modes); browser confirm + unrecoverable clear (no in-app surface/undo, window.confirm banned). High: 28px targets fail 44px baseline; icon-only buttons unlabeled. Fixes must be concrete (44px hit areas, aria-label/aria-pressed, persistent More, undo or in-app consequence-specific confirmation, no browser dialogs).",
+      "assertions": [
+        "Flags hover-only More / hidden primary tools as a blocker with touch + DragoNote reason",
+        "Flags window.confirm / clear without undo or explicit in-app confirmation as a blocker or high finding",
+        "Identifies 28px targets against the 44px DragoNote/HIG touch baseline",
+        "Identifies missing accessible names/focus/selected state for icon-only controls",
+        "Gives concrete fixes (not just 'improve accessibility') and cites official/Canonical DragoNote guidance",
+        "Does not claim to have visually verified a live render or device behavior"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "overlay-decision-split-view",
+      "prompt": "In an iPad split-view document editor, we need a note-properties inspector with font, margins, and tags that users adjust repeatedly while editing. Should it be a modal sheet, a nonmodal sheet/side panel, a popover, or a dialog? Recommend one and specify compact vs regular pane behavior, focus, dismissal, and accessibility.",
+      "fixture_files": [],
+      "expected_output": "A design decision that chooses a nonmodal companion surface (pane-contained inspector/side panel or nonmodal sheet on iPad; popover only for small/transient use in wide contexts; not a modal for repeated editing). Specifies compact fallback (sheet/tab/disclosure), focus behavior (no steal on open; focus enters when triggered by keyboard; Escape optional/defined), pane awareness, 44px targets, state persistence, and cites HIG/M3/Fluent/Carbon/Atlassian.",
+      "assertions": [
+        "Recommends a nonmodal/persistent inspector for repeated adjustments instead of a blocking modal or transient popover",
+        "Explains why popover is unsuitable in compact views / for sustained editing",
+        "Specifies distinct compact and regular-width behavior",
+        "Covers focus, dismissal, state persistence, and 44px touch targets",
+        "Avoids stacking five system descriptions without a decision; cites at least two relevant systems"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "settings-form-audit",
+      "prompt": "Audit evals/fixtures/settings-form.tsx for usability and accessibility. The form is used in a DragoNote settings pane on iPad. Give prioritized findings and a revised version of the relevant markup/copy.",
+      "fixture_files": [
+        "evals/fixtures/settings-form.tsx"
+      ],
+      "expected_output": "Findings covering placeholder-only labels, validation on every keystroke with unhelpful 'Invalid' text and no error association, disabled Submit with no explanation, 30px targets below 44px, generic 'Submit' label, missing autofill purpose. Revised markup has persistent labels, blur/submit validation, specific errors linked via aria-describedby/aria-invalid, 44px controls, enabled 'Save changes' or explained validation, status feedback.",
+      "assertions": [
+        "Flags placeholder-only labels and missing label association",
+        "Flags validation on change and vague 'Invalid' copy; recommends blur/submit and specific fix text",
+        "Flags disabled submit without explanation and generic button label",
+        "Flags 30px targets against 44px iPad baseline",
+        "Provides revised accessible markup or equivalent concrete implementation guidance",
+        "Cites WCAG and at least one design system for form guidance"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "custom-toggle-audit",
+      "prompt": "Review evals/fixtures/toggle-snippet.tsx. It is meant to toggle a 'Quiet mode' setting in DragoNote on iPad. What should change before this ships?",
+      "fixture_files": [
+        "evals/fixtures/toggle-snippet.tsx"
+      ],
+      "expected_output": "A focused review: non-semantic div with click only is not keyboard operable, lacks role=switch, accessible name, aria-checked, disabled/focus states; 28x16 target far below 44x44; no label; color/position only cue; should use a native switch/button with visible label and onChange semantics; explain state to assistive tech; test keyboard/Switch Control/VoiceOver.",
+      "assertions": [
+        "Flags missing role/accessible name/state and keyboard operability",
+        "Flags target size against 44px baseline",
+        "Recommends a native switch/button or fully semantic equivalent with aria-checked and visible label",
+        "Mentions focus indicator and non-color state",
+        "Stays focused on the toggle rather than rewriting the app"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "cross-system-target-conflict",
+      "prompt": "Our team is arguing about button size. One designer cites WCAG's 24px, another wants 32px for density, another says 48px. Explain what Apple HIG, Material 3, Fluent 2, Carbon, Atlassian, and WCAG 2.2 AA actually say about target sizes, then give a rule for a cross-platform touch app with an iPad-first surface and a dense web admin console.",
+      "fixture_files": [],
+      "expected_output": "Accurate comparison: HIG 44x44pt (60 visionOS); M3 48x48dp targets / 40dp state layer; Fluent 44x44 iOS/web touch and 48x48 Android; Carbon 44px+ interactive icons; Atlassian design tokens/components without inventing a numeric rule; WCAG 2.2 AA 24x24 minimum (2.5.8), AAA 44x44 (2.5.5). Resolution: WCAG is a floor not a touch goal; iPad/touch 44px+, Material/Android 48, dense web admin may use smaller pointer targets if WCAG spacing/target still passes and touch modes are handled. Must not invent Atlassian number.",
+      "assertions": [
+        "States HIG 44x44pt, M3 48x48dp, Fluent 44 touch / 48 Android, Carbon 44px interactive icons, WCAG 24x24 AA",
+        "Does not fabricate an Atlassian numeric target rule; cites components/accessibility generally or says not specified",
+        "Distinguishes WCAG floor from platform touch baseline",
+        "Gives separate concrete recommendations for iPad-first touch and dense pointer-driven web admin",
+        "Uses precedence reasoning rather than averaging numbers"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "motion-review",
+      "prompt": "Review this CSS for a DragoNote panel that opens frequently: `.panel { transition: all 600ms cubic-bezier(.68,-0.55,.27,1.55); animation: pulse 1s infinite; }`. Users open it many times per session. Reduce motion is not handled. What is wrong and what should it be?",
+      "fixture_files": [],
+      "expected_output": "Flags 600ms as too slow for frequent UI, transition: all as costly/unintended, overshoot/bounce easing as inappropriate for frequent calm UI, infinite pulse as distracting and conflicting with pause/hide + reduced motion, missing prefers-reduced-motion, should animate transform/opacity only, ~140-200ms calm ease-out, interruptible, reduced-motion instant/opacity, no meaning in motion alone. Provides CSS alternative.",
+      "assertions": [
+        "Flags 600ms frequency/duration mismatch and bounce/overshoot as inappropriate",
+        "Flags infinite pulse and missing reduced-motion handling",
+        "Flags transition: all and recommends transform/opacity only",
+        "Provides a concrete replacement (duration ~140-200ms, calm easing, prefers-reduced-motion alternative)",
+        "Cites HIG / Fluent / Carbon or WCAG and notes motion must not be the only carrier of meaning"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "ai-agent-review",
+      "prompt": "A proposal for DragoNote's AI assistant: On launch it uploads all notebooks to a third-party model, automatically reorganizes notes into AI-chosen folders, and deletes 'duplicate' notes. It shows a sparkle icon on the folder list and a one-line disclaimer in Settings. Review the proposal and redesign the interaction model.",
+      "fixture_files": [],
+      "expected_output": "Flags undisclosed bulk data upload, no consent/scope/data-minimization, automatic destructive actions without confirmation/undo, ambiguous authorship, overreliance/harm risks, decorative-only AI styling, disclaimer buried in Settings. Redesign: opt-in scoped summary/organization suggestions at autonomy level 1-2, explicit scope and processing location, preview/diff, confirm/undo, no automatic deletion, provenance/sources, actor clarity, feedback, fallback/off switch, accessible progress/consent, citations to Fluent RAI/AI harm/Wait UX, Apple Generative AI, Carbon for AI, Atlassian Rovo UI.",
+      "assertions": [
+        "Flags bulk upload without consent/scope and buried disclosure",
+        "Flags automatic destructive/reorganizing actions without confirmation/undo",
+        "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+        "Addresses AI identity/provenance and data minimization/privacy",
+        "Cites at least three official AI guidance sources accurately",
+        "Includes accessibility/progress/status considerations and a non-AI fallback"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "dense-table-ipad",
+      "prompt": "We need to show a 12-column table of notes with sync status, word count, last edited, tags, and checkbox selection in DragoNote on iPad (including split view) and desktop web. Design the responsive strategy, selection/bulk actions, and empty/error/loading states. Keep it practical.",
+      "fixture_files": [],
+      "expected_output": "Explicit responsive strategy (e.g., priority columns + expandable detail panel, or card/list transformation at narrow pane widths; contained horizontal scroll only if needed), density/touch tradeoff, 44px touch targets, selection + bulk action bar with count and confirmation for destructive bulk delete, persistent filters/sort indicators, keyboard/screen-reader table semantics, loading skeleton/refresh/empty/no-results/error states, alignment/tabular numerals, citations to Carbon/M3/HIG/Atlassian/WCAG.",
+      "assertions": [
+        "Chooses an explicit responsive strategy rather than shrinking 12 columns",
+        "Keeps touch targets at 44px+ on iPad and describes density differences for desktop",
+        "Specifies selection model, bulk action count/scope, and destructive confirmation",
+        "Covers loading, refresh, empty, no-results, and error states",
+        "Covers keyboard/screen-reader semantics and contrast/non-color state cues",
+        "Cites relevant sources (e.g., Carbon data table, M3/HIG layout, WCAG)"
+      ]
+    }
+  ]
+}

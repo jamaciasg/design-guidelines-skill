@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": 1,
+  "system": "apple-hig",
+  "name": "Human Interface Guidelines",
+  "entryUrl": "https://developer.apple.com/design/human-interface-guidelines/",
+  "fetchedAt": "2026-12-28",
+  "firstIndexedAt": "2026-12-28",
+  "totalPages": 173,
+  "bySection": {
+    "components": 73,
+    "foundations": 19,
+    "getting-started": 10,
+    "inputs": 14,
+    "overview": 1,
+    "patterns": 26,
+    "technologies": 30
+  },
+  "byKind": {
+    "article": 158,
+    "collection": 14,
+    "index": 1
+  },
+  "notes": [
+    "Apple HIG is fetched through its official Markdown representations. Sections follow the collection hierarchy."
+  ],
+  "pages": [
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines",
+      "path": "/",
+      "title": "Human Interface Guidelines",
+      "section": "overview",
+      "kind": "index",
+      "hash": "e4e6c137fafce375"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "path": "accessibility",
+      "title": "Accessibility",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "dbc1f3be1e5ce7d0"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-button",
+      "path": "action-button",
+      "title": "Action button",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "ac94f9d19b92e513"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-sheets",
+      "path": "action-sheets",
+      "title": "Action sheets",
+      "section": "components",
+      "kind": "article",
+      "hash": "e3a7920d2c256ae9"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-rings",
+      "path": "activity-rings",
+      "title": "Activity rings",
+      "section": "components",
+      "kind": "article",
+      "hash": "b21be84889b0b315"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-views",
+      "path": "activity-views",
+      "title": "Activity views",
+      "section": "components",
+      "kind": "article",
+      "hash": "76529886aab385fd"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/airplay",
+      "path": "airplay",
+      "title": "AirPlay",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "d94b0043ea0e5ae4"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+      "path": "alerts",
+      "title": "Alerts",
+      "section": "components",
+      "kind": "article",
+      "hash": "3fde25d78f53fa54"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/always-on",
+      "path": "always-on",
+      "title": "Always On",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "8b6d430fd3415207"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-clips",
+      "path": "app-clips",
+      "title": "App Clips",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "88d2967087eb050d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-icons",
+      "path": "app-icons",
+      "title": "App icons",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "bce12d28244a34c8"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-shortcuts",
+      "path": "app-shortcuts",
+      "title": "App Shortcuts",
+      "section": "components",
+      "kind": "article",
+      "hash": "25e628b3ce6cd42b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-in-app-purchase",
+      "path": "apple-in-app-purchase",
+      "title": "Apple In-App Purchase",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "24a9f220d1c8c0c2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pay",
+      "path": "apple-pay",
+      "title": "Apple Pay",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "6f58b808d824c576"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pencil-and-scribble",
+      "path": "apple-pencil-and-scribble",
+      "title": "Apple Pencil and Scribble",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "cfd0f832d40918ad"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/augmented-reality",
+      "path": "augmented-reality",
+      "title": "Augmented reality",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "27fff4bcb33624cc"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/boxes",
+      "path": "boxes",
+      "title": "Boxes",
+      "section": "components",
+      "kind": "article",
+      "hash": "b30adad58ef6819a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/branding",
+      "path": "branding",
+      "title": "Branding",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "f276fef3c29b7c58"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
+      "path": "buttons",
+      "title": "Buttons",
+      "section": "components",
+      "kind": "article",
+      "hash": "89474e3b5e536cd1"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/camera-control",
+      "path": "camera-control",
+      "title": "Camera Control",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "5b30f7183b10e347"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/carekit",
+      "path": "carekit",
+      "title": "CareKit",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "cf0cc0f5589a79fa"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/carplay",
+      "path": "carplay",
+      "title": "CarPlay",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "784668b8d1e1f07e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charting-data",
+      "path": "charting-data",
+      "title": "Charting data",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "9961b8c84ef4e738"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charts",
+      "path": "charts",
+      "title": "Charts",
+      "section": "components",
+      "kind": "article",
+      "hash": "05eb6da5f4669e2c"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/collaboration-and-sharing",
+      "path": "collaboration-and-sharing",
+      "title": "Collaboration and sharing",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "6afa93641a0e337c"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/collections",
+      "path": "collections",
+      "title": "Collections",
+      "section": "components",
+      "kind": "article",
+      "hash": "3929d0cee2462377"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "path": "color",
+      "title": "Color",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "b69ab01080148e8e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color-wells",
+      "path": "color-wells",
+      "title": "Color wells",
+      "section": "components",
+      "kind": "article",
+      "hash": "c8e4a019f1b97d90"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/column-views",
+      "path": "column-views",
+      "title": "Column views",
+      "section": "components",
+      "kind": "article",
+      "hash": "8c262a50eab3b339"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/combo-boxes",
+      "path": "combo-boxes",
+      "title": "Combo boxes",
+      "section": "components",
+      "kind": "article",
+      "hash": "8e08d9f8b6f4dca6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/complications",
+      "path": "complications",
+      "title": "Complications",
+      "section": "components",
+      "kind": "article",
+      "hash": "60f2721eb86281a7"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/components",
+      "path": "components",
+      "title": "Components",
+      "section": "components",
+      "kind": "collection",
+      "hash": "b5da15b6eba6c949"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/content",
+      "path": "content",
+      "title": "Content",
+      "section": "components",
+      "kind": "collection",
+      "hash": "bc3624874f1ea18e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "path": "context-menus",
+      "title": "Context menus",
+      "section": "components",
+      "kind": "article",
+      "hash": "8448d1b3fd32de19"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/controls",
+      "path": "controls",
+      "title": "Controls",
+      "section": "components",
+      "kind": "article",
+      "hash": "d766ab433bb2d36a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dark-mode",
+      "path": "dark-mode",
+      "title": "Dark Mode",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "c9f089ff173c3655"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/design-principles",
+      "path": "design-principles",
+      "title": "Design principles",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "e239b24e4a61c7e4"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-games",
+      "path": "designing-for-games",
+      "title": "Designing for games",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "f901d166c58b1cc7"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-ios",
+      "path": "designing-for-ios",
+      "title": "Designing for iOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "1efc6b84f38d0326"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados",
+      "path": "designing-for-ipados",
+      "title": "Designing for iPadOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "9b5191679ea137b7"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo",
+      "path": "designing-for-iphone-duo",
+      "title": "Designing for iPhone Duo",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "73b10b53388114b4"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos",
+      "path": "designing-for-macos",
+      "title": "Designing for macOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "bd103fcdd152fb98"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos",
+      "path": "designing-for-tvos",
+      "title": "Designing for tvOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "c23aa5854035dc0d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos",
+      "path": "designing-for-visionos",
+      "title": "Designing for visionOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "0b8cf1105a7c82b6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-watchos",
+      "path": "designing-for-watchos",
+      "title": "Designing for watchOS",
+      "section": "getting-started",
+      "kind": "article",
+      "hash": "f509a9a91eea92f5"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digit-entry-views",
+      "path": "digit-entry-views",
+      "title": "Digit entry views",
+      "section": "components",
+      "kind": "article",
+      "hash": "9b0fb461de71508b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digital-crown",
+      "path": "digital-crown",
+      "title": "Digital Crown",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "63e6de0466d6a2ac"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "path": "disclosure-controls",
+      "title": "Disclosure controls",
+      "section": "components",
+      "kind": "article",
+      "hash": "5965e40f89c2ef4a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dock-menus",
+      "path": "dock-menus",
+      "title": "Dock menus",
+      "section": "components",
+      "kind": "article",
+      "hash": "7e8de41536db985d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/drag-and-drop",
+      "path": "drag-and-drop",
+      "title": "Drag and drop",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "4d2f73ae64d9547b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/edit-menus",
+      "path": "edit-menus",
+      "title": "Edit menus",
+      "section": "components",
+      "kind": "article",
+      "hash": "0302a25338311561"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/entering-data",
+      "path": "entering-data",
+      "title": "Entering data",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "62c3d7e1389b47ac"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/eyes",
+      "path": "eyes",
+      "title": "Eyes",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "9d2ef109ff56667d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/feedback",
+      "path": "feedback",
+      "title": "Feedback",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "55bb604b4a57cee3"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/file-management",
+      "path": "file-management",
+      "title": "File management",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "f4566f6f1cb76c2b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/focus-and-selection",
+      "path": "focus-and-selection",
+      "title": "Focus and selection",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "7999fed59fe038d2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/foundations",
+      "path": "foundations",
+      "title": "Foundations",
+      "section": "foundations",
+      "kind": "collection",
+      "hash": "c731b18da8ad9bb1"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-center",
+      "path": "game-center",
+      "title": "Game Center",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "0066b4480d0a6744"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls",
+      "path": "game-controls",
+      "title": "Game controls",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "e69efce83edf8312"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gauges",
+      "path": "gauges",
+      "title": "Gauges",
+      "section": "components",
+      "kind": "article",
+      "hash": "73267422067a643e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/generative-ai",
+      "path": "generative-ai",
+      "title": "Generative AI",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "4da7643669c94b30"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gestures",
+      "path": "gestures",
+      "title": "Gestures",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "f1e72eba9ecc4c7d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/getting-started",
+      "path": "getting-started",
+      "title": "Getting started",
+      "section": "getting-started",
+      "kind": "collection",
+      "hash": "5c81d2c333e9cae2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/going-full-screen",
+      "path": "going-full-screen",
+      "title": "Going full screen",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "50ff8939247209aa"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gyro-and-accelerometer",
+      "path": "gyro-and-accelerometer",
+      "title": "Gyroscope and accelerometer",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "03d25cda2c2e2bca"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/healthkit",
+      "path": "healthkit",
+      "title": "HealthKit",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "1f2f773537bdffbf"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions",
+      "path": "home-screen-quick-actions",
+      "title": "Home Screen quick actions",
+      "section": "components",
+      "kind": "article",
+      "hash": "e003d90580871b59"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/homekit",
+      "path": "homekit",
+      "title": "HomeKit",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "0d748ccc38e26d26"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icloud",
+      "path": "icloud",
+      "title": "iCloud",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "b435502e521e2299"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icons",
+      "path": "icons",
+      "title": "Icons",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "afc54d8d267f6cd6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/id-verifier",
+      "path": "id-verifier",
+      "title": "ID Verifier",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "3227ade50601fff3"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-views",
+      "path": "image-views",
+      "title": "Image views",
+      "section": "components",
+      "kind": "article",
+      "hash": "faad547db325e37e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-wells",
+      "path": "image-wells",
+      "title": "Image wells",
+      "section": "components",
+      "kind": "article",
+      "hash": "913b27e5e0b70c0f"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/images",
+      "path": "images",
+      "title": "Images",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "661adb4d04322788"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/imessage-apps-and-stickers",
+      "path": "imessage-apps-and-stickers",
+      "title": "iMessage apps and stickers",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "d001c0b4fecd8528"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/immersive-experiences",
+      "path": "immersive-experiences",
+      "title": "Immersive experiences",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "3ed6226e33287c32"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/inclusion",
+      "path": "inclusion",
+      "title": "Inclusion",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "aae0eabee5f80f4d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/inputs",
+      "path": "inputs",
+      "title": "Inputs",
+      "section": "inputs",
+      "kind": "collection",
+      "hash": "ca0562d26cbbb65b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/keyboards",
+      "path": "keyboards",
+      "title": "Keyboards",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "d450dda6f0c25441"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/labels",
+      "path": "labels",
+      "title": "Labels",
+      "section": "components",
+      "kind": "article",
+      "hash": "2ecca48a3305db1b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/launching",
+      "path": "launching",
+      "title": "Launching",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "d7e38f417a1e1216"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+      "path": "layout",
+      "title": "Layout",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "a31488b1b24a8e29"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout-and-organization",
+      "path": "layout-and-organization",
+      "title": "Layout and organization",
+      "section": "components",
+      "kind": "collection",
+      "hash": "2092900d51a5f5e8"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lists-and-tables",
+      "path": "lists-and-tables",
+      "title": "Lists and tables",
+      "section": "components",
+      "kind": "article",
+      "hash": "b9c3b3d63b5089e2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-activities",
+      "path": "live-activities",
+      "title": "Live Activities",
+      "section": "components",
+      "kind": "article",
+      "hash": "4365ff481da20b11"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-photos",
+      "path": "live-photos",
+      "title": "Live Photos",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "2f9c3c408efd356c"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps",
+      "path": "live-viewing-apps",
+      "title": "Live-viewing apps",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "ff36bde822dbf250"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/loading",
+      "path": "loading",
+      "title": "Loading",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "ee5eca70f934b53b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lockups",
+      "path": "lockups",
+      "title": "Lockups",
+      "section": "components",
+      "kind": "article",
+      "hash": "8385f1356e7c207b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/mac-catalyst",
+      "path": "mac-catalyst",
+      "title": "Mac Catalyst",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "9416565af9455397"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/machine-learning",
+      "path": "machine-learning",
+      "title": "Machine learning",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "29015c5c2ab59313"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/managing-accounts",
+      "path": "managing-accounts",
+      "title": "Managing accounts",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "1241f703aaf08062"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/managing-notifications",
+      "path": "managing-notifications",
+      "title": "Managing notifications",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "d7f69dfa16e9af11"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/maps",
+      "path": "maps",
+      "title": "Maps",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "02d2510c2678e359"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "path": "materials",
+      "title": "Materials",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "cccf96703c391fce"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "path": "menus",
+      "title": "Menus",
+      "section": "components",
+      "kind": "article",
+      "hash": "9e7f748893136102"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus-and-actions",
+      "path": "menus-and-actions",
+      "title": "Menus and actions",
+      "section": "components",
+      "kind": "collection",
+      "hash": "d3e23b15262f2786"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/modality",
+      "path": "modality",
+      "title": "Modality",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "ef517d7708a19427"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+      "path": "motion",
+      "title": "Motion",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "6908abc5e8be3d0a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/multitasking",
+      "path": "multitasking",
+      "title": "Multitasking",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "3e51aa9398941bab"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/navigation-and-search",
+      "path": "navigation-and-search",
+      "title": "Navigation and search",
+      "section": "components",
+      "kind": "collection",
+      "hash": "5b39b2a843a1f799"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nearby-interactions",
+      "path": "nearby-interactions",
+      "title": "Nearby interactions",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "07e3a3909d291e1a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nfc",
+      "path": "nfc",
+      "title": "NFC",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "20893052c0e44556"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/notifications",
+      "path": "notifications",
+      "title": "Notifications",
+      "section": "components",
+      "kind": "article",
+      "hash": "bc12f8584e1a6fee"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/offering-help",
+      "path": "offering-help",
+      "title": "Offering help",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "3349c51f9f48af56"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/onboarding",
+      "path": "onboarding",
+      "title": "Onboarding",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "98efb0da335c8218"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ornaments",
+      "path": "ornaments",
+      "title": "Ornaments",
+      "section": "components",
+      "kind": "article",
+      "hash": "ee43dfce30f3583f"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/outline-views",
+      "path": "outline-views",
+      "title": "Outline views",
+      "section": "components",
+      "kind": "article",
+      "hash": "4c60c62782590e33"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls",
+      "path": "page-controls",
+      "title": "Page controls",
+      "section": "components",
+      "kind": "article",
+      "hash": "720051ca29f22ae9"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/panels",
+      "path": "panels",
+      "title": "Panels",
+      "section": "components",
+      "kind": "article",
+      "hash": "403ab5184c488e01"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/path-controls",
+      "path": "path-controls",
+      "title": "Path controls",
+      "section": "components",
+      "kind": "article",
+      "hash": "48e60158745ef2d7"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/patterns",
+      "path": "patterns",
+      "title": "Patterns",
+      "section": "patterns",
+      "kind": "collection",
+      "hash": "7cfc7e1240ca3ec2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/photo-editing",
+      "path": "photo-editing",
+      "title": "Photo editing",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "a5b4d04a3da1aa89"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pickers",
+      "path": "pickers",
+      "title": "Pickers",
+      "section": "components",
+      "kind": "article",
+      "hash": "7ef6d0a4a325afa2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "path": "playing-audio",
+      "title": "Playing audio",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "c28d62f1b8714c1a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-haptics",
+      "path": "playing-haptics",
+      "title": "Playing haptics",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "348acb90161d9684"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-video",
+      "path": "playing-video",
+      "title": "Playing video",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "f815834c504b4a91"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pointing-devices",
+      "path": "pointing-devices",
+      "title": "Pointing devices",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "614aa1d711aa7b6d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons",
+      "path": "pop-up-buttons",
+      "title": "Pop-up buttons",
+      "section": "components",
+      "kind": "article",
+      "hash": "33526fbc63928bf9"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/popovers",
+      "path": "popovers",
+      "title": "Popovers",
+      "section": "components",
+      "kind": "article",
+      "hash": "ef8b64d45a2e53f6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/presentation",
+      "path": "presentation",
+      "title": "Presentation",
+      "section": "components",
+      "kind": "collection",
+      "hash": "9850dbd0aed4a232"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/printing",
+      "path": "printing",
+      "title": "Printing",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "64edce692c1714b6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/privacy",
+      "path": "privacy",
+      "title": "Privacy",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "f37723c19868fac5"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators",
+      "path": "progress-indicators",
+      "title": "Progress indicators",
+      "section": "components",
+      "kind": "article",
+      "hash": "e00f898838f03eff"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons",
+      "path": "pull-down-buttons",
+      "title": "Pull-down buttons",
+      "section": "components",
+      "kind": "article",
+      "hash": "8b8285b755839516"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/rating-indicators",
+      "path": "rating-indicators",
+      "title": "Rating indicators",
+      "section": "components",
+      "kind": "article",
+      "hash": "fa4804cf07e732c2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews",
+      "path": "ratings-and-reviews",
+      "title": "Ratings and reviews",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "0df843365abf08f2"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/remotes",
+      "path": "remotes",
+      "title": "Remotes",
+      "section": "inputs",
+      "kind": "article",
+      "hash": "22980ecf61237841"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/researchkit",
+      "path": "researchkit",
+      "title": "ResearchKit",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "386c7837c8085b95"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
+      "path": "right-to-left",
+      "title": "Right to left",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "dcdb8396b0606ea6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views",
+      "path": "scroll-views",
+      "title": "Scroll views",
+      "section": "components",
+      "kind": "article",
+      "hash": "2f2b01ce9a029121"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/search-fields",
+      "path": "search-fields",
+      "title": "Search fields",
+      "section": "components",
+      "kind": "article",
+      "hash": "f131e464d293d677"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/searching",
+      "path": "searching",
+      "title": "Searching",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "0451156d2bb2444e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/segmented-controls",
+      "path": "segmented-controls",
+      "title": "Segmented controls",
+      "section": "components",
+      "kind": "article",
+      "hash": "6f626bdd6de2ff6d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/selection-and-input",
+      "path": "selection-and-input",
+      "title": "Selection and input",
+      "section": "components",
+      "kind": "collection",
+      "hash": "001ddbd309f4efbc"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/settings",
+      "path": "settings",
+      "title": "Settings",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "bf34f789350f6930"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sf-symbols",
+      "path": "sf-symbols",
+      "title": "SF Symbols",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "28cd748ea21d4217"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shareplay",
+      "path": "shareplay",
+      "title": "SharePlay",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "f2f6ce9a57b795a3"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shazamkit",
+      "path": "shazamkit",
+      "title": "ShazamKit",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "59caa802421ab1f8"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "path": "sheets",
+      "title": "Sheets",
+      "section": "components",
+      "kind": "article",
+      "hash": "0224142045539c1f"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sidebars",
+      "path": "sidebars",
+      "title": "Sidebars",
+      "section": "components",
+      "kind": "article",
+      "hash": "8dd031f7b60e8c07"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple",
+      "path": "sign-in-with-apple",
+      "title": "Sign in with Apple",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "d595a771874e86a6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/siri",
+      "path": "siri",
+      "title": "Siri",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "94fc346c3e812f0d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sliders",
+      "path": "sliders",
+      "title": "Sliders",
+      "section": "components",
+      "kind": "article",
+      "hash": "c091eab8268e5799"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/snippets",
+      "path": "snippets",
+      "title": "Snippets",
+      "section": "components",
+      "kind": "article",
+      "hash": "b5aa08268cf36624"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/spatial-layout",
+      "path": "spatial-layout",
+      "title": "Spatial layout",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "2ce5ad96c71f345c"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/split-views",
+      "path": "split-views",
+      "title": "Split views",
+      "section": "components",
+      "kind": "article",
+      "hash": "73590fa79fb11b91"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/status",
+      "path": "status",
+      "title": "Status",
+      "section": "components",
+      "kind": "collection",
+      "hash": "fadfff03e02d3804"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/status-bars",
+      "path": "status-bars",
+      "title": "Status bars",
+      "section": "components",
+      "kind": "article",
+      "hash": "893a1cd4026dd285"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/steppers",
+      "path": "steppers",
+      "title": "Steppers",
+      "section": "components",
+      "kind": "article",
+      "hash": "fb362973994ea79a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/system-experiences",
+      "path": "system-experiences",
+      "title": "System experiences",
+      "section": "components",
+      "kind": "collection",
+      "hash": "779835654e14136e"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-bars",
+      "path": "tab-bars",
+      "title": "Tab bars",
+      "section": "components",
+      "kind": "article",
+      "hash": "bda0850fd58244be"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-views",
+      "path": "tab-views",
+      "title": "Tab views",
+      "section": "components",
+      "kind": "article",
+      "hash": "17301a261d72bc7d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tap-to-pay-on-iphone",
+      "path": "tap-to-pay-on-iphone",
+      "title": "Tap to Pay on iPhone",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "3d8e0923de7b8a03"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/technologies",
+      "path": "technologies",
+      "title": "Technologies",
+      "section": "technologies",
+      "kind": "collection",
+      "hash": "a8bac2f04fd3fe58"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-fields",
+      "path": "text-fields",
+      "title": "Text fields",
+      "section": "components",
+      "kind": "article",
+      "hash": "64acca3a9b0aaf19"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-views",
+      "path": "text-views",
+      "title": "Text views",
+      "section": "components",
+      "kind": "article",
+      "hash": "9fc0d9936d083243"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "path": "the-menu-bar",
+      "title": "The menu bar",
+      "section": "components",
+      "kind": "article",
+      "hash": "69a223355b78c151"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toggles",
+      "path": "toggles",
+      "title": "Toggles",
+      "section": "components",
+      "kind": "article",
+      "hash": "81e6f657609cdba6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/token-fields",
+      "path": "token-fields",
+      "title": "Token fields",
+      "section": "components",
+      "kind": "article",
+      "hash": "c93e8e6a44c05a7d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toolbars",
+      "path": "toolbars",
+      "title": "Toolbars",
+      "section": "components",
+      "kind": "article",
+      "hash": "e0dab81eef9e51e3"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/top-shelf",
+      "path": "top-shelf",
+      "title": "Top Shelf",
+      "section": "components",
+      "kind": "article",
+      "hash": "9f89bdb172de9c75"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "path": "typography",
+      "title": "Typography",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "245bf6242ad72531"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/undo-and-redo",
+      "path": "undo-and-redo",
+      "title": "Undo and redo",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "a0b3027472c75320"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards",
+      "path": "virtual-keyboards",
+      "title": "Virtual keyboards",
+      "section": "components",
+      "kind": "article",
+      "hash": "d8a43db4932a9522"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/voiceover",
+      "path": "voiceover",
+      "title": "VoiceOver",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "31e1e6aff68754da"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/wallet",
+      "path": "wallet",
+      "title": "Wallet",
+      "section": "technologies",
+      "kind": "article",
+      "hash": "0b693c0a5412f701"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/watch-faces",
+      "path": "watch-faces",
+      "title": "Watch faces",
+      "section": "components",
+      "kind": "article",
+      "hash": "4224b842c58584db"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/web-views",
+      "path": "web-views",
+      "title": "Web views",
+      "section": "components",
+      "kind": "article",
+      "hash": "6dfbce88590b4584"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/widgets",
+      "path": "widgets",
+      "title": "Widgets",
+      "section": "components",
+      "kind": "article",
+      "hash": "26043cd638468575"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/windows",
+      "path": "windows",
+      "title": "Windows",
+      "section": "components",
+      "kind": "article",
+      "hash": "e5ae12ce2942a132"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/workouts",
+      "path": "workouts",
+      "title": "Workouts",
+      "section": "patterns",
+      "kind": "article",
+      "hash": "9ce9adcb7ca7aa40"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/writing",
+      "path": "writing",
+      "title": "Writing",
+      "section": "foundations",
+      "kind": "article",
+      "hash": "1cc0a409e7b2027e"
+    }
+  ]
+}

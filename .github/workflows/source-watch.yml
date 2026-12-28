@@ -1,0 +1,37 @@
+name: Source watch
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.18.0'
+      - name: Check source indexes for drift
+        run: node scripts/sync-sources.mjs --check --index-only --concurrency 5
+      - name: Publish change report to job summary
+        if: always()
+        run: |
+          if [ -f .cache/change-report.md ]; then
+            cat .cache/change-report.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No change report was produced. Check the sync step output." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload change report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-change-report
+          path: .cache/change-report.md
+          if-no-files-found: ignore
+          retention-days: 30
