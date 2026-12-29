@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F1F1ED" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14171C" media="(prefers-color-scheme: dark)">
-<title>design-guidelines — one skill, six design languages</title>
-<meta name="description" content="Six interactive interface specimens, each governed by a different platform authority: iPadOS HIG, Material 3, Fluent 2, Carbon, a keyboard-first palette, and a Spanish collaboration workspace.">
+<title>design-guidelines — one skill, six design systems, eight specimens</title>
+<meta name="description" content="Eight interactive interface specimens: six single-platform examples (iPadOS HIG, Material 3, Fluent 2, Carbon, a keyboard-first palette, a Spanish collaboration workspace) plus two cross-device products — a PDF editor and a sketchpad — each with Desktop, Tablet, and Phone layouts sharing one state.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Roboto:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Roboto:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* ══ Page shell ═════════════════════════════════════════════════════ */
 :root{
@@ -480,6 +480,207 @@ footer .fine{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);f
 .co-btn.co-btn-danger{background:#B42318;border-color:#B42318;color:#fff}
 .co-btn.co-btn-danger:hover{background:#961B12}
 
+/* ══ Device switch (shared by the two cross-device products) ══════ */
+.dv-switch{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--frame-bar);border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.dv-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:600;cursor:pointer;min-height:34px}
+.dv-btn[aria-pressed="true"]{background:#202732;color:#F4F6F9;border-color:#202732}
+.dv-note{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--ink-2)}
+
+/* ══ 7 · Folio — PDF editor across desktop / tablet / phone ═══════ */
+.pdf-view{font-family:var(--sans);color:#1B1D21}
+.pdf-view[data-pdf-view="desktop"]{background:#F4F2EC;overflow-x:auto}
+.pdf-top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#fff;border-bottom:1px solid #E3E0D6;flex-wrap:wrap}
+.pdf-mark{width:30px;height:30px;border-radius:8px;background:#1F5C55;color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;flex:none}
+.pdf-file{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.pdf-file b{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdf-file span{font-size:11.5px;color:#6E7168}
+.pdf-zoom{display:inline-flex;align-items:center;gap:2px;margin-left:auto}
+.pdf-zbtn{width:32px;height:32px;border:1px solid #DAD6CA;background:#fff;border-radius:8px;font-size:16px;line-height:1;cursor:pointer;color:#1B1D21}
+.pdf-zbtn:hover{background:#F1EFE8}
+.pdf-zbtn:disabled{opacity:.35;cursor:default}
+.pdf-zoom span{font-family:var(--mono);font-size:12px;min-width:44px;text-align:center;color:#4A4E46}
+.pdf-export{border:none;background:#1F5C55;color:#fff;border-radius:9px;padding:0 14px;height:36px;font-size:13px;font-weight:600;cursor:pointer}
+.pdf-export:hover{background:#184A44}
+.pdf-main{display:grid;grid-template-columns:136px minmax(0,1fr) 196px;min-width:660px;height:480px}
+.pdf-thumbs{background:#FBFAF6;border-right:1px solid #E3E0D6;padding:12px 10px;overflow-y:auto}
+.pdf-side-h{font-family:var(--sans);font-size:11px;font-weight:700;color:#6E7168;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.pdf-count{display:inline-grid;place-items:center;min-width:18px;height:18px;border-radius:9px;background:#E4EFEC;color:#1F5C55;font-size:10.5px;padding:0 5px}
+.pdf-thumblist,.pdf-sheet-thumbs{display:flex;flex-direction:column;gap:8px}
+.pdf-thumb{display:flex;align-items:center;gap:7px;border:2px solid transparent;background:transparent;border-radius:8px;padding:3px;cursor:pointer;text-align:left;width:100%;color:#1B1D21}
+.pdf-thumb[aria-current="page"]{border-color:#1F5C55;background:#fff}
+.pdf-thumb:hover{background:#EFEDE5}
+.pdf-thumb-art{width:34px;height:44px;border-radius:3px;background:#fff;border:1px solid #DDD8CB;flex:none;padding:4px;display:flex;flex-direction:column;gap:2px;overflow:hidden}
+.pdf-thumb-art i{display:block;height:2px;background:#D9D4C6;border-radius:1px}
+.pdf-thumb-art i:first-child{height:4px;width:70%;background:#9AA096;margin-bottom:1px}
+.pdf-thumb-n{font-size:11.5px;font-weight:600;color:#4A4E46;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pdf-canvas{background:#EAE7DF;display:flex;flex-direction:column;align-items:center;padding:12px 16px 14px;min-width:0;overflow:auto}
+.pdf-toolbar{display:inline-flex;gap:4px;background:#fff;border:1px solid #DAD6CA;border-radius:10px;padding:4px;margin-bottom:10px;box-shadow:0 1px 2px rgba(27,29,33,.06);flex:none}
+.pdf-tool{display:inline-flex;align-items:center;gap:6px;border:none;background:transparent;border-radius:7px;height:32px;padding:0 10px;font-size:12.5px;font-weight:600;color:#4A4E46;cursor:pointer;white-space:nowrap}
+.pdf-tool svg{width:15px;height:15px}
+.pdf-tool[aria-pressed="true"]{background:#E4EFEC;color:#13403B}
+.pdf-tool:hover{background:#F1EFE8}
+.pdf-paper{background:#fff;border-radius:2px;box-shadow:0 1px 3px rgba(27,29,33,.12),0 10px 28px rgba(27,29,33,.10);width:min(100%,440px);padding:30px 34px;font-family:"Source Serif 4",Georgia,serif;color:#23262B;font-size:13.5px;line-height:1.6}
+.pdf-doc-kicker{font-family:var(--sans);font-size:9.5px;font-weight:700;letter-spacing:.04em;color:#1F5C55;margin-bottom:6px}
+.pdf-paper h3{font-size:2.05em;line-height:1.15;font-weight:600;margin-bottom:4px;letter-spacing:-.01em}
+.pdf-doc-sub{font-size:1em;color:#6E7168;font-style:italic;margin-bottom:14px}
+.pdf-para{margin-bottom:10px;border-radius:3px;padding:2px 4px;margin-left:-4px;margin-right:-4px;outline-offset:1px}
+.pdf-para:focus-visible{outline:2.5px solid #1F5C55}
+.pdf-view[data-tool="highlight"] .pdf-para,.pdf-view[data-tool="comment"] .pdf-para{cursor:pointer}
+.pdf-view[data-tool="highlight"] .pdf-para:hover,.pdf-view[data-tool="comment"] .pdf-para:hover{background:#F4F1E8}
+.pdf-hl{background:linear-gradient(transparent 8%,#FFE08A 8%,#FFE08A 92%,transparent 92%)}
+.pdf-pagefoot{margin-top:8px;font-family:var(--sans);font-size:11.5px;color:#6E7168;text-align:center;max-width:44ch}
+.pdf-comments{background:#FBFAF6;border-left:1px solid #E3E0D6;padding:12px 10px;overflow-y:auto}
+.pdf-commentlist,.pdf-sheet-comments{display:flex;flex-direction:column;gap:9px}
+.pdf-comment{background:#fff;border:1px solid #E3E0D6;border-radius:9px;padding:9px 10px}
+.pdf-comment.resolved{opacity:.62}
+.pdf-comment-head{display:flex;gap:7px;align-items:center;margin-bottom:5px}
+.pdf-avatar{width:22px;height:22px;border-radius:50%;color:#fff;font-family:var(--sans);font-size:8.5px;font-weight:700;display:grid;place-items:center;flex:none}
+.pdf-comment-head div{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.pdf-comment-head b{font-family:var(--sans);font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdf-comment-head span{font-family:var(--sans);font-size:10px;color:#8A8D82}
+.pdf-comment p{font-family:var(--sans);font-size:11.5px;line-height:1.4;color:#3B3F38;margin-bottom:7px}
+.pdf-resolve{border:1px solid #C9D9D5;background:#fff;border-radius:6px;padding:3px 8px;font-family:var(--sans);font-size:10.5px;font-weight:600;color:#1F5C55;cursor:pointer;min-height:26px}
+.pdf-resolve[aria-pressed="true"]{background:#E4EFEC;border-color:#E4EFEC}
+.pdf-comment-empty{font-family:var(--sans);font-size:11.5px;color:#8A8D82;line-height:1.4;padding:6px 2px}
+/* PDF tablet */
+.pdf-tablet{padding:18px 14px;background:#F4F2EC}
+.pdf-tbezel{max-width:640px;margin:0 auto;background:#141518;border-radius:24px;padding:12px;box-shadow:var(--shadow)}
+.pdf-tscreen{position:relative;border-radius:14px;overflow:hidden;height:450px;background:#EAE7DF;color-scheme:light;font-family:var(--sans);color:#1B1D21;display:flex;flex-direction:column}
+.pdf-tbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:rgba(255,255,255,.94);border-bottom:1px solid #E3E0D6;z-index:2}
+.pdf-tfile{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1;text-align:center}
+.pdf-tbtn{display:inline-flex;align-items:center;gap:6px;border:none;background:#F1EFE8;border-radius:8px;height:44px;padding:0 12px;font-size:12.5px;font-weight:600;color:#1F5C55;cursor:pointer;flex:none;white-space:nowrap}
+.pdf-tbtn:hover{background:#E6E3D8}
+.pdf-tcanvas{position:relative;flex:1;overflow:auto;display:flex;justify-content:center;padding:14px 14px 20px;min-height:0}
+.pdf-tfloats{position:absolute;top:12px;left:50%;transform:translateX(-50%);display:flex;gap:2px;background:rgba(255,255,255,.97);border:1px solid #DAD6CA;border-radius:999px;padding:4px;box-shadow:0 4px 14px rgba(27,29,33,.14);z-index:3;max-width:calc(100% - 12px)}
+.pdf-tfloats .pdf-tool{height:44px;padding:0 11px;border-radius:999px}
+.pdf-paper--touch{width:min(100%,460px);flex:none;padding:26px 30px;align-self:flex-start;margin-top:60px;font-size:13px}
+.pdf-tpager{flex:none;display:flex;align-items:center;justify-content:center;gap:4px;background:#fff;border-top:1px solid #E3E0D6;padding:6px 8px;font-size:12px;font-weight:600;color:#3B3F38;z-index:2}
+.pdf-tpager span{padding:0 8px;font-family:var(--mono);font-size:11px}
+.pdf-overlay{position:absolute;inset:0;background:rgba(24,26,22,.36);z-index:20;overscroll-behavior:contain}
+.pdf-drawer{position:absolute;top:0;bottom:0;width:min(270px,84%);background:#FBFAF6;padding:14px 12px;overflow-y:auto;box-shadow:0 0 30px rgba(0,0,0,.2)}
+.pdf-drawer.left{left:0}
+.pdf-drawer.right{right:0}
+.pdf-drawer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.pdf-drawer-head h4{font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px}
+.pdf-x{width:32px;height:32px;border:none;background:transparent;border-radius:8px;font-size:18px;cursor:pointer;color:#4A4E46}
+.pdf-x:hover{background:#ECEAE2}
+/* PDF phone */
+.pdf-phone{padding:16px 10px;background:#F4F2EC}
+.pdf-pbezel{width:min(330px,100%);margin:0 auto;background:#141518;border-radius:42px;padding:10px;box-shadow:var(--shadow)}
+.pdf-pscreen{position:relative;border-radius:33px;overflow:hidden;height:580px;background:#EAE7DF;display:flex;flex-direction:column;color-scheme:light;font-family:var(--sans);color:#1B1D21}
+.pdf-pbar{display:flex;align-items:center;gap:6px;background:#fff;padding:8px 10px;border-bottom:1px solid #E3E0D6;z-index:2;flex:none}
+.pdf-pbar b{font-size:14px;font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdf-pback{width:44px;height:44px;border-radius:50%;border:none;background:transparent;display:grid;place-items:center;cursor:pointer;color:#1B1D21;flex:none}
+.pdf-pback svg{width:20px;height:20px}
+.pdf-pback:hover{background:#F1EFE8}
+.pdf-ppage{font-family:var(--mono);font-size:10.5px;color:#6E7168;background:#F4F2EC;border-radius:999px;padding:3px 9px;flex:none}
+.pdf-pcontent{flex:1;overflow-y:auto;padding:14px 12px 92px}
+.pdf-paper--phone{width:100%;padding:22px 20px;font-size:12.5px}
+.pdf-pbottombar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:4px;padding:8px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #E3E0D6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:5}
+.pdf-pnavbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:none;background:transparent;min-width:58px;min-height:48px;font-size:10.5px;font-weight:600;color:#4A4E46;cursor:pointer;border-radius:10px;padding:4px 6px}
+.pdf-pnavbtn svg{width:20px;height:20px}
+.pdf-pnavbtn:hover{background:#F1EFE8}
+.pdf-pfab{margin-left:auto;border:none;background:#1F5C55;color:#fff;border-radius:16px;height:48px;padding:0 18px;font-size:13.5px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.pdf-pfab:hover{background:#184A44}
+.pdf-pscrim{position:absolute;inset:0;background:rgba(20,22,18,.4);z-index:10;display:flex;align-items:flex-end;overscroll-behavior:contain}
+.pdf-psheet{width:100%;background:#fff;border-radius:22px 22px 0 0;padding:8px 16px calc(18px + env(safe-area-inset-bottom));max-height:84%;overflow-y:auto;animation:sheetup .2s ease-out}
+@keyframes sheetup{from{transform:translateY(14%);opacity:.4}to{transform:none;opacity:1}}
+.pdf-phandle{width:34px;height:4px;border-radius:2px;background:#D4D0C4;margin:2px auto 12px}
+.pdf-psheet h4{font-size:18px;font-weight:700;margin-bottom:10px}
+.pdf-sheet-opt{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:none;background:#F6F4EE;border-radius:12px;padding:8px 14px;min-height:54px;font-size:14px;font-weight:600;color:#1B1D21;cursor:pointer;margin-bottom:8px;text-align:left}
+.pdf-sheet-opt[aria-pressed="true"]{background:#E4EFEC;color:#13403B}
+.pdf-sheet-opt small{display:block;font-weight:400;font-size:11.5px;color:#6E7168;margin-top:1px}
+.pdf-psheet .pdf-thumb{padding:8px;border-radius:12px}
+.pdf-psheet .pdf-thumb:hover{background:#F6F4EE}
+.pdf-psheet .pdf-comment{border-color:#E9E6DA}
+
+/* ══ 8 · Scrawl — sketchpad across desktop / tablet / phone ══════ */
+.sk-view{font-family:var(--sans);color:#22252A}
+.sk-desktop{background:#F7F3E8;overflow-x:auto}
+.sk-top{display:flex;align-items:center;gap:12px;padding:9px 14px;background:#FFFDF7;border-bottom:1px solid #E6E0CF;flex-wrap:wrap;min-width:560px}
+.sk-logo{font-family:"Caveat",cursive;font-size:27px;font-weight:700;color:#22252A;line-height:1;transform:rotate(-3deg);flex:none}
+.sk-file{display:flex;flex-direction:column;line-height:1.2}
+.sk-file b{font-size:13px;font-weight:600}
+.sk-file span{font-size:11px;color:#7A7F86}
+.sk-history{display:inline-flex;gap:2px;margin-left:4px}
+.sk-icon{width:36px;height:36px;border:1px solid #E0DAC8;background:#fff;border-radius:9px;display:grid;place-items:center;cursor:pointer;color:#22252A;flex:none}
+.sk-icon svg{width:17px;height:17px}
+.sk-icon:hover{background:#F4F0E4}
+.sk-icon:disabled{opacity:.35;cursor:default}
+.sk-flex{flex:1}
+.sk-kbd{font-family:var(--mono);font-size:10.5px;color:#7A7F86;white-space:nowrap}
+.sk-kbd kbd{font-family:var(--mono);font-size:10px;border:1px solid #DDD6C4;border-radius:4px;padding:1px 5px;background:#fff;color:#22252A}
+.sk-export{border:none;background:#22252A;color:#fff;border-radius:9px;height:36px;padding:0 14px;font-size:12.5px;font-weight:600;cursor:pointer}
+.sk-export:hover{background:#3A3E45}
+.sk-body{display:grid;grid-template-columns:58px minmax(0,1fr) 188px;height:450px;min-width:560px}
+.sk-rail{background:#FFFDF7;border-right:1px solid #E6E0CF;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px}
+.sk-tool{width:44px;height:48px;border:none;background:transparent;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;color:#5A5F66;font-size:9.5px;font-weight:600}
+.sk-tool svg{width:19px;height:19px}
+.sk-tool[aria-pressed="true"]{background:#FFE8C2;color:#22252A}
+.sk-tool:hover{background:#F4F0E4}
+.sk-tool[aria-pressed="true"]:hover{background:#FFDDA6}
+.sk-surface{position:relative;overflow:hidden;min-height:0}
+.sk-canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;outline:none}
+.sk-canvas:focus-visible{outline:2.5px solid #2F6FED;outline-offset:-3px}
+.sk-paper--dots{background-color:#FCFAF4;background-image:radial-gradient(#D8D2BF 1.1px,transparent 1.2px);background-size:18px 18px}
+.sk-paper--grid{background-color:#FCFAF4;background-image:linear-gradient(#ECE7D8 1px,transparent 1px),linear-gradient(90deg,#ECE7D8 1px,transparent 1px);background-size:22px 22px}
+.sk-paper--plain{background-color:#FCFAF4;background-image:none}
+.sk-panel{background:#FFFDF7;border-left:1px solid #E6E0CF;padding:12px;overflow-y:auto}
+.sk-panel h4{font-size:11px;font-weight:700;color:#7A7F86;margin:12px 0 6px}
+.sk-panel h4:first-child{margin-top:0}
+.sk-swatches{display:flex;gap:5px;flex-wrap:wrap}
+.sk-swatch{width:27px;height:27px;border-radius:50%;border:2.5px solid transparent;padding:0;cursor:pointer;position:relative;flex:none}
+.sk-swatch[aria-pressed="true"]{border-color:#22252A;box-shadow:inset 0 0 0 2px #FFFDF7}
+.sk-sizes{display:flex;gap:6px}
+.sk-sizebtn{flex:1;min-height:36px;border:1px solid #E0DAC8;background:#fff;border-radius:8px;display:grid;place-items:center;cursor:pointer}
+.sk-sizebtn[aria-pressed="true"]{background:#FFE8C2;border-color:#F0C98A}
+.sk-sizebtn i{display:block;border-radius:50%;background:#22252A}
+.sk-paperopts{display:flex;gap:6px}
+.sk-paperopt{flex:1;min-height:36px;border:1px solid #E0DAC8;background:#fff;border-radius:8px;font-size:11px;font-weight:600;color:#4A4E46;cursor:pointer}
+.sk-paperopt[aria-pressed="true"]{background:#FFE8C2;color:#22252A}
+.sk-tips{margin-top:14px;padding-top:10px;border-top:1px solid #E6E0CF;font-size:11px;line-height:1.55;color:#7A7F86}
+.sk-tips kbd{font-family:var(--mono);font-size:10px;border:1px solid #DDD6C4;border-radius:4px;padding:0 4px;background:#fff;color:#22252A}
+/* Sketchpad tablet */
+.sk-tablet{padding:18px 14px;background:#F7F3E8}
+.sk-tbezel{max-width:620px;margin:0 auto;background:#15171A;border-radius:24px;padding:12px;box-shadow:var(--shadow)}
+.sk-tscreen{position:relative;border-radius:14px;overflow:hidden;height:440px;background:#FCFAF4;color-scheme:light}
+.sk-tscreen .sk-surface{position:absolute;inset:0}
+.sk-ttop{position:absolute;top:10px;left:10px;right:10px;display:flex;align-items:center;gap:10px;z-index:3;pointer-events:none}
+.sk-ttop>*{pointer-events:auto}
+.sk-tname{font-family:"Caveat",cursive;font-size:25px;line-height:1;color:#22252A;background:rgba(255,253,247,.92);border-radius:999px;padding:5px 14px;box-shadow:0 2px 8px rgba(34,37,42,.1)}
+.sk-stylus{margin-left:auto;display:inline-flex;align-items:center;gap:8px;background:rgba(255,253,247,.95);border:1px solid #E6E0CF;border-radius:999px;padding:0 12px;height:44px;font-size:12px;font-weight:600;cursor:pointer;color:#4A4E46}
+.sk-stylus input{width:18px;height:18px;accent-color:#E4572E;margin:0}
+.sk-stylus:has(input:checked){background:#FFE8C2;color:#22252A}
+.sk-tfloat{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;background:rgba(255,253,247,.97);border:1px solid #E6E0CF;border-radius:999px;padding:4px;box-shadow:0 6px 20px rgba(34,37,42,.18);z-index:3}
+.sk-tfloat .sk-tool{width:50px;height:50px;border-radius:999px}
+.sk-tfloat .sk-sep{width:1px;height:26px;background:#E6E0CF;margin:0 4px}
+.sk-tfloat .sk-icon{width:44px;height:44px;border:none;background:transparent;border-radius:999px}
+/* Sketchpad phone */
+.sk-phone{padding:16px 10px;background:#F7F3E8}
+.sk-pbezel{width:min(320px,100%);margin:0 auto;background:#15171A;border-radius:42px;padding:10px;box-shadow:var(--shadow)}
+.sk-pscreen{position:relative;border-radius:33px;overflow:hidden;height:570px;background:#FCFAF4;display:flex;flex-direction:column;color-scheme:light}
+.sk-ptop{display:flex;align-items:center;gap:2px;padding:8px 8px;background:rgba(255,253,247,.96);border-bottom:1px solid #E6E0CF;z-index:3;flex:none}
+.sk-pname{font-family:"Caveat",cursive;font-size:23px;line-height:1;flex:1;text-align:center;color:#22252A}
+.sk-picon{width:44px;height:44px;border:none;background:transparent;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#22252A;flex:none}
+.sk-picon svg{width:19px;height:19px}
+.sk-picon:disabled{opacity:.3;cursor:default}
+.sk-picon:hover:not(:disabled){background:#F4F0E4}
+.sk-pcanvas{position:relative;flex:1;min-height:0}
+.sk-pcanvas .sk-canvas{position:absolute;inset:0}
+.sk-pbottom{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:rgba(255,253,247,.97);border:1px solid #E6E0CF;border-radius:999px;padding:5px;box-shadow:0 6px 20px rgba(34,37,42,.18);z-index:4}
+.sk-pbtn{width:48px;height:48px;border:none;background:transparent;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#5A5F66}
+.sk-pbtn svg{width:20px;height:20px}
+.sk-pbtn[aria-pressed="true"]{background:#FFE8C2;color:#22252A}
+.sk-pcolor{width:46px;height:46px;border:1px solid #E0DAC8;background:#fff;border-radius:50%;display:grid;place-items:center;cursor:pointer;padding:0;flex:none}
+.sk-cdot{width:20px;height:20px;border-radius:50%;background:#22252A;display:block}
+.sk-pscrim{position:absolute;inset:0;background:rgba(20,22,18,.4);z-index:10;display:flex;align-items:flex-end;overscroll-behavior:contain}
+.sk-psheet{width:100%;background:#FFFDF7;border-radius:24px 24px 0 0;padding:8px 18px calc(18px + env(safe-area-inset-bottom));animation:sheetup .2s ease-out}
+.sk-phandle{width:34px;height:4px;border-radius:2px;background:#DDD6C4;margin:2px auto 12px}
+.sk-psheet h4{font-size:14px;font-weight:700;margin:6px 0 10px}
+.sk-psheet .sk-swatch{width:44px;height:44px}
+.sk-psheet .sk-sizebtn{min-height:48px}
+.sk-pdone{width:100%;border:none;background:#22252A;color:#fff;border-radius:14px;height:48px;font-size:14.5px;font-weight:600;cursor:pointer;margin-top:16px}
+
 /* ══ Coarse pointer ═══════════════════════════════════════════════ */
 @media (pointer:coarse){
   .contents a{padding:12px 2px}
@@ -555,8 +756,8 @@ footer .fine{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);f
       <span class="mark">design-guidelines · Agent Skill — interface specimens</span>
       <span class="mark">snapshot 2026-12-28 · v1.0.0</span>
     </div>
-    <h1 class="page-title">One skill. Six design languages.</h1>
-    <p class="lede">The skill is a lens, not a skin. Each specimen follows its own platform authority — Apple HIG for iPadOS, Material 3 for Android, Fluent 2 for Windows, Carbon for enterprise web, a keyboard-first power tool, and a Spanish collaboration workspace. The same precedence ladder chooses the right system each time instead of restyling everything into one house look. <span class="muted">Everything is interactive: toggle, filter, delete, stop, undo, navigate with the keyboard.</span></p>
+    <h1 class="page-title">One skill. Six design systems. Eight specimens.</h1>
+    <p class="lede">The skill is a lens, not a skin. The first six specimens each follow one platform authority — Apple HIG for iPadOS, Material 3 for Android, Fluent 2 for Windows, Carbon for enterprise web, a keyboard-first power tool, and a Spanish collaboration workspace. The last two — a <b>PDF editor</b> and a <b>sketchpad</b> — are cross-device products that mix concepts from <em>all</em> of them in one house profile, each with a tailored Desktop, Tablet, and Phone layout. <span class="muted">Everything is interactive: toggle, filter, delete, stop, undo, draw, annotate, navigate with the keyboard.</span></p>
     <p class="honesty">These are synthetic, illustrative interfaces built for this showcase — not real products, screenshots, or client work — and this page is not affiliated with, sponsored by, or endorsed by Apple, Google, Microsoft, IBM, Atlassian, or the W3C. The collaboration specimen applies Atlassian's published messaging-hierarchy principles in an original visual design; no Atlassian assets or passages are reproduced. No result here replaces device, browser, or screen-reader testing. Sources reviewed 2026-12-28; verify time-sensitive details on the linked official pages.</p>
 
     <div class="legend" aria-label="Evidence labels used in placards">
@@ -573,6 +774,8 @@ footer .fine{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);f
       <a href="#carbon">Enterprise · Carbon</a>
       <a href="#palette">Power tool · Keyboard</a>
       <a href="#colab">Colaboración · es</a>
+      <a href="#pdf">PDF editor · 3 devices</a>
+      <a href="#sketch">Sketchpad · 3 devices</a>
     </nav>
   </div>
 </header>
@@ -1294,6 +1497,287 @@ La ATP sintasa convierte ese gradiente en ATP. Después, el NADPH y el ATP alime
     </div>
   </section>
 
+  <!-- ═══ 7 · Folio — PDF editor across devices ══════════════════════ -->
+  <section class="specimen" id="pdf" aria-labelledby="pdf-h">
+    <div class="spec-grid">
+      <aside class="placard" aria-label="About this specimen">
+        <h2 id="pdf-h">Folio — a PDF editor in three postures</h2>
+        <p class="kind">Cross-platform product · one house profile over HIG + Material 3 + Fluent + Carbon + Atlassian + WCAG</p>
+        <p class="ask">The ask: “one simple PDF editor with the same file, annotations, and comments — but a desktop, tablet, and phone layout that each feel made for the device.”</p>
+        <p>One shared document state drives all three views. Desktop gets a dense thumbnail rail, comment sidebar, zoom, and a toolbar; tablet swaps to a floating 44 pt annotation palette, a pages drawer, and a comment side sheet; phone shrinks to a bottom bar with bottom sheets and an extended <b>Annotate</b> action. The same comments and highlights stay in sync when you switch.</p>
+        <div class="applied">
+          <a class="chip platform" href="https://developer.apple.com/design/human-interface-guidelines/sheets"><span class="tag">Platform · Apple HIG — Sheets &amp; Popovers</span>Pages drawer and comments side sheet on tablet; bottom sheets on phone; 44 pt touch controls.</a>
+          <a class="chip platform" href="https://m3.material.io/components/bottom-sheets"><span class="tag">Platform · Material 3 — Bottom sheets</span>Phone tools, pages, and comments open as modal bottom sheets with a drag handle.</a>
+          <a class="chip platform" href="https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/overview"><span class="tag">Platform · Carbon — 2x Grid</span>Desktop rails sit on an 8 px rhythm with productive density for page and comment lists.</a>
+          <a class="chip platform" href="https://atlassian.design/components/inline-message/usage"><span class="tag">Platform · Atlassian — Inline message (reference-only)</span>Contextual hint beside the page explains how highlight/comment modes work.</a>
+          <a class="chip consensus" href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"><span class="tag">Consensus · WCAG 2.5.8 / 2.1.1</span>Touch targets 44–48 px; paragraph annotations reachable by keyboard (focus + Enter).</a>
+          <span class="chip house"><span class="tag">House · skill guidance</span>Per-surface precedence: platform behaviour picks the shell, the shared house profile keeps colour, type, and comment semantics consistent.</span>
+        </div>
+        <p class="pointer">system examples: <code>references/profiles/touch-first-tablet.md</code> · <code>references/profiles/dense-web-admin.md</code></p>
+        <p class="try"><b>Try it:</b> switch <b>Desktop / Tablet / Phone</b>, pick <b>Highlight</b> or <b>Comment</b> then tap text, resolve a comment, change pages. The state follows you across views.</p>
+      </aside>
+
+      <div class="frame">
+        <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">folio.app / quarterly-review.pdf</span></div>
+        <div class="frame-body">
+          <div class="dv-switch" role="group" aria-label="Device preview">
+            <button type="button" class="dv-btn" data-pdf-device="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" class="dv-btn" data-pdf-device="tablet" aria-pressed="false">Tablet</button>
+            <button type="button" class="dv-btn" data-pdf-device="phone" aria-pressed="false">Phone</button>
+            <span class="dv-note" id="pdf-device-note">desktop · dense rails + zoom + keyboard</span>
+          </div>
+
+          <!-- Desktop -->
+          <div class="pdf-view pdf-desktop" data-pdf-view="desktop" data-tool="select">
+            <div class="pdf-top">
+              <span class="pdf-mark" aria-hidden="true">F</span>
+              <div class="pdf-file"><b>Quarterly review — draft.pdf</b><span>3 pages · saved on this device</span></div>
+              <div class="pdf-zoom" role="group" aria-label="Zoom">
+                <button type="button" class="pdf-zbtn" id="pdf-zoom-out" aria-label="Zoom out">−</button>
+                <span id="pdf-zoom-label" aria-live="polite">100%</span>
+                <button type="button" class="pdf-zbtn" id="pdf-zoom-in" aria-label="Zoom in">+</button>
+              </div>
+              <button type="button" class="pdf-export" id="pdf-export">Export PDF</button>
+            </div>
+            <div class="pdf-main">
+              <aside class="pdf-thumbs" aria-label="Pages">
+                <p class="pdf-side-h">Pages</p>
+                <div class="pdf-thumblist" data-pdf-thumbs></div>
+              </aside>
+              <div class="pdf-canvas">
+                <div class="pdf-toolbar" role="toolbar" aria-label="Annotation tools">
+                  <button type="button" class="pdf-tool" data-pdf-tool="select" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3l7 17 2.5-6.5L20 11z"/></svg>Select</button>
+                  <button type="button" class="pdf-tool" data-pdf-tool="highlight" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l-6 6v3h3l6-6"/><path d="M12 8l4-4 4 4-4 4z"/></svg>Highlight</button>
+                  <button type="button" class="pdf-tool" data-pdf-tool="pen" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>Pen</button>
+                  <button type="button" class="pdf-tool" data-pdf-tool="comment" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-8 8H5l-2 2V12a8 8 0 018-8h2a8 8 0 018 8z"/></svg>Comment</button>
+                </div>
+                <div class="pdf-paper-wrap">
+                  <div class="pdf-paper" data-pdf-paper></div>
+                </div>
+                <p class="pdf-pagefoot"><span data-pdf-page-label>Page 2 of 3</span> · click (or focus + Enter) on text in Highlight or Comment mode</p>
+              </div>
+              <aside class="pdf-comments" aria-label="Comments">
+                <p class="pdf-side-h">Comments <span class="pdf-count" data-pdf-comment-count>0</span></p>
+                <div class="pdf-commentlist" data-pdf-comment-list></div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Tablet -->
+          <div class="pdf-view pdf-tablet" data-pdf-view="tablet" data-tool="select" hidden>
+            <div class="pdf-tbezel">
+              <div class="pdf-tscreen">
+                <div class="pdf-tbar">
+                  <button type="button" class="pdf-tbtn" id="pdf-t-pages">Pages</button>
+                  <b class="pdf-tfile">Quarterly review — draft</b>
+                  <button type="button" class="pdf-tbtn" id="pdf-t-comments">Comments <span class="pdf-count" data-pdf-comment-count>0</span></button>
+                </div>
+                <div class="pdf-tcanvas">
+                  <div class="pdf-tfloats" role="toolbar" aria-label="Annotation tools">
+                    <button type="button" class="pdf-tool" data-pdf-tool="select" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3l7 17 2.5-6.5L20 11z"/></svg>Select</button>
+                    <button type="button" class="pdf-tool" data-pdf-tool="highlight" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l-6 6v3h3l6-6"/><path d="M12 8l4-4 4 4-4 4z"/></svg>Highlight</button>
+                    <button type="button" class="pdf-tool" data-pdf-tool="pen" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>Pen</button>
+                    <button type="button" class="pdf-tool" data-pdf-tool="comment" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-8 8H5l-2 2V12a8 8 0 018-8h2a8 8 0 018 8z"/></svg>Comment</button>
+                  </div>
+                  <div class="pdf-paper pdf-paper--touch" data-pdf-paper></div>
+                </div>
+                  <div class="pdf-tpager">
+                    <button type="button" class="pdf-tbtn" id="pdf-t-prev" aria-label="Previous page">‹</button>
+                    <span data-pdf-page-label>Page 2 of 3</span>
+                    <button type="button" class="pdf-tbtn" id="pdf-t-next" aria-label="Next page">›</button>
+                  </div>
+                <div class="pdf-overlay" id="pdf-t-overlay" hidden>
+                  <div class="pdf-drawer left" id="pdf-t-pages-panel" role="dialog" aria-modal="true" aria-label="Pages" hidden>
+                    <div class="pdf-drawer-head"><h4>Pages</h4><button type="button" class="pdf-x" data-pdf-close aria-label="Close pages">×</button></div>
+                    <div data-pdf-thumbs></div>
+                  </div>
+                  <div class="pdf-drawer right" id="pdf-t-comments-panel" role="dialog" aria-modal="true" aria-label="Comments" hidden>
+                    <div class="pdf-drawer-head"><h4>Comments <span class="pdf-count" data-pdf-comment-count>0</span></h4><button type="button" class="pdf-x" data-pdf-close aria-label="Close comments">×</button></div>
+                    <div data-pdf-comment-list></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="pdf-view pdf-phone" data-pdf-view="phone" data-tool="select" hidden>
+            <div class="pdf-pbezel">
+              <div class="pdf-pscreen">
+                <div class="pdf-pbar">
+                  <button type="button" class="pdf-pback" id="pdf-p-back" aria-label="Pages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+                  <b>Quarterly review</b>
+                  <span class="pdf-ppage" data-pdf-page-label>Page 2 of 3</span>
+                </div>
+                <div class="pdf-pcontent">
+                  <div class="pdf-paper pdf-paper--phone" data-pdf-paper></div>
+                </div>
+                <div class="pdf-pbottombar" role="toolbar" aria-label="PDF actions">
+                  <button type="button" class="pdf-pnavbtn" id="pdf-p-pages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="12" height="16" rx="2"/><path d="M8 7h4M8 11h4M16 7h4v14H8"/></svg>Pages</button>
+                  <button type="button" class="pdf-pnavbtn" id="pdf-p-comments"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-8 8H5l-2 2V12a8 8 0 018-8h2a8 8 0 018 8z"/></svg>Comments</button>
+                  <button type="button" class="pdf-pfab" id="pdf-p-tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>Annotate</button>
+                </div>
+                <div class="pdf-pscrim" id="pdf-p-scrim" hidden>
+                  <div class="pdf-psheet" role="dialog" aria-modal="true" aria-labelledby="pdf-p-sheet-title">
+                    <div class="pdf-phandle" aria-hidden="true"></div>
+                    <h4 id="pdf-p-sheet-title">Annotation tools</h4>
+                    <div id="pdf-p-sheet-body"></div>
+                    <button type="button" class="pdf-pdone" id="pdf-p-done">Done</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 8 · Scrawl — sketchpad across devices ══════════════════════ -->
+  <section class="specimen" id="sketch" aria-labelledby="sketch-h">
+    <div class="spec-grid">
+      <aside class="placard" aria-label="About this specimen">
+        <h2 id="sketch-h">Scrawl — a sketchpad in three postures</h2>
+        <p class="kind">Cross-platform product · house profile + live canvas · 3 input methods</p>
+        <p class="ask">The ask: “a simple drawing app that actually draws — with mouse, finger, or pen — and feels right on desktop, tablet, and phone.”</p>
+        <p>Every view is a real canvas you can draw on. Strokes live in a shared 1000 × 750 document, so switching device keeps your drawing. Desktop adds a tool rail, ink/paper panel, and <kbd>B</kbd>/<kbd>E</kbd>/<kbd>⌘Z</kbd> shortcuts; tablet adds a floating 50 px palette and a <b>Stylus only</b> isolation switch; phone goes canvas-first with an ink sheet.</p>
+        <div class="applied">
+          <a class="chip platform" href="https://developer.apple.com/design/human-interface-guidelines/apple-pencil-and-scribble"><span class="tag">Platform · Apple HIG — Apple Pencil</span>Pen marks immediately; stylus-only mode lets finger touches scroll and tap controls without drawing.</a>
+          <a class="chip platform" href="https://developer.apple.com/design/human-interface-guidelines/buttons"><span class="tag">Platform · Apple HIG — Buttons</span>Tablet and phone drawing controls keep 44–50 pt hit areas with 19–20 px glyphs.</a>
+          <a class="chip platform" href="https://m3.material.io/components/bottom-sheets"><span class="tag">Platform · Material 3 — Bottom sheets</span>Phone ink sheet: 44 px swatches, 48 px size options, drag handle, Done action.</a>
+          <a class="chip platform" href="https://fluent2.microsoft.design/layout/"><span class="tag">Platform · Fluent — Layout</span>Desktop rail and panel sit on a 4–8 px spacing rhythm with visible keyboard hints.</a>
+          <a class="chip consensus" href="https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html"><span class="tag">Consensus · WCAG 2.1.1 / 2.5.1 / 2.5.8</span>Drawing is optional; every tool, colour, size, and history action is a real button with a keyboard path.</a>
+          <span class="chip house"><span class="tag">House · skill guidance</span>One normalized stroke model + shared history across desktop, tablet, and phone — the product's house profile, not a platform rule.</span>
+        </div>
+        <p class="pointer">system examples: <code>examples/04-motion-spec-pen-shelf.md</code> · <code>examples/11-focus-keyboard-split-view.md</code></p>
+        <p class="try"><b>Try it:</b> switch devices and draw in each; change ink, size, paper; undo/redo; on tablet flip <b>Stylus only</b> and watch finger drawing get ignored.</p>
+      </aside>
+
+      <div class="frame">
+        <div class="frame-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">scrawl.app / untitled-04</span></div>
+        <div class="frame-body">
+          <div class="dv-switch" role="group" aria-label="Device preview">
+            <button type="button" class="dv-btn" data-sketch-device="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" class="dv-btn" data-sketch-device="tablet" aria-pressed="false">Tablet</button>
+            <button type="button" class="dv-btn" data-sketch-device="phone" aria-pressed="false">Phone</button>
+            <span class="dv-note" id="sketch-device-note">desktop · rail + ink panel + B / E / ⌘Z</span>
+          </div>
+
+          <!-- Desktop -->
+          <div class="sk-view sk-desktop" data-sketch-view="desktop">
+            <div class="sk-top">
+              <span class="sk-logo" aria-hidden="true">Scrawl</span>
+              <div class="sk-file"><b>untitled-04</b><span>saved locally</span></div>
+              <div class="sk-history" role="group" aria-label="History">
+                <button type="button" class="sk-icon" data-sketch-undo aria-label="Undo" title="Undo (⌘Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+                <button type="button" class="sk-icon" data-sketch-redo aria-label="Redo" title="Redo (⇧⌘Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button>
+              </div>
+              <span class="sk-flex"></span>
+              <span class="sk-kbd"><kbd>B</kbd> pen <kbd>E</kbd> eraser <kbd>⌘Z</kbd> undo</span>
+              <button type="button" class="sk-export" data-sketch-export>Export PNG</button>
+            </div>
+            <div class="sk-body">
+              <div class="sk-rail" role="toolbar" aria-label="Tools">
+                <button type="button" class="sk-tool" data-sketch-tool="pen" aria-pressed="true" aria-label="Pen (B)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>Pen</button>
+                <button type="button" class="sk-tool" data-sketch-tool="eraser" aria-pressed="false" aria-label="Eraser (E)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20H8.5l-5-5a2 2 0 010-3L13 2.5a2 2 0 013 0l5.5 5.5a2 2 0 010 3L14 19"/><path d="M7 11l6 6"/></svg>Eraser</button>
+              </div>
+              <div class="sk-surface sk-paper--dots" data-sketch-paper="desktop">
+                <canvas class="sk-canvas" data-sketch-canvas tabindex="0" aria-label="Sketch canvas"></canvas>
+              </div>
+              <aside class="sk-panel" aria-label="Ink and paper">
+                <h4>Ink</h4>
+                <div class="sk-swatches" role="group" aria-label="Ink colour">
+                  <button type="button" class="sk-swatch" data-sketch-color="#22252A" aria-pressed="true" aria-label="Charcoal ink" style="background:#22252A"></button>
+                  <button type="button" class="sk-swatch" data-sketch-color="#E4572E" aria-pressed="false" aria-label="Coral ink" style="background:#E4572E"></button>
+                  <button type="button" class="sk-swatch" data-sketch-color="#2F6FED" aria-pressed="false" aria-label="Blue ink" style="background:#2F6FED"></button>
+                  <button type="button" class="sk-swatch" data-sketch-color="#1F8A5B" aria-pressed="false" aria-label="Green ink" style="background:#1F8A5B"></button>
+                  <button type="button" class="sk-swatch" data-sketch-color="#B07A00" aria-pressed="false" aria-label="Ochre ink" style="background:#B07A00"></button>
+                </div>
+                <h4>Size</h4>
+                <div class="sk-sizes" role="group" aria-label="Stroke size">
+                  <button type="button" class="sk-sizebtn" data-sketch-size="2" aria-pressed="false" aria-label="Fine stroke"><i style="width:5px;height:5px"></i></button>
+                  <button type="button" class="sk-sizebtn" data-sketch-size="5" aria-pressed="true" aria-label="Medium stroke"><i style="width:9px;height:9px"></i></button>
+                  <button type="button" class="sk-sizebtn" data-sketch-size="10" aria-pressed="false" aria-label="Bold stroke"><i style="width:14px;height:14px"></i></button>
+                </div>
+                <h4>Paper</h4>
+                <div class="sk-paperopts" role="group" aria-label="Paper style">
+                  <button type="button" class="sk-paperopt" data-sketch-paperopt="dots" aria-pressed="true">Dots</button>
+                  <button type="button" class="sk-paperopt" data-sketch-paperopt="grid" aria-pressed="false">Grid</button>
+                  <button type="button" class="sk-paperopt" data-sketch-paperopt="plain" aria-pressed="false">Plain</button>
+                </div>
+                <p class="sk-tips">Draw with a mouse here, or a finger / pen on touch. Strokes are shared across all three devices. Press <kbd>B</kbd> or <kbd>E</kbd> after focusing the canvas; <kbd>⌘Z</kbd> undoes.</p>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Tablet -->
+          <div class="sk-view sk-tablet" data-sketch-view="tablet" hidden>
+            <div class="sk-tbezel">
+              <div class="sk-tscreen">
+                <div class="sk-surface sk-paper--dots" data-sketch-paper="tablet">
+                  <canvas class="sk-canvas" data-sketch-canvas tabindex="0" aria-label="Sketch canvas (tablet)"></canvas>
+                </div>
+                <div class="sk-ttop">
+                  <span class="sk-tname">untitled-04</span>
+                  <label class="sk-stylus"><input type="checkbox" data-sketch-stylus><span>Stylus only</span></label>
+                </div>
+                <div class="sk-tfloat" role="toolbar" aria-label="Tools">
+                  <button type="button" class="sk-tool" data-sketch-tool="pen" aria-pressed="true" aria-label="Pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg></button>
+                  <button type="button" class="sk-tool" data-sketch-tool="eraser" aria-pressed="false" aria-label="Eraser"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20H8.5l-5-5a2 2 0 010-3L13 2.5a2 2 0 013 0l5.5 5.5a2 2 0 010 3L14 19"/><path d="M7 11l6 6"/></svg></button>
+                  <span class="sk-sep" aria-hidden="true"></span>
+                  <button type="button" class="sk-icon" data-sketch-undo aria-label="Undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+                  <button type="button" class="sk-icon" data-sketch-redo aria-label="Redo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="sk-view sk-phone" data-sketch-view="phone" hidden>
+            <div class="sk-pbezel">
+              <div class="sk-pscreen">
+                <div class="sk-ptop">
+                  <button type="button" class="sk-picon" data-sketch-undo aria-label="Undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+                  <button type="button" class="sk-picon" data-sketch-redo aria-label="Redo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button>
+                  <span class="sk-pname">untitled-04</span>
+                  <button type="button" class="sk-picon" data-sketch-export aria-label="Export PNG"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6"/></svg></button>
+                </div>
+                <div class="sk-pcanvas sk-paper--dots" data-sketch-paper="phone">
+                  <canvas class="sk-canvas" data-sketch-canvas tabindex="0" aria-label="Sketch canvas (phone)"></canvas>
+                </div>
+                <div class="sk-pbottom" role="toolbar" aria-label="Tools">
+                  <button type="button" class="sk-pbtn" data-sketch-tool="pen" aria-pressed="true" aria-label="Pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg></button>
+                  <button type="button" class="sk-pbtn" data-sketch-tool="eraser" aria-pressed="false" aria-label="Eraser"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20H8.5l-5-5a2 2 0 010-3L13 2.5a2 2 0 013 0l5.5 5.5a2 2 0 010 3L14 19"/><path d="M7 11l6 6"/></svg></button>
+                  <button type="button" class="sk-pcolor" id="sk-p-color" aria-haspopup="dialog" aria-label="Ink colour and size"><span class="sk-cdot" id="sk-p-dot"></span></button>
+                </div>
+                <div class="sk-pscrim" id="sk-p-scrim" hidden>
+                  <div class="sk-psheet" role="dialog" aria-modal="true" aria-labelledby="sk-p-sheet-title">
+                    <div class="sk-phandle" aria-hidden="true"></div>
+                    <h4 id="sk-p-sheet-title">Ink</h4>
+                    <div class="sk-swatches" role="group" aria-label="Ink colour">
+                      <button type="button" class="sk-swatch" data-sketch-color="#22252A" aria-pressed="true" aria-label="Charcoal ink" style="background:#22252A"></button>
+                      <button type="button" class="sk-swatch" data-sketch-color="#E4572E" aria-pressed="false" aria-label="Coral ink" style="background:#E4572E"></button>
+                      <button type="button" class="sk-swatch" data-sketch-color="#2F6FED" aria-pressed="false" aria-label="Blue ink" style="background:#2F6FED"></button>
+                      <button type="button" class="sk-swatch" data-sketch-color="#1F8A5B" aria-pressed="false" aria-label="Green ink" style="background:#1F8A5B"></button>
+                      <button type="button" class="sk-swatch" data-sketch-color="#B07A00" aria-pressed="false" aria-label="Ochre ink" style="background:#B07A00"></button>
+                    </div>
+                    <h4>Size</h4>
+                    <div class="sk-sizes" role="group" aria-label="Stroke size">
+                      <button type="button" class="sk-sizebtn" data-sketch-size="2" aria-pressed="false" aria-label="Fine stroke"><i style="width:5px;height:5px"></i></button>
+                      <button type="button" class="sk-sizebtn" data-sketch-size="5" aria-pressed="true" aria-label="Medium stroke"><i style="width:9px;height:9px"></i></button>
+                      <button type="button" class="sk-sizebtn" data-sketch-size="10" aria-pressed="false" aria-label="Bold stroke"><i style="width:14px;height:14px"></i></button>
+                    </div>
+                    <button type="button" class="sk-pdone" id="sk-p-done">Done</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="page">
@@ -1303,6 +1787,7 @@ La ATP sintasa convierte ese gradiente en ATP. Después, el NADPH y el ATP alime
         <h2>One lens, six authorities.</h2>
         <p>The skill's core is general: a synthesis of Apple HIG, Material 3, Fluent 2, Carbon, Atlassian design principles, and WCAG 2.2 AA, with a precedence ladder, topic guides, system digests, and a house-profile template. DragoNote is one worked profile in <code>references/profiles/dragonote.md</code> — not the base look, and none of the specimens above are DragoNote.</p>
         <p>Each specimen shows the precedence ladder doing its job: safety and accessibility first, then the <em>target platform's own system</em>, then the product's house rules — never a single averaged blend. Where a decision is the skill's own, the placard says <strong>House</strong>; where it cites a system, the chip links the official page.</p>
+        <p>The last two specimens show the other half of the skill: a <strong>house profile that mixes every source in one product</strong> — HIG sheets, Pencil isolation, and 44 pt targets; Material bottom sheets and snackbars; Fluent spacing and keyboard hints; Carbon grid discipline; Atlassian messaging and recovery; and the WCAG floor — while the platform and device decide which pattern leads on each surface.</p>
       </div>
       <ul>
         <li><a href="https://github.com/jamaciasg/design-guidelines-skill">Repository — jamaciasg/design-guidelines-skill</a></li>
@@ -2098,6 +2583,486 @@ function trapFocus(container, e) {
     if (e.key === 'Tab' && !scrim.hidden) trapFocus(scrim, e);
   });
 })();
+/* ══ Shared page toast ══════════════════════════════════════════════ */
+function showPageToast(message, actionLabel, onAction) {
+  const region = document.getElementById('page-toasts');
+  if (!region) return;
+  const t = document.createElement('div');
+  t.className = 'page-toast';
+  t.setAttribute('role', 'status');
+  const span = document.createElement('span');
+  span.textContent = message;
+  t.appendChild(span);
+  if (actionLabel) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = actionLabel;
+    b.style.cssText = 'border:none;background:rgba(255,255,255,.16);color:#CDD9FF;border-radius:8px;font:inherit;font-weight:600;padding:6px 10px;cursor:pointer;margin-left:10px;min-height:30px';
+    b.addEventListener('click', () => { t.remove(); if (onAction) onAction(); });
+    t.appendChild(b);
+  }
+  region.appendChild(t);
+  setTimeout(() => t.remove(), 4800);
+}
+
+/* ══ 7 · Folio — PDF editor (desktop / tablet / phone, shared state) ═ */
+(() => {
+  const root = document.getElementById('pdf');
+  const PDF_TOOL_LABEL = { select: 'Select', highlight: 'Highlight', pen: 'Pen', comment: 'Comment' };
+  const PDF_TOOL_HINT = {
+    select: 'Read and scroll without editing',
+    highlight: 'Tap text to mark or unmark it',
+    pen: 'Freehand ink — tap text for a note',
+    comment: 'Tap text to add a comment',
+  };
+  const pdfPages = [
+    { kicker: 'QUARTERLY REVIEW', title: 'Cover', sub: 'Q4 2026 · Draft for review',
+      paras: [
+        'Prepared for the leadership offsite on 12 January. Confidential — internal circulation only.',
+        'This draft covers revenue, retention, and the two market shifts that shaped the quarter.',
+      ] },
+    { kicker: 'SECTION 01', title: 'Executive summary', sub: 'Revenue grew 18% quarter over quarter',
+      paras: [
+        'Subscription revenue reached €4.8M, up 18% from Q3. Net revenue retention held at 112%, and annual plans now account for 61% of new bookings.',
+        'The iPad release drove most of the new activation. Exports and ink annotations were the two most-used features in the first week.',
+        'Churn remained concentrated in monthly plans. We recommend a pricing test for the Team tier in Q1 before committing to a full rollout.',
+      ] },
+    { kicker: 'SECTION 02', title: 'Market context', sub: 'Demand shifted toward annual plans',
+      paras: [
+        'Buyers compared total cost over twelve months rather than monthly price. Teams of five or more chose annual plans in 7 of 10 deals.',
+        'Two competitors bundled PDF annotation into their base tier this quarter. Our export quality remains the clearest differentiator.',
+      ] },
+  ];
+  const pdfMarks = new Set(['1:1']);
+  const pdfComments = [
+    { id: 'c1', page: 1, author: 'Marta Ruiz', initials: 'MR', color: '#C2410C', time: '10 min ago', text: 'Can we cite the retention figure from the finance deck here?', resolved: false },
+    { id: 'c2', page: 1, author: 'You', initials: 'YO', color: '#1F5C55', time: '2 min ago', text: 'Numbers match the dashboard export.', resolved: true },
+    { id: 'c3', page: 2, author: 'Luis Ortega', initials: 'LO', color: '#2F6FED', time: 'Yesterday', text: 'Add a source for the annual-plan shift.', resolved: false },
+  ];
+  const pdfState = { page: 1, tool: 'select', zoom: 100 };
+  let pdfSheet = null, pdfSheetTrigger = null, pdfTabletTrigger = null;
+
+  const $r = (sel) => root.querySelector(sel);
+  const $$r = (sel) => Array.from(root.querySelectorAll(sel));
+
+  function pdfPaperHTML(pageIdx) {
+    const p = pdfPages[pageIdx];
+    const paras = p.paras.map((t, i) =>
+      '<p class="pdf-para' + (pdfMarks.has(pageIdx + ':' + i) ? ' pdf-hl' : '') + '" data-pdf-para="' + i + '" tabindex="0">' + t + '</p>'
+    ).join('');
+    return '<p class="pdf-doc-kicker">' + p.kicker + '</p><h3>' + p.title + '</h3><p class="pdf-doc-sub">' + p.sub + '</p>' + paras;
+  }
+  function pdfCommentsForPage() { return pdfComments.filter((c) => c.page === pdfState.page); }
+  function pdfCommentHTML(c) {
+    return '<div class="pdf-comment' + (c.resolved ? ' resolved' : '') + '">' +
+      '<div class="pdf-comment-head"><span class="pdf-avatar" style="background:' + c.color + '" aria-hidden="true">' + c.initials + '</span>' +
+      '<div><b>' + c.author + '</b><span>' + c.time + '</span></div></div>' +
+      '<p>' + c.text + '</p>' +
+      '<button type="button" class="pdf-resolve" data-pdf-resolve="' + c.id + '" aria-pressed="' + c.resolved + '">' + (c.resolved ? 'Resolved ✓' : 'Resolve') + '</button></div>';
+  }
+  function pdfThumbsHTML() {
+    return pdfPages.map((p, i) =>
+      '<button type="button" class="pdf-thumb" data-pdf-page="' + i + '" aria-current="' + (i === pdfState.page ? 'page' : 'false') + '">' +
+      '<span class="pdf-thumb-art" aria-hidden="true"><i></i><i></i><i></i><i></i></span>' +
+      '<span class="pdf-thumb-n">' + (i + 1) + ' · ' + p.title + '</span></button>'
+    ).join('');
+  }
+  function renderPdf() {
+    $$r('[data-pdf-paper]').forEach((el) => { el.innerHTML = pdfPaperHTML(pdfState.page); });
+    $$r('[data-pdf-page-label]').forEach((el) => { el.textContent = 'Page ' + (pdfState.page + 1) + ' of ' + pdfPages.length; });
+    $$r('[data-pdf-thumbs]').forEach((el) => { el.innerHTML = pdfThumbsHTML(); });
+    const list = pdfCommentsForPage();
+    $$r('[data-pdf-comment-count]').forEach((el) => { el.textContent = String(list.length); });
+    $$r('[data-pdf-comment-list]').forEach((el) => {
+      el.innerHTML = list.length ? list.map(pdfCommentHTML).join('') : '<p class="pdf-comment-empty">No comments on this page yet. Choose Comment and tap a paragraph to add one.</p>';
+    });
+    $$r('[data-pdf-tool]').forEach((el) => { el.setAttribute('aria-pressed', String(el.dataset.pdfTool === pdfState.tool)); });
+    $$r('[data-pdf-view]').forEach((v) => { v.dataset.tool = pdfState.tool; });
+    const z = $r('#pdf-zoom-label');
+    if (z) z.textContent = pdfState.zoom + '%';
+    const zOut = $r('#pdf-zoom-out'), zIn = $r('#pdf-zoom-in');
+    if (zOut) zOut.disabled = pdfState.zoom <= 80;
+    if (zIn) zIn.disabled = pdfState.zoom >= 140;
+    const deskPaper = $r('.pdf-view[data-pdf-view="desktop"] [data-pdf-paper]');
+    if (deskPaper) deskPaper.style.fontSize = (13.5 * pdfState.zoom / 100) + 'px';
+  }
+  function pdfSetPage(i) {
+    pdfState.page = Math.max(0, Math.min(pdfPages.length - 1, i));
+    renderPdf();
+  }
+  function pdfParaAction(i) {
+    if (pdfState.tool === 'highlight') {
+      const k = pdfState.page + ':' + i;
+      if (pdfMarks.has(k)) pdfMarks.delete(k); else pdfMarks.add(k);
+      renderPdf();
+    } else if (pdfState.tool === 'comment') {
+      pdfComments.push({ id: 'c' + Date.now(), page: pdfState.page, author: 'You', initials: 'YO', color: '#1F5C55', time: 'Just now', text: 'New comment on this paragraph.', resolved: false });
+      renderPdf();
+      showPageToast('Comment added on page ' + (pdfState.page + 1), 'Undo', () => {
+        pdfComments.pop();
+        renderPdf();
+      });
+    }
+  }
+
+  function pdfCloseTablet() {
+    const ov = $r('#pdf-t-overlay');
+    if (ov.hidden) return;
+    ov.hidden = true;
+    if (pdfTabletTrigger) { pdfTabletTrigger.focus(); pdfTabletTrigger = null; }
+  }
+  function pdfOpenTablet(name, trigger) {
+    pdfTabletTrigger = trigger || null;
+    const pages = $r('#pdf-t-pages-panel'), comments = $r('#pdf-t-comments-panel'), ov = $r('#pdf-t-overlay');
+    pages.hidden = name !== 'pages';
+    comments.hidden = name !== 'comments';
+    ov.hidden = false;
+    renderPdf();
+    const panel = name === 'pages' ? pages : comments;
+    const first = panel.querySelector('button');
+    if (first) first.focus();
+  }
+  function pdfCloseSheet(restore) {
+    const scrim = $r('#pdf-p-scrim');
+    if (!scrim || scrim.hidden) { pdfSheet = null; return; }
+    scrim.hidden = true;
+    pdfSheet = null;
+    if (restore && pdfSheetTrigger) pdfSheetTrigger.focus();
+  }
+  function pdfOpenSheet(name, trigger) {
+    pdfSheet = name;
+    pdfSheetTrigger = trigger || null;
+    const title = $r('#pdf-p-sheet-title'), body = $r('#pdf-p-sheet-body');
+    if (name === 'tools') {
+      title.textContent = 'Annotation tools';
+      body.innerHTML = ['select', 'highlight', 'pen', 'comment'].map((t) =>
+        '<button type="button" class="pdf-sheet-opt" data-pdf-tool="' + t + '" aria-pressed="' + (pdfState.tool === t) + '">' +
+        '<span>' + PDF_TOOL_LABEL[t] + '<small>' + PDF_TOOL_HINT[t] + '</small></span>' +
+        '<span aria-hidden="true">' + (pdfState.tool === t ? '✓' : '') + '</span></button>'
+      ).join('');
+    } else if (name === 'pages') {
+      title.textContent = 'Pages';
+      body.innerHTML = '<div data-pdf-thumbs class="pdf-sheet-thumbs"></div>';
+    } else if (name === 'comments') {
+      title.textContent = 'Comments on page ' + (pdfState.page + 1);
+      body.innerHTML = '<div data-pdf-comment-list class="pdf-sheet-comments"></div>';
+    }
+    $r('#pdf-p-scrim').hidden = false;
+    renderPdf();
+    const first = body.querySelector('button');
+    if (first) first.focus(); else $r('#pdf-p-done').focus();
+  }
+
+  root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-pdf-close]')) { pdfCloseTablet(); return; }
+    const pageBtn = e.target.closest('[data-pdf-page]');
+    if (pageBtn) {
+      pdfCloseTablet();
+      if (pdfSheet) pdfCloseSheet(false);
+      pdfSetPage(Number(pageBtn.dataset.pdfPage));
+      return;
+    }
+    const resolveBtn = e.target.closest('[data-pdf-resolve]');
+    if (resolveBtn) {
+      const c = pdfComments.find((x) => x.id === resolveBtn.dataset.pdfResolve);
+      if (c) {
+        c.resolved = !c.resolved;
+        renderPdf();
+        showPageToast(c.resolved ? 'Comment resolved' : 'Comment reopened');
+      }
+      return;
+    }
+    const toolBtn = e.target.closest('[data-pdf-tool]');
+    if (toolBtn) {
+      pdfState.tool = toolBtn.dataset.pdfTool;
+      renderPdf();
+      if (toolBtn.closest('.pdf-psheet')) {
+        pdfCloseSheet(true);
+        showPageToast(PDF_TOOL_LABEL[pdfState.tool] + ' tool active — ' + PDF_TOOL_HINT[pdfState.tool].toLowerCase());
+      }
+      return;
+    }
+    const para = e.target.closest('[data-pdf-para]');
+    if (para) { pdfParaAction(Number(para.dataset.pdfPara)); return; }
+  });
+
+  root.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (pdfSheet) pdfCloseSheet(true);
+      else if (!$r('#pdf-t-overlay').hidden) pdfCloseTablet();
+    }
+    if (e.key === 'Tab' && pdfSheet) trapFocus($r('.pdf-psheet'), e);
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-pdf-para]')) {
+      e.preventDefault();
+      pdfParaAction(Number(e.target.dataset.pdfPara));
+    }
+  });
+  $r('#pdf-t-overlay').addEventListener('click', (e) => { if (e.target.id === 'pdf-t-overlay') pdfCloseTablet(); });
+  $r('#pdf-p-scrim').addEventListener('click', (e) => { if (e.target.id === 'pdf-p-scrim') pdfCloseSheet(true); });
+
+  $r('#pdf-p-done').addEventListener('click', () => pdfCloseSheet(true));
+  $r('#pdf-p-back').addEventListener('click', (e) => pdfOpenSheet('pages', e.currentTarget));
+  $r('#pdf-p-pages').addEventListener('click', (e) => pdfOpenSheet('pages', e.currentTarget));
+  $r('#pdf-p-comments').addEventListener('click', (e) => pdfOpenSheet('comments', e.currentTarget));
+  $r('#pdf-p-tools').addEventListener('click', (e) => pdfOpenSheet('tools', e.currentTarget));
+  $r('#pdf-t-pages').addEventListener('click', (e) => pdfOpenTablet('pages', e.currentTarget));
+  $r('#pdf-t-comments').addEventListener('click', (e) => pdfOpenTablet('comments', e.currentTarget));
+  $r('#pdf-t-prev').addEventListener('click', () => pdfSetPage((pdfState.page - 1 + pdfPages.length) % pdfPages.length));
+  $r('#pdf-t-next').addEventListener('click', () => pdfSetPage((pdfState.page + 1) % pdfPages.length));
+  $r('#pdf-zoom-out').addEventListener('click', () => { pdfState.zoom = Math.max(80, pdfState.zoom - 10); renderPdf(); });
+  $r('#pdf-zoom-in').addEventListener('click', () => { pdfState.zoom = Math.min(140, pdfState.zoom + 10); renderPdf(); });
+  $r('#pdf-export').addEventListener('click', () => showPageToast('Exported “Quarterly review — draft.pdf” · 3 pages'));
+
+  const PDF_DEVICE_NOTE = {
+    desktop: 'desktop · dense rails + zoom + keyboard',
+    tablet: 'tablet · floating tools + drawers, 44 pt',
+    phone: 'phone · bottom bar + sheets, 48 px',
+  };
+  const pdfDeviceBtns = $$r('[data-pdf-device]');
+  const pdfViews = $$r('[data-pdf-view]');
+  function setPdfDevice(dev) {
+    pdfDeviceBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.pdfDevice === dev)));
+    pdfViews.forEach((v) => { v.hidden = v.dataset.pdfView !== dev; });
+    pdfCloseTablet();
+    if (pdfSheet) pdfCloseSheet(false);
+    $r('#pdf-device-note').textContent = PDF_DEVICE_NOTE[dev];
+  }
+  pdfDeviceBtns.forEach((b) => b.addEventListener('click', () => setPdfDevice(b.dataset.pdfDevice)));
+
+  setPdfDevice('desktop');
+  renderPdf();
+})();
+
+/* ══ 8 · Scrawl — sketchpad (live canvas across 3 devices) ══════════ */
+(() => {
+  const root = document.getElementById('sketch');
+  const DOC_W = 1000, DOC_H = 750;
+  const skState = { color: '#22252A', size: 5, tool: 'pen', paper: 'dots', stylusOnly: false };
+  const skArc = (cx, cy, r, n = 36) => {
+    const pts = [];
+    for (let i = 0; i <= n; i++) { const a = (i / n) * Math.PI * 2; pts.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); }
+    return pts;
+  };
+  const skQuad = (p0, p1, p2, n = 22) => {
+    const pts = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, u = 1 - t;
+      pts.push([u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]);
+    }
+    return pts;
+  };
+  const skWave = (x0, y0, x1, y1, amp, cycles, n = 48) => {
+    const pts = [];
+    for (let i = 0; i <= n; i++) {
+      const t = i / n;
+      pts.push([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t + Math.sin(t * Math.PI * 2 * cycles) * amp]);
+    }
+    return pts;
+  };
+  const skStar = (cx, cy, rO, rI, n = 5) => {
+    const pts = [];
+    for (let i = 0; i <= n * 2; i++) {
+      const a = -Math.PI / 2 + i * Math.PI / n;
+      const r = i % 2 === 0 ? rO : rI;
+      pts.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]);
+    }
+    return pts;
+  };
+  const sunRays = [];
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2 - Math.PI / 2;
+    sunRays.push({ color: '#B07A00', size: 4, eraser: false, points: [[790 + Math.cos(a) * 62, 150 + Math.sin(a) * 62], [790 + Math.cos(a) * 82, 150 + Math.sin(a) * 82]] });
+  }
+  let skStrokes = [
+    { color: '#22252A', size: 5, eraser: false, points: skArc(790, 150, 44) },
+    ...sunRays,
+    { color: '#1F8A5B', size: 6, eraser: false, points: skQuad([40, 600], [260, 410], [480, 600]) },
+    { color: '#1F8A5B', size: 6, eraser: false, points: skQuad([420, 600], [660, 450], [960, 600]) },
+    { color: '#E4572E', size: 5, eraser: false, points: skWave(560, 665, 900, 665, 13, 3) },
+    { color: '#2F6FED', size: 5, eraser: false, points: skStar(140, 150, 44, 20) },
+  ];
+  let skRedo = [];
+  const canvases = $$('[data-sketch-canvas]', root);
+  const $s = (sel) => root.querySelector(sel);
+  const $$s = (sel) => Array.from(root.querySelectorAll(sel));
+
+  function skTf(cv) {
+    const scale = Math.min(cv.width / DOC_W, cv.height / DOC_H);
+    return { scale, ox: (cv.width - DOC_W * scale) / 2, oy: (cv.height - DOC_H * scale) / 2 };
+  }
+  function skDraw(cv) {
+    const r = cv.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+    const ctx = cv.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    const t = skTf(cv);
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    skStrokes.forEach((st) => {
+      if (!st.points.length) return;
+      ctx.globalCompositeOperation = st.eraser ? 'destination-out' : 'source-over';
+      ctx.strokeStyle = st.color;
+      ctx.fillStyle = st.color;
+      ctx.lineWidth = Math.max(0.8, st.size * t.scale);
+      ctx.beginPath();
+      const p0 = st.points[0];
+      ctx.moveTo(t.ox + p0[0] * t.scale, t.oy + p0[1] * t.scale);
+      for (let i = 1; i < st.points.length; i++) {
+        ctx.lineTo(t.ox + st.points[i][0] * t.scale, t.oy + st.points[i][1] * t.scale);
+      }
+      if (st.points.length === 1) {
+        ctx.arc(t.ox + p0[0] * t.scale, t.oy + p0[1] * t.scale, ctx.lineWidth / 2, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.stroke();
+      }
+    });
+    ctx.globalCompositeOperation = 'source-over';
+  }
+  function skPoint(cv, e) {
+    const r = cv.getBoundingClientRect();
+    const t = skTf(cv);
+    const x = (e.clientX - r.left) * (cv.width / r.width);
+    const y = (e.clientY - r.top) * (cv.height / r.height);
+    return [(x - t.ox) / t.scale, (y - t.oy) / t.scale];
+  }
+  function syncSketchControls() {
+    $$s('[data-sketch-tool]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sketchTool === skState.tool)));
+    $$s('[data-sketch-color]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sketchColor === skState.color)));
+    $$s('[data-sketch-size]').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.sketchSize) === skState.size)));
+    $$s('[data-sketch-paperopt]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sketchPaperopt === skState.paper)));
+    $$s('[data-sketch-paper]').forEach((el) => {
+      el.classList.remove('sk-paper--dots', 'sk-paper--grid', 'sk-paper--plain');
+      el.classList.add('sk-paper--' + skState.paper);
+    });
+    $$s('[data-sketch-undo]').forEach((b) => { b.disabled = skStrokes.length === 0; });
+    $$s('[data-sketch-redo]').forEach((b) => { b.disabled = skRedo.length === 0; });
+    $$s('[data-sketch-stylus]').forEach((cb) => { cb.checked = skState.stylusOnly; });
+    const dot = $s('#sk-p-dot');
+    if (dot) dot.style.background = skState.color;
+    canvases.forEach((cv) => { cv.style.cursor = skState.tool === 'eraser' ? 'cell' : 'crosshair'; });
+  }
+  function skRedraw() {
+    canvases.forEach(skDraw);
+    syncSketchControls();
+  }
+  function skUndo() {
+    if (!skStrokes.length) return;
+    skRedo.push(skStrokes.pop());
+    skRedraw();
+  }
+  function skRedoFn() {
+    if (!skRedo.length) return;
+    skStrokes.push(skRedo.pop());
+    skRedraw();
+  }
+
+  canvases.forEach((cv) => {
+    cv.addEventListener('pointerdown', (e) => {
+      if (skState.stylusOnly && e.pointerType !== 'pen') return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      e.preventDefault();
+      skDraw(cv);
+      try { cv.setPointerCapture(e.pointerId); } catch (_) { /* noop */ }
+      const st = { color: skState.color, size: skState.size, eraser: skState.tool === 'eraser', points: [skPoint(cv, e)] };
+      skStrokes.push(st);
+      skRedo = [];
+      cv.focus({ preventScroll: true });
+      skDraw(cv);
+      syncSketchControls();
+      const finish = (ev) => {
+        if (ev.pointerId !== e.pointerId) return;
+        cv.removeEventListener('pointermove', move);
+        cv.removeEventListener('pointerup', finish);
+        cv.removeEventListener('pointercancel', finish);
+        cv.removeEventListener('lostpointercapture', finish);
+      };
+      const move = (ev) => {
+        if (ev.pointerId !== e.pointerId) return;
+        const evs = (typeof ev.getCoalescedEvents === 'function') ? ev.getCoalescedEvents() : [ev];
+        (evs.length ? evs : [ev]).forEach((pe) => st.points.push(skPoint(cv, pe)));
+        skDraw(cv);
+      };
+      cv.addEventListener('pointermove', move);
+      cv.addEventListener('pointerup', finish);
+      cv.addEventListener('pointercancel', finish);
+      cv.addEventListener('lostpointercapture', finish);
+    });
+  });
+
+  root.addEventListener('click', (e) => {
+    const tool = e.target.closest('[data-sketch-tool]');
+    if (tool) { skState.tool = tool.dataset.sketchTool; syncSketchControls(); return; }
+    const col = e.target.closest('[data-sketch-color]');
+    if (col) { skState.color = col.dataset.sketchColor; syncSketchControls(); return; }
+    const size = e.target.closest('[data-sketch-size]');
+    if (size) { skState.size = Number(size.dataset.sketchSize); syncSketchControls(); return; }
+    const paper = e.target.closest('[data-sketch-paperopt]');
+    if (paper) { skState.paper = paper.dataset.sketchPaperopt; syncSketchControls(); return; }
+    if (e.target.closest('[data-sketch-undo]')) { skUndo(); return; }
+    if (e.target.closest('[data-sketch-redo]')) { skRedoFn(); return; }
+    if (e.target.closest('[data-sketch-export]')) { showPageToast('Exported “untitled-04.png” · 1000 × 750'); return; }
+  });
+  root.addEventListener('change', (e) => {
+    const cb = e.target.closest('[data-sketch-stylus]');
+    if (cb) {
+      skState.stylusOnly = cb.checked;
+      syncSketchControls();
+      showPageToast(cb.checked ? 'Stylus only on: finger touches no longer draw. Only a pen draws.' : 'Stylus only off: finger and mouse can draw again.');
+    }
+  });
+
+  const skScrim = $s('#sk-p-scrim'), skColorBtn = $s('#sk-p-color');
+  function closeInk() { if (skScrim.hidden) return; skScrim.hidden = true; skColorBtn.focus(); }
+  skColorBtn.addEventListener('click', () => {
+    skScrim.hidden = false;
+    const first = skScrim.querySelector('button');
+    if (first) first.focus();
+  });
+  $s('#sk-p-done').addEventListener('click', closeInk);
+  skScrim.addEventListener('click', (e) => { if (e.target === skScrim) closeInk(); });
+
+  root.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !skScrim.hidden) { closeInk(); return; }
+    if (e.key === 'Tab' && !skScrim.hidden) trapFocus($s('.sk-psheet'), e);
+    if (e.metaKey || e.ctrlKey) {
+      if (e.key.toLowerCase() === 'z') { e.preventDefault(); if (e.shiftKey) skRedoFn(); else skUndo(); }
+      return;
+    }
+    if (e.key.toLowerCase() === 'b') { skState.tool = 'pen'; syncSketchControls(); }
+    else if (e.key.toLowerCase() === 'e') { skState.tool = 'eraser'; syncSketchControls(); }
+  });
+
+  const SK_DEVICE_NOTE = {
+    desktop: 'desktop · rail + ink panel + B / E / ⌘Z',
+    tablet: 'tablet · floating tools + stylus isolation',
+    phone: 'phone · canvas-first + ink sheet',
+  };
+  const sketchDeviceBtns = $$s('[data-sketch-device]');
+  const sketchViews = $$s('[data-sketch-view]');
+  function setSketchDevice(dev) {
+    sketchDeviceBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sketchDevice === dev)));
+    sketchViews.forEach((v) => { v.hidden = v.dataset.sketchView !== dev; });
+    $s('#sketch-device-note').textContent = SK_DEVICE_NOTE[dev];
+    if (dev !== 'phone') skScrim.hidden = true;
+    requestAnimationFrame(() => skRedraw());
+  }
+  sketchDeviceBtns.forEach((b) => b.addEventListener('click', () => setSketchDevice(b.dataset.sketchDevice)));
+
+  if ('ResizeObserver' in window) {
+    const ro = new ResizeObserver((entries) => { entries.forEach((en) => skDraw(en.target)); });
+    canvases.forEach((cv) => ro.observe(cv));
+  }
+  window.addEventListener('resize', () => skRedraw());
+  setSketchDevice('desktop');
+  syncSketchControls();
+})();
+
 </script>
 <div class="page-toasts" id="page-toasts" aria-live="polite"></div>
 </body>
