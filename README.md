@@ -89,7 +89,7 @@ Restart or reload your harness if it caches the skill list. Other Agent Skills-c
 
 Worked answers are in [examples/README.md](examples/README.md). A quick install/demo path is in [DEMO.md](DEMO.md); launch/community notes are in [docs/LAUNCH.md](docs/LAUNCH.md).
 
-**See it rendered — live at [jamaciasg.github.io/design-guidelines-skill](https://jamaciasg.github.io/design-guidelines-skill/).** [`showcase/index.html`](showcase/index.html) is an interactive, self-contained specimen wall — six interactive interfaces, each governed by a different platform authority: iPadOS Notes (Apple HIG, Spanish UI), Ridgeline for Android (Material 3), Post for Windows (Fluent 2, German UI), a Carbon cloud inventory console, a keyboard-first command palette, and a Spanish collaboration workspace applying Atlassian messaging principles. Each is framed by a placard citing the guidance that shaped it with Platform/Consensus/House labels. It adapts to desktop and mobile, supports light and dark mode, and needs no build step.
+**See it rendered — live at [jamaciasg.github.io/design-guidelines-skill](https://jamaciasg.github.io/design-guidelines-skill/).** [`showcase/index.html`](showcase/index.html) is an interactive, self-contained specimen wall with eight interfaces. Six follow a single platform authority: iPadOS Notes (Apple HIG, Spanish UI), Ridgeline for Android (Material 3), Post for Windows (Fluent 2, German UI), a Carbon cloud inventory console, a keyboard-first command palette, and a Spanish collaboration workspace applying Atlassian messaging principles. Two more are cross-device products that mix concepts from all sources in one house profile: **Folio** (a PDF editor) and **Scrawl** (a live sketchpad), each with Desktop, Tablet, and Phone layouts that share one state. Every specimen carries a placard citing the guidance that shaped it with Platform/Consensus/House labels. It adapts to desktop and mobile, supports light and dark mode, and needs no build step.
 
 ## Repository map
 
@@ -105,7 +105,7 @@ references/
   profiles/                      DragoNote overlay + touch-first tablet and dense web admin examples
   templates/                     Design spec, review, comparison, implementation handoff, house profile
 examples/                        12 worked examples + 2 React/Tailwind code recipes
-showcase/index.html              Interactive specimen wall: 6 design languages, light/dark, mobile-ready
+showcase/index.html              Interactive specimen wall: 8 specimens (6 design systems + 2 multi-device products)
 evals/                           8 task evals, 20 trigger queries, rubric, claims audit, fixtures, results
 sources/
   manifest.json                  Owners, access methods, licensing/redistribution notes
