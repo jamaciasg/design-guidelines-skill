@@ -1,0 +1,27 @@
+{
+  "evalId": 2,
+  "evalName": "overlay-decision-split-view",
+  "configuration": "with-skill",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "skill repository root",
+    "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+  },
+  "sessionId": "ses_d4030ce71ffevmUdNk0Zw7ZXj1",
+  "durationSeconds": 36,
+  "tokens": {
+    "input": 17899,
+    "output": 1737,
+    "reasoning": 1108
+  },
+  "toolNames": {
+    "read": 5
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6733,
+  "timestamp": "2026-12-29T03:19:52.634Z",
+  "workspace": "skill repository root",
+  "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+}

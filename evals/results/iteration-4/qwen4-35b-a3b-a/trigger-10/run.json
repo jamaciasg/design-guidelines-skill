@@ -1,0 +1,126 @@
+{
+  "evalId": 10,
+  "evalName": "trigger-design-direction",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4011c9d8ffeSLZROg7WU0INGh",
+      "projectID": "72d44328f9361e16495ce73582610fb5bc985291",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 8970,
+        "output": 1002,
+        "reasoning": 1994,
+        "cache": {
+          "read": 63360,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516389417,
+        "updated": 1798516449846,
+        "busy": 1798516389788,
+        "idle": 1798516449851
+      },
+      "title": "trigger 10: design-direction",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C/README.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VCKJ2C/src/components/Sidebar.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 8970,
+      "output": 1002,
+      "reasoning": 1994
+    }
+  },
+  "extra": {
+    "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+    "shouldTrigger": true,
+    "category": "design-direction",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 5,
+      "glob": 1
+    },
+    "tokens": {
+      "input": 8970,
+      "output": 1002,
+      "reasoning": 1994
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4011c9d8ffeSLZROg7WU0INGh",
+  "durationSeconds": 61,
+  "tokens": {
+    "input": 8970,
+    "output": 1002,
+    "reasoning": 1994
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 5,
+    "glob": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2635,
+  "timestamp": "2026-12-29T03:54:09.944Z",
+  "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+  "shouldTrigger": true,
+  "category": "design-direction",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

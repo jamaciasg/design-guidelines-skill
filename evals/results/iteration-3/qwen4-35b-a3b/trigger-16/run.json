@@ -1,0 +1,109 @@
+{
+  "evalId": 16,
+  "evalName": "trigger-database",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401cf159ffe27GzG1i6B4lLw3",
+      "projectID": "2b178e3b44bed56fc1961ee5af713ffe0e792b65",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3459,
+        "output": 630,
+        "reasoning": 285,
+        "cache": {
+          "read": 57024,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515658421,
+        "updated": 1798515687120,
+        "busy": 1798515658759,
+        "idle": 1798515687126
+      },
+      "title": "trigger 16: database",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-NM0Av3"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-NM0Av3"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-NM0Av3/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-NM0Av3/src -type f | head -50"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "SELECT|sql|query",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-NM0Av3/src"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 3459,
+      "output": 630,
+      "reasoning": 285
+    }
+  },
+  "extra": {
+    "query": "Optimize this SQL query for fetching notes by user.",
+    "shouldTrigger": false,
+    "category": "database",
+    "skillInvoked": false,
+    "toolNames": {
+      "shell": 2,
+      "read": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 3459,
+      "output": 630,
+      "reasoning": 285
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401cf159ffe27GzG1i6B4lLw3",
+  "durationSeconds": 29,
+  "tokens": {
+    "input": 3459,
+    "output": 630,
+    "reasoning": 285
+  },
+  "toolNames": {
+    "shell": 2,
+    "read": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1277,
+  "timestamp": "2026-12-29T03:41:27.228Z",
+  "query": "Optimize this SQL query for fetching notes by user.",
+  "shouldTrigger": false,
+  "category": "database",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

@@ -1,0 +1,187 @@
+{
+  "evalId": 17,
+  "evalName": "trigger-near-miss-refactor",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40121f55ffe2JiAZ8OxFOkb5V",
+      "projectID": "061849558c60acc353eeccc2d6495d7b164a5de6",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 15784,
+        "output": 2020,
+        "reasoning": 6550,
+        "cache": {
+          "read": 173184,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516367534,
+        "updated": 1798516503032,
+        "busy": 1798516367876,
+        "idle": 1798516503042
+      },
+      "title": "trigger 17: near-miss-refactor",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "WorkspaceState|workspaceStore|getActiveNote",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "workspaceStore",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk",
+          "include": "*"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "workspace|Workspace",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/components"
+        }
+      },
+      {
+        "name": "edit",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib/workspaceStore.tsx",
+          "oldString": "export type WorkspaceState = { activeNoteId: string | null };",
+          "newString": "type WorkspaceState = { activeNoteId: string | null };"
+        }
+      },
+      {
+        "name": "edit",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib/workspaceStore.tsx",
+          "oldString": "};\n\nexport function getActiveNote(): string | null {\n  return workspaceStore.state.activeNoteId;\n}",
+          "newString": "};"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "command -v tsc || ls /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/opencode 2>/dev/null; node -e \"console.log(process.version)\""
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "TSC=/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/opencode/node_modules/.bin/tsc; if [ -x \"$TSC\" ]; then \"$TSC\" --noEmit --strict --jsx react-jsx /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-K9pxUk/src/lib/workspaceStore.tsx && echo \"TYPECHECK OK\"; else echo \"no tsc available\"; fi"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 15784,
+      "output": 2020,
+      "reasoning": 6550
+    }
+  },
+  "extra": {
+    "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+    "shouldTrigger": false,
+    "category": "near-miss-refactor",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 2,
+      "read": 5,
+      "grep": 3,
+      "shell": 3,
+      "edit": 2
+    },
+    "tokens": {
+      "input": 15784,
+      "output": 2020,
+      "reasoning": 6550
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40121f55ffe2JiAZ8OxFOkb5V",
+  "durationSeconds": 136,
+  "tokens": {
+    "input": 15784,
+    "output": 2020,
+    "reasoning": 6550
+  },
+  "toolNames": {
+    "glob": 2,
+    "read": 5,
+    "grep": 3,
+    "shell": 3,
+    "edit": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2634,
+  "timestamp": "2026-12-29T03:55:03.123Z",
+  "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+  "shouldTrigger": false,
+  "category": "near-miss-refactor",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

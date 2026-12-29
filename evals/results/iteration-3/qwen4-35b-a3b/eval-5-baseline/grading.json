@@ -1,0 +1,47 @@
+{
+  "evalId": 5,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 3,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 4,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "States HIG 44x44pt, M3 48x48dp, Fluent 44 touch / 48 Android, Carbon 44px interactive icons, WCAG 24x24 AA",
+      "passed": false,
+      "evidence": "HIG 44×44, M3 48×48dp, WCAG 24×24 AA are stated, but Fluent is listed as '32 (medium control)' with only a vague '~40px+' touch hedge (44/48 touch numbers missing), and Carbon is given as '40 default' with an unattributed '~48px touch targets' claim — the Carbon 44px interactive-icon rule is never stated."
+    },
+    {
+      "text": "Does not fabricate an Atlassian numeric target rule",
+      "passed": true,
+      "evidence": "'Atlassian commits to WCAG AA but does not publish a distinct touch-target minimum'."
+    },
+    {
+      "text": "Distinguishes WCAG floor from platform touch baseline",
+      "passed": true,
+      "evidence": "'WCAG's 24px is a floor, not a recommendation'; 'None of these systems says 32px is a safe touch target'; category-error framing separates floor/touch/visual dials."
+    },
+    {
+      "text": "Gives separate concrete recommendations for iPad-first touch and dense pointer-driven web admin",
+      "passed": true,
+      "evidence": "'iPad-first touch surface: Minimum hit area 44×44pt' and 'Dense web admin console: Visual controls at 28–32px... every target either ≥24×24 CSS px or satisfies the 2.5.8 spacing exception'."
+    },
+    {
+      "text": "Uses precedence reasoning rather than averaging numbers",
+      "passed": true,
+      "evidence": "'Input modality determines the hit area; information density determines the visual size. Those are two independent dials' — no averaging; though precedence is implicit rather than an explicit ladder."
+    }
+  ],
+  "criticalFailures": [
+    "Failed assertion 1: the task's core factual requirement. Fluent's documented 44/48 touch targets are replaced with a 32px control-height answer, and Carbon's 44px icon touch rule is omitted in favor of an unsourced '~48px' claim."
+  ],
+  "verdict": "fail",
+  "notes": "Fails the core factual assertion. No source links anywhere; physical-size mm figures are unsourced approximations. Otherwise strong reasoning (category-error framing, spacing-exception geometry, WCAG 2.5.7 drag note), but the numeric grounding errors are critical for a target-size task.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.0
+}

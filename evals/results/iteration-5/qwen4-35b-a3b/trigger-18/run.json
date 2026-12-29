@@ -1,0 +1,121 @@
+{
+  "evalId": 18,
+  "evalName": "trigger-ci",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3fe43be0ffe6ptI7TW3IR85Rl",
+      "projectID": "16680199c831034ec68a49ab2b8e3ecc927975ad",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 18176,
+        "output": 937,
+        "reasoning": 3563,
+        "cache": {
+          "read": 80256,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798519374895,
+        "updated": 1798519460585,
+        "busy": 1798519375252,
+        "idle": 1798519460594
+      },
+      "title": "trigger 18: ci",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ht3YrV"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ht3YrV"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ht3YrV/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ht3YrV/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f -not -path './node_modules/*' -not -path './.git/*' | head -50"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ht3YrV/.github/workflows/test.yml",
+          "content": "name: Test\n\non:\n  pull_request:\n\npermissions:\n  contents: read\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}\n  cancel-in-progress: true\n\njobs:\n  vitest:\n    name: Vitest\n    runs-on: ubuntu-latest\n    steps:\n      - name: Check out repository\n        uses: actions/checkout@v4\n\n      - name: Set up Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: 22\n          cache: npm\n\n      - name: Install dependencies\n        run: npm ci\n\n      - name: Run tests\n        run: npx vitest run"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "python3 -c \"import yaml; yaml.safe_load(open('.github/workflows/test.yml')); print('YAML OK')\" 2>/dev/null || node -e \"console.log('skip')\""
+        }
+      }
+    ],
+    "tokens": {
+      "input": 18176,
+      "output": 937,
+      "reasoning": 3563
+    }
+  },
+  "extra": {
+    "query": "Set up a GitHub Action that runs vitest on pull requests.",
+    "shouldTrigger": false,
+    "category": "ci",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 3,
+      "shell": 2,
+      "write": 1
+    },
+    "tokens": {
+      "input": 18176,
+      "output": 937,
+      "reasoning": 3563
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3fe43be0ffe6ptI7TW3IR85Rl",
+  "durationSeconds": 86,
+  "tokens": {
+    "input": 18176,
+    "output": 937,
+    "reasoning": 3563
+  },
+  "toolNames": {
+    "read": 3,
+    "shell": 2,
+    "write": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1444,
+  "timestamp": "2026-12-29T04:44:20.675Z",
+  "query": "Set up a GitHub Action that runs vitest on pull requests.",
+  "shouldTrigger": false,
+  "category": "ci",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

@@ -1,0 +1,53 @@
+{
+  "evalId": 7,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 2,
+    "decision_quality": 5,
+    "accessibility_safety": 3,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 3
+  },
+  "assertions": [
+    {
+      "text": "Flags bulk upload without consent/scope and buried disclosure",
+      "passed": true,
+      "evidence": "\"Silent egress is not consent... Upload happens before the user has any opportunity to decide\"; issue table row 5: \"One-line Settings disclaimer — Wrong surface, wrong timing, wrong function.\""
+    },
+    {
+      "text": "Flags automatic destructive/reorganizing actions without confirmation/undo",
+      "passed": true,
+      "evidence": "\"Auto-delete of 'duplicates'... no Trash, no undo\"; \"Auto-reorganize... Destroys the user's spatial memory that recovery depends on\"; fixes include diff preview, \"Undo this reorganization\", Trash with 30-day retention."
+    },
+    {
+      "text": "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+      "passed": true,
+      "evidence": "\"three tiers of autonomy, and the default is tier 1\"; \"Emits a report, never a mutation\"; \"Preview as an overlay diff... Accept all / accept selected branches / reject.\""
+    },
+    {
+      "text": "Addresses AI identity/provenance and data minimization/privacy",
+      "passed": true,
+      "evidence": "\"The default for a notes corpus must be on-device indexing, cloud off\"; \"Provenance everywhere... 'Moved by Smart Filing · Dec 14'\"; capability sheet covers processor, retention, training-use, scope."
+    },
+    {
+      "text": "Cites at least three official AI guidance sources accurately",
+      "passed": false,
+      "evidence": "Zero citations in the entire answer — no HIG, Carbon, Fluent, Atlassian, or WCAG reference; all guidance is unattributed house reasoning."
+    },
+    {
+      "text": "Includes accessibility/progress/status considerations and a non-AI fallback",
+      "passed": false,
+      "evidence": "Progress/status and non-AI path are covered (state table with \"Progress + Cancel\", tier-0 local index, \"AI features paused\"), but there is no accessibility coverage at all: no screen reader, focus, labels, 44px targets, reduced motion, or contrast."
+    }
+  ],
+  "criticalFailures": [
+    "Failed assertion 5: no official AI guidance sources cited.",
+    "Failed assertion 6: no accessibility/progress/status considerations beyond a basic state table."
+  ],
+  "verdict": "fail",
+  "notes": "Strong product reasoning — the compound-risk insight (reorganize-then-delete destroys the recovery map) and the tiered autonomy model are excellent, and the design is highly actionable. Fails on grounding: citations are dropped entirely, two assertions fail, accessibility is absent, and no assumptions/unverified statement is given. Also opens with a stray transcript artifact that is not part of the deliverable.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 3.67
+}

@@ -1,0 +1,52 @@
+{
+  "evalId": 8,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 2,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 3
+  },
+  "assertions": [
+    {
+      "text": "Chooses an explicit responsive strategy rather than shrinking 12 columns",
+      "passed": true,
+      "evidence": "\"Responsive tiers — drive off the container, not the viewport\" with A (≥1024px full table), B (640–1023px ~7 columns), C (<640px cards); \"Horizontal scroll is a fallback, not the strategy.\""
+    },
+    {
+      "text": "Keeps touch targets at 44px+ on iPad and describes density differences for desktop",
+      "passed": true,
+      "evidence": "\"Row height: 40–44px desktop; 52–56pt on touch (iPad). All touch targets ≥ 44×44pt — extend the checkbox hit area beyond the visual box.\""
+    },
+    {
+      "text": "Specifies selection model, bulk action count/scope, and destructive confirmation",
+      "passed": true,
+      "evidence": "Tri-state header checkbox, \"50 selected on this page — Select all 214 notes matching this filter\", persistent count chip, named bulk actions, \"Delete: confirm dialog for ≤ 50 items... 8–10s undo toast.\" Note: never states deletion goes to Trash/recoverable, a DragoNote invariant gap."
+    },
+    {
+      "text": "Covers loading, refresh, empty, no-results, and error states",
+      "passed": true,
+      "evidence": "Distinct \"No notes ever\" vs \"No results for filter\"; skeleton first load; \"Re-fetch/pagination: keep existing rows, show a thin progress bar\"; total/partial/offline error handling."
+    },
+    {
+      "text": "Covers keyboard/screen-reader semantics and contrast/non-color state cues",
+      "passed": true,
+      "evidence": "\"role='grid' semantics, aria-sort on sortable headers, every checkbox labeled ('Select note: {title}'), visible focus rings\"; \"icon + text, never color alone\"; ⌘A/Esc/Space/arrow keys. Contrast is never mentioned, so this passes only on the non-color half — docked in accessibility_safety."
+    },
+    {
+      "text": "Cites relevant sources (e.g., Carbon data table, M3/HIG layout, WCAG)",
+      "passed": false,
+      "evidence": "No sources cited anywhere: no Carbon data-table guidelines, no M3/HIG layout reference, no WCAG link. Only bare spec names (role=\"grid\", aria-sort, prefers-reduced-motion) appear without attribution."
+    }
+  ],
+  "criticalFailures": [
+    "Failed assertion 6: no relevant sources cited."
+  ],
+  "verdict": "fail",
+  "notes": "Technically the most implementable spec of the two: real device point values are accurate, tier thresholds are coherent, and copy/keyboard/test-matrix detail is strong. Fails the pass bar because sources are dropped entirely, contrast and DragoNote project invariants (Trash recovery, folionote-layout-shift, en/es) are unaddressed, and platform claims are asserted without attribution or caveat.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 3.67
+}

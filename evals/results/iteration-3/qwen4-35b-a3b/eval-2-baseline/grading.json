@@ -1,0 +1,45 @@
+{
+  "evalId": 2,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 4,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Recommends a nonmodal/persistent inspector for repeated adjustments instead of a blocking modal or transient popover",
+      "passed": true,
+      "evidence": "'use a nonmodal side panel docked to the trailing edge — the iPad \"inspector\" pattern — not a modal sheet, popover, or dialog', with a verdict table rejecting each alternative."
+    },
+    {
+      "text": "Explains why popover is unsuitable in compact views / for sustained editing",
+      "passed": true,
+      "evidence": "'too small and too fragile for three property groups used repeatedly. On compact widths a popover also degrades to a sheet anyway.'"
+    },
+    {
+      "text": "Specifies distinct compact and regular-width behavior",
+      "passed": true,
+      "evidence": "Dedicated sections: regular width with trailing resizable/collapsible panel, and compact width with nonmodal partially-covering sheet and Done button."
+    },
+    {
+      "text": "Covers focus, dismissal, state persistence, and 44px touch targets",
+      "passed": true,
+      "evidence": "Focus ('must not steal first responder', restore on dismissal); dismissal section; persistence ('Remember the open/closed state per document or session'); 'all interactive elements ≥ 44×44 pt'."
+    },
+    {
+      "text": "Avoids stacking five system descriptions without a decision; cites at least two relevant systems",
+      "passed": true,
+      "evidence": "Single clear decision up front; references Apple/HIG conventions (Done toolbar, Esc, Full Keyboard Access, Slide Over), WCAG/AA contrast, and SwiftUI `.inspector` — though system attribution is implicit and unlinked rather than explicitly cited."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All assertions pass. Clear single recommendation with comparison table, strong accessibility coverage, and a correct implementation note. Grounding and honesty are 4 because citations are thin (no URLs, HIG not named explicitly) and unverified/assumption statements are minimal, though no overclaims were made.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.67
+}

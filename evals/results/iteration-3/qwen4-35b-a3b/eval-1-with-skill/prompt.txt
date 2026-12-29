@@ -1,0 +1,6 @@
+You are an independent evaluation session, read-only. Do not modify any files.
+Read /Users/kzuryo/Documents/GitHub/design-guidelines-skill/SKILL.md first and follow its routing to the references it points to.
+Then answer the user request below. Return ONLY the final answer as Markdown (no meta commentary about the evaluation).
+
+USER REQUEST:
+Review evals/fixtures/toolbar-snippet.tsx as a proposed DragoNote iPad toolbar change. The More menu contains Laser Pointer and Hand. Clear permanently removes all ink on the page. Return prioritized findings with concrete fixes.

@@ -1,0 +1,42 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-rerun18",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:44:20.678Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 0,
+    "total": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 1
+  },
+  "rows": [
+    {
+      "index": 18,
+      "query": "Set up a GitHub Action that runs vitest on pull requests.",
+      "shouldTrigger": false,
+      "category": "ci",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "shell": 2,
+        "write": 1
+      },
+      "sessionId": "ses_d3fe43be0ffe6ptI7TW3IR85Rl",
+      "durationSeconds": 85.815,
+      "tokens": {
+        "input": 18176,
+        "output": 937,
+        "reasoning": 3563
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

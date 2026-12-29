@@ -1,0 +1,124 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-2",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:10:23.368Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 3,
+    "total": 5
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 0
+  },
+  "rows": [
+    {
+      "index": 6,
+      "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+      "shouldTrigger": true,
+      "category": "cross-system",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 9,
+        "grep": 2
+      },
+      "sessionId": "ses_d40058503ffer7VM62Hnt1BDl4",
+      "durationSeconds": 85.076,
+      "tokens": {
+        "input": 26998,
+        "output": 2411,
+        "reasoning": 2188
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 7,
+      "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+      "shouldTrigger": true,
+      "category": "accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 10,
+        "glob": 1,
+        "grep": 1,
+        "shell": 1,
+        "question": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d40058505ffe6V8Kive5zPt8GR",
+      "durationSeconds": 213.668,
+      "tokens": {
+        "input": 36109,
+        "output": 4331,
+        "reasoning": 7518
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 8,
+      "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+      "shouldTrigger": true,
+      "category": "ai-ux",
+      "skillInvoked": false,
+      "toolNames": {},
+      "sessionId": "ses_d4004386bffeAYVfQtygi83b1f",
+      "durationSeconds": 28.83,
+      "tokens": {
+        "input": 2049,
+        "output": 1357,
+        "reasoning": 753
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 9,
+      "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+      "shouldTrigger": true,
+      "category": "touch-accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 2
+      },
+      "sessionId": "ses_d4003c783ffe6jNtHSXSi6GF97",
+      "durationSeconds": 34.148,
+      "tokens": {
+        "input": 12646,
+        "output": 745,
+        "reasoning": 190
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 10,
+      "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+      "shouldTrigger": true,
+      "category": "design-direction",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 2,
+        "read": 4,
+        "question": 1
+      },
+      "sessionId": "ses_d400341daffeQhSqKqEt2FUgsl",
+      "durationSeconds": 81.643,
+      "tokens": {
+        "input": 5777,
+        "output": 1573,
+        "reasoning": 2854
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

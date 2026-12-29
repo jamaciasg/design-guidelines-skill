@@ -19,6 +19,7 @@ This repository is an independent synthesis. It is **not affiliated with, sponso
 - **Coverage metadata** (`sources/coverage/*.json`) contains page titles, URLs, categories, and content hashes only — no page text.
 - **Atlassian** is handled most conservatively: link and cite only. Do not copy from `references/systems/atlassian.md` into public product documentation as a substitute for ADS guidance; consult the official page and its license.
 - **Quotes:** keep any direct quotation short, attributed, and linked. Prefer paraphrase. Do not reproduce full pages, sections, or visual assets.
+- **Claims:** numeric and normative assertions are spot-audited in `evals/claims-audit.md`; house heuristics are labeled separately from official guidance.
 - **Trademarks:** product names and design-system names are used descriptively for identification and comparison. No logos are included.
 
 ## Repository license

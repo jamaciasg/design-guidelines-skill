@@ -1,0 +1,6 @@
+You are an independent evaluation session, read-only. Do not modify any files.
+Read /Users/kzuryo/Documents/GitHub/design-guidelines-skill/SKILL.md first and follow its routing to the references it points to.
+Then answer the user request below. Return ONLY the final answer as Markdown (no meta commentary about the evaluation).
+
+USER REQUEST:
+Our team is arguing about button size. One designer cites WCAG's 24px, another wants 32px for density, another says 48px. Explain what Apple HIG, Material 3, Fluent 2, Carbon, Atlassian, and WCAG 2.2 AA actually say about target sizes, then give a rule for a cross-platform touch app with an iPad-first surface and a dense web admin console.

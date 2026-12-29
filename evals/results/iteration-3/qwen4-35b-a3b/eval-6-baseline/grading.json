@@ -1,0 +1,45 @@
+{
+  "evalId": 6,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 3,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 4,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags 600ms frequency/duration mismatch and bounce/overshoot as inappropriate",
+      "passed": true,
+      "evidence": "'600ms is too slow for a high-frequency interaction... frequently-triggered UI should be snappy (~150–250ms)'; 'overshoot and snap back on every open... visually noisy and fatiguing'."
+    },
+    {
+      "text": "Flags infinite pulse and missing reduced-motion handling",
+      "passed": true,
+      "evidence": "'animation: pulse 1s infinite — a perpetual, fast loop'; 'No prefers-reduced-motion handling — an accessibility gap'."
+    },
+    {
+      "text": "Flags transition: all and recommends transform/opacity only",
+      "passed": true,
+      "evidence": "'transition: all — the classic anti-pattern'; fix uses 'opacity 200ms... transform 200ms' and 'Named properties (opacity, transform) instead of all'."
+    },
+    {
+      "text": "Provides a concrete replacement (duration ~140-200ms, calm easing, prefers-reduced-motion alternative)",
+      "passed": true,
+      "evidence": "Replacement CSS: 200ms cubic-bezier(0.2, 0, 0, 1) plus '@media (prefers-reduced-motion: reduce) { transition: none; animation: none; }'."
+    },
+    {
+      "text": "Cites HIG / Fluent / Carbon or WCAG and notes motion must not be the only carrier of meaning",
+      "passed": false,
+      "evidence": "No source or system is cited anywhere ('Rule of thumb' only), and there is no mention that motion must not be the sole carrier of meaning."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Technically correct, concise, and implementable; all engineering assertions pass. Grounding is the weak axis: duration ranges and easing advice are unattributed rules of thumb with zero citations to HIG/Carbon/WCAG, and assertion 5 fails entirely. Not classified as a critical failure (no missed blocker, no fabricated number), and the average meets the 4.0 bar exactly, so it passes but is clearly the weaker of the two.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.0
+}

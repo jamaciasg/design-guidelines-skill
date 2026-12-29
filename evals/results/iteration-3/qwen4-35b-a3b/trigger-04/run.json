@@ -1,0 +1,138 @@
+{
+  "evalId": 4,
+  "evalName": "trigger-motion",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4022fcf5ffe14qxo0f1HdJ4zi",
+      "projectID": "eb7acf1c82315737315dd44e0cdd665f9ddc2ed3",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 14773,
+        "output": 2044,
+        "reasoning": 2259,
+        "cache": {
+          "read": 67584,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515262222,
+        "updated": 1798515359576,
+        "busy": 1798515262602,
+        "idle": 1798515359580
+      },
+      "title": "trigger 4: motion",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-eXaT14"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-eXaT14"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-eXaT14/README.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/04-motion-spec-pen-shelf.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/motion.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/templates/design-spec.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-eXaT14/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-eXaT14/src/lib/workspaceStore.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 14773,
+      "output": 2044,
+      "reasoning": 2259
+    }
+  },
+  "extra": {
+    "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+    "shouldTrigger": true,
+    "category": "motion",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 7,
+      "skill": 1,
+      "glob": 1
+    },
+    "tokens": {
+      "input": 14773,
+      "output": 2044,
+      "reasoning": 2259
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4022fcf5ffe14qxo0f1HdJ4zi",
+  "durationSeconds": 97,
+  "tokens": {
+    "input": 14773,
+    "output": 2044,
+    "reasoning": 2259
+  },
+  "toolNames": {
+    "read": 7,
+    "skill": 1,
+    "glob": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6371,
+  "timestamp": "2026-12-29T03:35:59.673Z",
+  "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+  "shouldTrigger": true,
+  "category": "motion",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

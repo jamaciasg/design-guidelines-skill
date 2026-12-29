@@ -1,0 +1,142 @@
+{
+  "evalId": 3,
+  "evalName": "trigger-pattern-choice",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4009e300ffeL0hnF4xz25N3Cf",
+      "projectID": "eda5c063e6d3f538f7e4a25ed472820b46dbd34d",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 14203,
+        "output": 1282,
+        "reasoning": 2461,
+        "cache": {
+          "read": 97152,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516907267,
+        "updated": 1798517060330,
+        "busy": 1798516907746,
+        "idle": 1798517060346
+      },
+      "title": "trigger 3: pattern-choice",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/02-overlay-decision-split-view.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/profiles/dragonote.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "ConflictResolver|conflict",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-xGXllu/src/lib/workspaceStore.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 14203,
+      "output": 1282,
+      "reasoning": 2461
+    }
+  },
+  "extra": {
+    "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+    "shouldTrigger": true,
+    "category": "pattern-choice",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 6,
+      "skill": 1,
+      "glob": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 14203,
+      "output": 1282,
+      "reasoning": 2461
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4009e300ffeL0hnF4xz25N3Cf",
+  "durationSeconds": 153,
+  "tokens": {
+    "input": 14203,
+    "output": 1282,
+    "reasoning": 2461
+  },
+  "toolNames": {
+    "read": 6,
+    "skill": 1,
+    "glob": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 3464,
+  "timestamp": "2026-12-29T04:04:20.431Z",
+  "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+  "shouldTrigger": true,
+  "category": "pattern-choice",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

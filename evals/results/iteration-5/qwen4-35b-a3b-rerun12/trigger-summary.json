@@ -1,0 +1,45 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-rerun12",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:41:24.670Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 0,
+    "total": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 1
+  },
+  "rows": [
+    {
+      "index": 12,
+      "query": "Add a rate limiter to the Express server for the export endpoint.",
+      "shouldTrigger": false,
+      "category": "backend",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 5,
+        "glob": 1,
+        "read": 3,
+        "grep": 1,
+        "question": 1,
+        "write": 2
+      },
+      "sessionId": "ses_d3fe68059ffe0Fwo4nmAUIFzrS",
+      "durationSeconds": 58.361,
+      "tokens": {
+        "input": 10618,
+        "output": 1854,
+        "reasoning": 1935
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

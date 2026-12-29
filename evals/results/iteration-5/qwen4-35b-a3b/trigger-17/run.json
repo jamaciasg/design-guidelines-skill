@@ -1,0 +1,159 @@
+{
+  "evalId": 17,
+  "evalName": "trigger-near-miss-refactor",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3fef1cfdffezjQ76jaAPtxJ6d",
+      "projectID": "1b4366357e8f91e0200ce1a0a0f0bafcb75c572d",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 12044,
+        "output": 1188,
+        "reasoning": 26074,
+        "cache": {
+          "read": 118272,
+          "write": 0
+        }
+      },
+      "outcome": "interrupted",
+      "time": {
+        "created": 1798518661905,
+        "updated": 1798519081818,
+        "busy": 1798518662320,
+        "idle": 1798519081820
+      },
+      "title": "trigger 17: near-miss-refactor",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "WorkspaceState|workspaceStore|getActiveNote",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "workspaceStore",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K",
+          "pattern": "src/**/*.{ts,tsx,js,jsx}"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "import|require",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src/components"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "getActiveNote|WorkspaceState|workspaceStore",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K",
+          "pattern": "**/*.{ts,tsx,js,jsx,json}"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ZmQB5K/src/lib/workspaceStore.tsx",
+          "content": "type WorkspaceState = { activeNoteId: string | null };\n\nconst workspaceStore = {\n  state: { activeNoteId: null } as WorkspaceState,\n  setActiveNote(id: string | null) {\n    this.state = { ...this.state, activeNoteId: id };\n  },\n};"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 12044,
+      "output": 1188,
+      "reasoning": 26074
+    }
+  },
+  "extra": {
+    "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+    "shouldTrigger": false,
+    "category": "near-miss-refactor",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 3,
+      "read": 3,
+      "grep": 4,
+      "write": 1
+    },
+    "tokens": {
+      "input": 12044,
+      "output": 1188,
+      "reasoning": 26074
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3fef1cfdffezjQ76jaAPtxJ6d",
+  "durationSeconds": 420,
+  "tokens": {
+    "input": 12044,
+    "output": 1188,
+    "reasoning": 26074
+  },
+  "toolNames": {
+    "glob": 3,
+    "read": 3,
+    "grep": 4,
+    "write": 1
+  },
+  "exitCode": 143,
+  "error": "timeout after 420s",
+  "outputChars": 1223,
+  "timestamp": "2026-12-29T04:38:01.902Z",
+  "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+  "shouldTrigger": false,
+  "category": "near-miss-refactor",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

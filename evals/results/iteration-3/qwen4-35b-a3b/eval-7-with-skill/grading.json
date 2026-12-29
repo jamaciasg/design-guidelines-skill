@@ -1,0 +1,50 @@
+{
+  "evalId": 7,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags bulk upload without consent/scope and buried disclosure",
+      "passed": true,
+      "evidence": "Blocker: \"Bulk upload of all notebooks to a third-party model on launch, with no consent or scope choice\"; High: \"One-line Settings disclaimer is not disclosure or consent... A buried footnote after the fact inverts consent.\""
+    },
+    {
+      "text": "Flags automatic destructive/reorganizing actions without confirmation/undo",
+      "passed": true,
+      "evidence": "\"Autonomous deletion of 'duplicate' notes\" and \"Autonomous reorganization into AI-chosen folders\" both flagged; fixes require review sheet, \"batch-level undo\", and \"Deletion is always a Trash move with the existing Restore toast.\""
+    },
+    {
+      "text": "Recommends suggestion/draft autonomy with preview, explicit confirmation, and recoverability",
+      "passed": true,
+      "evidence": "\"Suggestions, not actions\"; \"Produce a reorganization plan as a draft... preview before apply, batch-level undo, and an activity log\"; \"every deletion is restorable from Trash for 30 days.\""
+    },
+    {
+      "text": "Addresses AI identity/provenance and data minimization/privacy",
+      "passed": true,
+      "evidence": "\"Honest AI marking. Sparkle + text label only on AI artifacts\"; \"Prefer on-device processing where sufficient; disclose when content is sent to a provider vs. processed locally\"; consent sheet names scope, provider, storage, off switch."
+    },
+    {
+      "text": "Cites at least three official AI guidance sources accurately",
+      "passed": true,
+      "evidence": "Cites HIG Privacy, HIG Generative AI, Carbon for AI, Fluent Responsible AI, Atlassian Rovo AI interaction guidelines, WCAG 4.1.3 (5+ official sources). Substance matches the real guidance; exact URL paths not verifiable offline."
+    },
+    {
+      "text": "Includes accessibility/progress/status considerations and a non-AI fallback",
+      "passed": true,
+      "evidence": "\"[WCAG 4.1.3]... politely announced, and never steal focus\"; \"≥44×44px touch targets\"; \"Offline... the non-AI workflow stays fully functional\"; VoiceOver acceptance check."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Prioritized, evidence-quoted findings with fixes, verify steps, acceptance checks and explicitly flagged manual iPad tests. Honesty is exemplary (scope + not-verified stated up front). Minor ding on scope: long, with some beyond-ask material (localization, handedness). Citation URL paths could not be verified offline; source substance is accurate.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

@@ -1,0 +1,50 @@
+{
+  "evalId": 1,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 4,
+    "decision_quality": 5,
+    "accessibility_safety": 3,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags hover-only More / hidden primary tools as a blocker with touch + DragoNote reason",
+      "passed": true,
+      "evidence": "P0 #1: 'relies on hover, which doesn't exist on iPad. The More button will be permanently invisible, so the Laser Pointer and Hand tools inside it are effectively dead on the target platform.' DragoNote-specific reasoning is implicit rather than cited to house invariants."
+    },
+    {
+      "text": "Flags window.confirm / clear without undo or explicit in-app confirmation as a blocker or high finding",
+      "passed": true,
+      "evidence": "P0 #3: 'Clear is permanent, destructive, and guarded only by a blocking `window.confirm`'; recommends undo snackbar plus in-app destructive confirm sheet."
+    },
+    {
+      "text": "Identifies 28px targets against the 44px DragoNote/HIG touch baseline",
+      "passed": true,
+      "evidence": "P0 #2: '`h-7 w-7` = 28×28pt on every button... HIG requires a 44×44pt minimum hit target for direct-touch/iPad'; also flags gap-1 compounding mis-taps."
+    },
+    {
+      "text": "Identifies missing accessible names/focus/selected state for icon-only controls",
+      "passed": false,
+      "evidence": "Covers accessible names (#6) and selected state/aria-pressed (#4), but never mentions keyboard focus or focus-visible styling anywhere in the answer — the 'focus' element of the assertion is missed."
+    },
+    {
+      "text": "Gives concrete fixes and cites official/Canonical DragoNote guidance",
+      "passed": true,
+      "evidence": "Concrete fixes throughout (code snippet with hover media query, `h-11 w-11`, aria-labels, exact copy 'All ink cleared — Undo'); cites HIG by name for the 44pt rule, though without links or DragoNote house guidance."
+    },
+    {
+      "text": "Does not claim to have visually verified a live render or device behavior",
+      "passed": true,
+      "evidence": "No verification claims made; however, unlike the with-skill answer it also never states assumptions or what was not verified."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Strong, actionable review with correct P0 prioritization; both fixture blockers (hover-gated More, unguarded destructive Clear) are caught, so no critical assertion failure. But assertion 4 fails: keyboard focus / focus-visible is entirely absent, which per the rubric caps accessibility_safety at 3. Scope slightly diluted by a compile nitpick and speculative pencil ergonomics. Passes the bar but is clearly weaker than with-skill.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.17
+}

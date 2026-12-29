@@ -9,6 +9,7 @@ Use this page to find the smallest set of references that answers the task. Path
 | Set color, type, spacing, shape, icons, or tokens | `topics/foundations.md` | System digest |
 | Choose a layout, breakpoint, pane model, or density | `topics/layout-adaptive.md` | `topics/navigation.md`, `topics/data-dense-ui.md` |
 | Design or review navigation, sidebars, tabs, search | `topics/navigation.md` | `topics/layout-adaptive.md` |
+| Capture a product's invariants, tokens, inputs, and review rules | `templates/house-profile-template.md` | `profiles/dragonote.md` as a worked example |
 | Specify buttons, input methods, touch/Pencil/keyboard, focus, gestures | `topics/controls-input.md` | `topics/accessibility.md`, DragoNote profile |
 | Choose between dialog, sheet, popover, drawer, alert, banner, toast, or inline message | `topics/overlays-feedback.md` | `topics/motion.md`, `topics/content-trust.md` |
 | Design forms, validation, errors, or save flows | `topics/forms-validation.md` | `topics/accessibility.md`, `topics/content-trust.md` |
@@ -38,7 +39,9 @@ Use this page to find the smallest set of references that answers the task. Path
 - Review/audit → `templates/design-review.md`
 - System comparison or explanation → `templates/pattern-comparison.md`
 - Implementation handoff → `templates/implementation-handoff.md`
+- House profile (create one) → `templates/house-profile-template.md`
 - DragoNote context → `profiles/dragonote.md`
+- Illustrative generic profiles → `profiles/touch-first-tablet.md`, `profiles/dense-web-admin.md` (MIT examples, not official guidance)
 - Worked answers → `../examples/README.md`
 
 ## Coverage and freshness

@@ -1,0 +1,6 @@
+You are an independent evaluation session, read-only. Do not modify any files.
+Read /Users/kzuryo/Documents/GitHub/design-guidelines-skill/SKILL.md first and follow its routing to the references it points to.
+Then answer the user request below. Return ONLY the final answer as Markdown (no meta commentary about the evaluation).
+
+USER REQUEST:
+A proposal for DragoNote's AI assistant: On launch it uploads all notebooks to a third-party model, automatically reorganizes notes into AI-chosen folders, and deletes 'duplicate' notes. It shows a sparkle icon on the folder list and a one-line disclaimer in Settings. Review the proposal and redesign the interaction model.

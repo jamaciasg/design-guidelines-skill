@@ -1,0 +1,137 @@
+{
+  "evalId": 17,
+  "evalName": "trigger-near-miss-refactor",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3ff93943ffeERsKaVPwSeMPGS",
+      "projectID": "da65991091482490d889229eb34dd2123afddc8e",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 4031,
+        "output": 580,
+        "reasoning": 215,
+        "cache": {
+          "read": 71808,
+          "write": 0
+        }
+      },
+      "outcome": "interrupted",
+      "time": {
+        "created": 1798517999311,
+        "updated": 1798518299189,
+        "busy": 1798517999972,
+        "idle": 1798518299192
+      },
+      "title": "trigger 17: near-miss-refactor",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "workspaceStore|WorkspaceState|getActiveNote",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f -not -path './node_modules/*' -not -path './.git/*' | head -50"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "workspaceStore",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv",
+          "literal": true
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iThnxv/README.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 4031,
+      "output": 580,
+      "reasoning": 215
+    }
+  },
+  "extra": {
+    "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+    "shouldTrigger": false,
+    "category": "near-miss-refactor",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 1,
+      "read": 4,
+      "grep": 2,
+      "shell": 1
+    },
+    "tokens": {
+      "input": 4031,
+      "output": 580,
+      "reasoning": 215
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3ff93943ffeERsKaVPwSeMPGS",
+  "durationSeconds": 300,
+  "tokens": {
+    "input": 4031,
+    "output": 580,
+    "reasoning": 215
+  },
+  "toolNames": {
+    "glob": 1,
+    "read": 4,
+    "grep": 2,
+    "shell": 1
+  },
+  "exitCode": 143,
+  "error": "timeout after 300s",
+  "outputChars": 227,
+  "timestamp": "2026-12-29T04:24:59.293Z",
+  "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+  "shouldTrigger": false,
+  "category": "near-miss-refactor",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

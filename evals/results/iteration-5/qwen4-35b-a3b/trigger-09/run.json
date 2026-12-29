@@ -1,0 +1,100 @@
+{
+  "evalId": 9,
+  "evalName": "trigger-touch-accessibility",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4003c783ffe6jNtHSXSi6GF97",
+      "projectID": "c825fa6df6488e395b496624b2268e959d75b787",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 12646,
+        "output": 745,
+        "reasoning": 190,
+        "cache": {
+          "read": 44352,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517307532,
+        "updated": 1798517341530,
+        "busy": 1798517307878,
+        "idle": 1798517341541
+      },
+      "title": "trigger 9: touch-accessibility",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-YMRzZ4"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/controls-input.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/01-dragonote-toolbar-review.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 12646,
+      "output": 745,
+      "reasoning": 190
+    }
+  },
+  "extra": {
+    "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+    "shouldTrigger": true,
+    "category": "touch-accessibility",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 2
+    },
+    "tokens": {
+      "input": 12646,
+      "output": 745,
+      "reasoning": 190
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4003c783ffe6jNtHSXSi6GF97",
+  "durationSeconds": 34,
+  "tokens": {
+    "input": 12646,
+    "output": 745,
+    "reasoning": 190
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2448,
+  "timestamp": "2026-12-29T04:09:01.645Z",
+  "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+  "shouldTrigger": true,
+  "category": "touch-accessibility",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

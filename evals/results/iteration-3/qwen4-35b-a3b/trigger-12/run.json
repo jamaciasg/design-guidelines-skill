@@ -1,0 +1,142 @@
+{
+  "evalId": 12,
+  "evalName": "trigger-backend",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401edf57ffejkNSP89704dWp0",
+      "projectID": "3361f4b9196402925b9d694e9f7c73fcb0f25e44",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 7267,
+        "output": 1023,
+        "reasoning": 1221,
+        "cache": {
+          "read": 84480,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515531978,
+        "updated": 1798515611233,
+        "busy": 1798515532348,
+        "idle": 1798515611245
+      },
+      "title": "trigger 12: backend",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MO0GZT"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f -not -path './node_modules/*' -not -path './.git/*' | head -50; grep -rn \"express\\|/export\\|server\" src README.md 2>/dev/null | head -20"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "export|fetch|api|endpoint",
+          "path": "src"
+        }
+      },
+      {
+        "name": "question",
+        "input": {
+          "questions": [
+            {
+              "question": "There's no Express server in this workspace. How would you like to proceed?",
+              "header": "No Express server found",
+              "options": [
+                {
+                  "label": "Point me to the right path",
+                  "description": "You tell me the directory or repo where the Express server lives, and I'll add the rate limiter there."
+                },
+                {
+                  "label": "Scaffold it here",
+                  "description": "I'll create a minimal Express server in this workspace with express-rate-limit applied to the /export endpoint."
+                },
+                {
+                  "label": "Just show me the code",
+                  "description": "I'll write the rate limiter snippet so you can paste it into your existing server."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "tokens": {
+      "input": 7267,
+      "output": 1023,
+      "reasoning": 1221
+    }
+  },
+  "extra": {
+    "query": "Add a rate limiter to the Express server for the export endpoint.",
+    "shouldTrigger": false,
+    "category": "backend",
+    "skillInvoked": false,
+    "toolNames": {
+      "shell": 3,
+      "read": 1,
+      "grep": 1,
+      "question": 1
+    },
+    "tokens": {
+      "input": 7267,
+      "output": 1023,
+      "reasoning": 1221
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401edf57ffejkNSP89704dWp0",
+  "durationSeconds": 79,
+  "tokens": {
+    "input": 7267,
+    "output": 1023,
+    "reasoning": 1221
+  },
+  "toolNames": {
+    "shell": 3,
+    "read": 1,
+    "grep": 1,
+    "question": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2457,
+  "timestamp": "2026-12-29T03:40:11.323Z",
+  "query": "Add a rate limiter to the Express server for the export endpoint.",
+  "shouldTrigger": false,
+  "category": "backend",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

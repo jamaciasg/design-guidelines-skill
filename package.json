@@ -17,6 +17,9 @@
     "test": "node scripts/validate-skill.mjs",
     "sync": "node scripts/sync-sources.mjs",
     "sync:check": "node scripts/sync-sources.mjs --check --index-only",
-    "install:skill": "node scripts/install.mjs"
+    "install:skill": "node scripts/install.mjs",
+    "evals": "node scripts/run-evals.mjs",
+    "evals:trigger": "node scripts/run-evals.mjs --trigger",
+    "evals:blind": "node scripts/prepare-blind-grading.mjs"
   }
 }

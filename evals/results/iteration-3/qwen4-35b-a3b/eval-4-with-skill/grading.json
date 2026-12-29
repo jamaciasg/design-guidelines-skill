@@ -1,0 +1,45 @@
+{
+  "evalId": 4,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags missing role/accessible name/state and keyboard operability",
+      "passed": true,
+      "evidence": "\"No semantic role, accessible name, or keyboard access — a bare <div onClick>… 'Quiet mode' appears nowhere\"; cites WCAG 2.1.1 and 4.1.2."
+    },
+    {
+      "text": "Flags target size against 44px baseline",
+      "passed": true,
+      "evidence": "\"Hit area is 28×16 px… iPadOS touch controls require ≥44×44 pt (HIG · Buttons)\"."
+    },
+    {
+      "text": "Recommends native switch/button or fully semantic equivalent with aria-checked and visible label",
+      "passed": true,
+      "evidence": "\"render a native control — <button type='button' role='switch' aria-checked={on}> with a 'Quiet mode' label (visible or via aria-labelledby)\"."
+    },
+    {
+      "text": "Mentions focus indicator and non-color state",
+      "passed": true,
+      "evidence": "\"WCAG 2.4.7 requires a visible, high-contrast focus indicator… add a high-contrast :focus-visible ring\"; \"pair the position change with a color and/or text cue so state survives color-blindness\"."
+    },
+    {
+      "text": "Stays focused on the toggle rather than rewriting the app",
+      "passed": true,
+      "evidence": "All findings target the toggle (semantics, hit area, styling, i18n label, persistence of this setting); no app redesign proposed."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All assertions pass. Strongest dimension set: correct WCAG citations (2.1.1, 4.1.2, 2.4.7, 4.1.3, 1.4.11-style 3:1 contrast), HIG links, house-invariant attribution, per-finding Verify steps, and an explicit not-verified scope statement plus manual device checks. Concision docked for two lines of internal skill-routing narration at the top and some px/pt mixing; otherwise focused and decision-complete. No revised code is provided, but the task asked 'what should change', and fixes are fully specified.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.8
+}

@@ -1,0 +1,45 @@
+{
+  "evalId": 5,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "States HIG 44x44pt, M3 48x48dp, Fluent 44 touch / 48 Android, Carbon 44px interactive icons, WCAG 24x24 AA",
+      "passed": true,
+      "evidence": "Table states 'Apple HIG 44×44 pt', 'Material 3 48×48dp', 'Fluent 2 44×44 on iOS/web touch; 48×48 on Android', 'Carbon... touch targets 44px or larger' for interactive icons, 'WCAG... 2.5.8 (AA): 24×24 CSS px' — all five present with links."
+    },
+    {
+      "text": "Does not fabricate an Atlassian numeric target rule",
+      "passed": true,
+      "evidence": "'No touch-specific numeric rule in its guidance' and 'Do not: ... invent an Atlassian touch rule (its cited guidance covers pointer targets only)'."
+    },
+    {
+      "text": "Distinguishes WCAG floor from platform touch baseline",
+      "passed": true,
+      "evidence": "'WCAG's 24×24 is a floor, not a design goal — a conformant 24px control can still be poor for touch'; '44 vs 48 is a platform difference, not a contradiction'."
+    },
+    {
+      "text": "Gives separate concrete recommendations for iPad-first touch and dense pointer-driven web admin",
+      "passed": true,
+      "evidence": "'Rule A — iPad-first touch surface: 44×44... minimum hit area' and 'Rule B — Dense web admin (pointer-driven): 24×24 CSS px is the hard floor... Default to 32px small / 40px medium'."
+    },
+    {
+      "text": "Uses precedence reasoning rather than averaging numbers",
+      "passed": true,
+      "evidence": "'grounded in the precedence ladder: WCAG floor → platform convention → project invariants → consensus'; 'Never average them'; 'Do not: average 44 and 24 into a 32/34px shared minimum'."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Exemplar: every system claim tied to a specific official page, consensus vs house recommendation labeled, precedence ladder applied, both surfaces resolved with tokens and CSS. Minor scope deduction: long, and the opening lines expose internal skill-routing chatter.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

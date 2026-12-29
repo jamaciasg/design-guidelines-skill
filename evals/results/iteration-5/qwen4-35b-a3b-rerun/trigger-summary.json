@@ -1,0 +1,43 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-rerun",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:38:01.904Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 0,
+    "total": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 1
+  },
+  "rows": [
+    {
+      "index": 17,
+      "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+      "shouldTrigger": false,
+      "category": "near-miss-refactor",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 3,
+        "read": 3,
+        "grep": 4,
+        "write": 1
+      },
+      "sessionId": "ses_d3fef1cfdffezjQ76jaAPtxJ6d",
+      "durationSeconds": 420.029,
+      "tokens": {
+        "input": 12044,
+        "output": 1188,
+        "reasoning": 26074
+      },
+      "error": "timeout after 420s",
+      "outputFile": "output.md"
+    }
+  ]
+}

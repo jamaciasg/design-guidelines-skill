@@ -1,0 +1,186 @@
+{
+  "evalId": 14,
+  "evalName": "trigger-architecture-docs",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401da8eaffejXhliebJad1bzR",
+      "projectID": "e1acfcba1b9ad289ff52482142bf9b5a9c40b98f",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 63627,
+        "output": 2933,
+        "reasoning": 3806,
+        "cache": {
+          "read": 318912,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515611427,
+        "updated": 1798515755157,
+        "busy": 1798515611762,
+        "idle": 1798515755171
+      },
+      "title": "trigger 14: architecture-docs",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-GCyVUD"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "graphify"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la; echo \"---\"; ls -la graphify-out 2>/dev/null || echo \"no graphify-out in cwd\""
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-GCyVUD/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50; echo \"---\"; ls -la src"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "mdfind -name graphify-out 2>/dev/null | head -20; echo \"---\"; find ~/projects ~/code ~/repos ~/dev ~/work /tmp /private/tmp -maxdepth 4 -name graphify-out -type d 2>/dev/null | head -20"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la /Users/kzuryo/Documents/GitHub/DragoNote-Alpha/graphify-out/"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cat /Users/kzuryo/Documents/GitHub/DragoNote-Alpha/graphify-out/.graphify_root; echo; which graphify || echo \"no graphify bin\""
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && if [ ! -f graphify-out/.graphify_python ]; then\n    GRAPHIFY_BIN=$(which graphify 2>/dev/null)\n    if [ -n \"$GRAPHIFY_BIN\" ]; then\n        PYTHON=$(head -1 \"$GRAPHIFY_BIN\" | tr -d '#!')\n        case \"$PYTHON\" in *[!a-zA-Z0-9/_.@-]*) PYTHON=\"python3\" ;; esac\n    else\n        PYTHON=\"python3\"\n    fi\n    mkdir -p graphify-out\n    \"$PYTHON\" -c \"import sys; open('graphify-out/.graphify_python', 'w', encoding='utf-8').write(sys.executable)\"\n    echo \"wrote interpreter: $PYTHON\"\nfi\ncat graphify-out/.graphify_python"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && graphify query \"sync engine architecture main modules\" --budget 3000 2>&1 | head -100",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && graphify query --help 2>&1 | head -40"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && grep -n -i -E \"sync|community\" graphify-out/GRAPH_REPORT.md | head -60"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && for f in src/lib/syncEngine.ts src/lib/syncAdapter.ts src/lib/folderLiveSync.ts src/lib/conflictMerge.ts src/lib/cloudSync.ts; do echo \"=== $f ===\"; graphify outline \"$f\" 2>&1 | head -30; done",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && graphify query \"sync engine modules and their connections\" --seed \"src/lib/syncEngine.ts\" --depth 1 --budget 6000 2>&1 | head -80",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && echo \"=== importers of syncAdapter.ts ===\"; graphify importers src/lib/syncAdapter.ts 2>&1 | head -15; echo; echo \"=== useFirestoreSync.ts ===\"; graphify outline src/features/workspace/hooks/useFirestoreSync.ts 2>&1 | head -20; echo; echo \"=== workspaceFirestore.ts ===\"; graphify outline src/features/workspace/helpers/workspaceFirestore.ts 2>&1 | head -20",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && echo \"=== rust lib.rs sync symbols ===\"; graphify outline src-tauri/src/lib.rs 2>&1 | grep -i -E \"sync|vault|dropbox\" | head -20; echo; echo \"=== report hubs ===\"; sed -n '18,80p' graphify-out/GRAPH_REPORT.md",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cd /Users/kzuryo/Documents/GitHub/DragoNote-Alpha && echo \"=== callers pullAndMergeFromSyncFolder / pushDeviceStateToSyncFolder ===\"; graphify callers pullAndMergeFromSyncFolder 2>&1 | head -8; graphify callers pushDeviceStateToSyncFolder 2>&1 | head -8; echo; echo \"=== callers useFirestoreSync ===\"; graphify callers useFirestoreSync 2>&1 | head -8; echo; echo \"=== SyncAdapter symbol ===\"; graphify callers \"SyncAdapter\" 2>&1 | head -8; graphify def SyncAdapter 2>&1 | head -5",
+          "timeout": 180000
+        }
+      }
+    ],
+    "tokens": {
+      "input": 63627,
+      "output": 2933,
+      "reasoning": 3806
+    }
+  },
+  "extra": {
+    "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+    "shouldTrigger": false,
+    "category": "architecture-docs",
+    "skillInvoked": false,
+    "toolNames": {
+      "skill": 1,
+      "shell": 14,
+      "read": 1
+    },
+    "tokens": {
+      "input": 63627,
+      "output": 2933,
+      "reasoning": 3806
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401da8eaffejXhliebJad1bzR",
+  "durationSeconds": 144,
+  "tokens": {
+    "input": 63627,
+    "output": 2933,
+    "reasoning": 3806
+  },
+  "toolNames": {
+    "skill": 1,
+    "shell": 14,
+    "read": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5619,
+  "timestamp": "2026-12-29T03:42:35.264Z",
+  "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+  "shouldTrigger": false,
+  "category": "architecture-docs",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

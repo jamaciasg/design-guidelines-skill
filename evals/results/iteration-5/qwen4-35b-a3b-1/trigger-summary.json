@@ -1,0 +1,127 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-1",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:05:19.578Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 5,
+    "total": 5
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 0
+  },
+  "rows": [
+    {
+      "index": 1,
+      "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+      "shouldTrigger": true,
+      "category": "ui-design",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 8,
+        "shell": 1
+      },
+      "sessionId": "ses_d400b6c6bffe1kw3ELQpwzJfsS",
+      "durationSeconds": 230.826,
+      "tokens": {
+        "input": 26617,
+        "output": 2337,
+        "reasoning": 5606
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 2,
+      "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+      "shouldTrigger": true,
+      "category": "ui-review",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "grep": 2,
+        "glob": 2,
+        "skill": 1
+      },
+      "sessionId": "ses_d400b6c6affeezpy8lSpn9GmYZ",
+      "durationSeconds": 100.654,
+      "tokens": {
+        "input": 18874,
+        "output": 1970,
+        "reasoning": 3433
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 3,
+      "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+      "shouldTrigger": true,
+      "category": "pattern-choice",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "skill": 1,
+        "glob": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d4009e300ffeL0hnF4xz25N3Cf",
+      "durationSeconds": 153.221,
+      "tokens": {
+        "input": 14203,
+        "output": 1282,
+        "reasoning": 2461
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 4,
+      "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+      "shouldTrigger": true,
+      "category": "motion",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 3,
+        "glob": 1
+      },
+      "sessionId": "ses_d4007e6b1ffee1KYkSRszaFi4f",
+      "durationSeconds": 82.209,
+      "tokens": {
+        "input": 14501,
+        "output": 1796,
+        "reasoning": 2411
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 5,
+      "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+      "shouldTrigger": true,
+      "category": "forms",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 1
+      },
+      "sessionId": "ses_d40078c50ffedSzyBphSkv43rX",
+      "durationSeconds": 38.519,
+      "tokens": {
+        "input": 9603,
+        "output": 619,
+        "reasoning": 977
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

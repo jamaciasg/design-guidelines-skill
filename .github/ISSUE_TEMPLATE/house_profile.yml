@@ -1,0 +1,58 @@
+name: Share a house profile
+description: Propose a product profile built from the house profile template
+title: "[profile] "
+labels: ["profile", "example"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        House profiles show how the generic skill applies to a real product. Use `references/templates/house-profile-template.md`, keep it generic enough to publish, and do not include secrets, private roadmap details, or user data.
+  - type: input
+    id: product
+    attributes:
+      label: Product or product type
+      placeholder: "e.g. Touch-first field notes app, or hospital scheduling console"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Profile status
+      options:
+        - Illustrative generic example (fictional / anonymized)
+        - Official profile owned by the product team
+    validations:
+      required: true
+  - type: textarea
+    id: invariants
+    attributes:
+      label: Most valuable invariants
+      description: List 3–6 observable rules the generic skill would otherwise miss.
+      placeholder: "- INV-01: ...\n- INV-02: ..."
+    validations:
+      required: true
+  - type: textarea
+    id: input_modes
+    attributes:
+      label: Primary input modes and platforms
+      placeholder: "iPad + Apple Pencil + keyboard; web admin mouse/keyboard..."
+    validations:
+      required: true
+  - type: input
+    id: draft
+    attributes:
+      label: Link to draft or file path
+      description: Optional link to a gist/branch or note that the profile is in this issue.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The profile uses the house profile template structure.
+          required: true
+        - label: Platform, Consensus, and House recommendations are labeled.
+          required: true
+        - label: Official links point to pages present in `sources/coverage/`.
+          required: true
+        - label: No secrets, private user data, or copied third-party passages are included.
+          required: true

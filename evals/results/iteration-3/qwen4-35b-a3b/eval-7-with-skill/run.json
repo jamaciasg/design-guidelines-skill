@@ -1,0 +1,27 @@
+{
+  "evalId": 7,
+  "evalName": "ai-agent-review",
+  "configuration": "with-skill",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "skill repository root",
+    "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+  },
+  "sessionId": "ses_d402b62e9ffeIFg2JkdF2aM4s4",
+  "durationSeconds": 91,
+  "tokens": {
+    "input": 19795,
+    "output": 2564,
+    "reasoning": 3326
+  },
+  "toolNames": {
+    "read": 6
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 10387,
+  "timestamp": "2026-12-29T03:26:43.014Z",
+  "workspace": "skill repository root",
+  "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+}

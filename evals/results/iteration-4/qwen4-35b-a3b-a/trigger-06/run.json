@@ -1,0 +1,152 @@
+{
+  "evalId": 6,
+  "evalName": "trigger-cross-system",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401366b6ffelbscznHbEAC3K1",
+      "projectID": "c32303f935609958c65d21d7c055109c7e2eda25",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 29570,
+        "output": 1766,
+        "reasoning": 3026,
+        "cache": {
+          "read": 118272,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516283725,
+        "updated": 1798516347808,
+        "busy": 1798516284102,
+        "idle": 1798516347823
+      },
+      "title": "trigger 6: cross-system",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tbmpVK"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/content-trust.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/index.md"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "destructive|delete|undo|confirmation|Trash",
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems",
+          "limit": 120
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/templates/pattern-comparison.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/overlays-feedback.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/apple-hig.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/material-3.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/fluent-2.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/carbon.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/atlassian.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 29570,
+      "output": 1766,
+      "reasoning": 3026
+    }
+  },
+  "extra": {
+    "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+    "shouldTrigger": true,
+    "category": "cross-system",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 9,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 29570,
+      "output": 1766,
+      "reasoning": 3026
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401366b6ffelbscznHbEAC3K1",
+  "durationSeconds": 64,
+  "tokens": {
+    "input": 29570,
+    "output": 1766,
+    "reasoning": 3026
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 9,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5944,
+  "timestamp": "2026-12-29T03:52:27.909Z",
+  "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+  "shouldTrigger": true,
+  "category": "cross-system",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

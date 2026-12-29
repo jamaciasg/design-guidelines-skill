@@ -1,0 +1,27 @@
+{
+  "evalId": 5,
+  "evalName": "cross-system-target-conflict",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d402db072ffe33D88TTvo3W5hP",
+  "durationSeconds": 223,
+  "tokens": {
+    "input": 2789,
+    "output": 1561,
+    "reasoning": 14688
+  },
+  "toolNames": {
+    "read": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5485,
+  "timestamp": "2026-12-29T03:26:24.272Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

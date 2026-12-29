@@ -1,0 +1,47 @@
+name: Source page changed or new source
+description: Report an official design-system page that changed, moved, or should be considered
+title: "[source] "
+labels: ["source"]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: Source system
+      options:
+        - Apple HIG
+        - Material 3
+        - Fluent 2
+        - Carbon
+        - Atlassian Design System
+        - WCAG 2.2
+        - Other / new source
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official page URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed or what should be reflected?
+      description: Paraphrase in your own words. Do not paste long passages.
+    validations:
+      required: true
+  - type: textarea
+    id: affected
+    attributes:
+      label: Affected reference files (if known)
+      placeholder: "references/topics/controls-input.md, references/systems/apple-hig.md"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The link is an official source page from the system owner.
+          required: true
+        - label: I paraphrased instead of copying long passages.
+          required: true

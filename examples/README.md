@@ -12,6 +12,12 @@ These examples show the quality bar for this skill. They are teaching artifacts:
 | [04 — Motion spec for the pen shelf](04-motion-spec-pen-shelf.md) | Motion spec | Timing, choreography, reduced motion, pane-aware positioning, acceptance checks |
 | [05 — Settings form audit](05-settings-form-audit.md) | Review + fix | Labels, validation timing, error copy/association, 44px targets, revised accessible markup |
 | [06 — AI "Summarize this notebook"](06-ai-feature-spec.md) | Design spec | AI privacy/consent, scope, editable draft, provenance, waiting/stop states, accessibility, fallbacks |
+| [07 — Responsive 12-column notes table](07-data-table-responsive.md) | Design spec | Explicit iPad + narrow-pane + desktop strategy, selection/bulk actions, loading/empty/error states, table semantics |
+| [08 — Navigation model for an iPad notes app](08-navigation-model-ipad.md) | Design decision | Sidebar vs tab bar vs segmented control vs push across compact/regular split view, restoration, deep links, keyboard |
+| [09 — Empty states and optional onboarding](09-empty-states-onboarding.md) | Design spec | Empty vs loading vs error, non-blocking first run, progressive disclosure, privacy-respecting permissions, copy |
+| [10 — Target sizes across systems](10-cross-system-target-sizes.md) | Compare / Decide | Accurate HIG/M3/Fluent/Carbon/Atlassian/WCAG numbers without averaging; touch app vs dense pointer admin; hit area vs glyph |
+| [11 — Focus and keyboard in split view](11-focus-keyboard-split-view.md) | Design / Implement | Focus order and return, modal/pane focus, roving tabindex, shortcuts, screen-reader semantics, accessible markup |
+| [12 — AI wait, cancel, and error states](12-ai-wait-cancel-errors.md) | Design spec | Streaming vs indeterminate, status announcements, cancel preserving partial work, error taxonomy, retry, reduced motion |
 
 ## Code recipes
 

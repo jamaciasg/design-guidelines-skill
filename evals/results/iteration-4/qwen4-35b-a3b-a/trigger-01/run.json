@@ -1,0 +1,165 @@
+{
+  "evalId": 1,
+  "evalName": "trigger-ui-design",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401744c1ffeCKIoKidg3rLqNj",
+      "projectID": "5ae989ad0623dc72fb1e4ccbce5195a8f9303ebb",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 36722,
+        "output": 4668,
+        "reasoning": 12008,
+        "cache": {
+          "read": 154176,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516030339,
+        "updated": 1798516233075,
+        "busy": 1798516031350,
+        "idle": 1798516233090
+      },
+      "title": "trigger 1: ui-design",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/01-dragonote-toolbar-review.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/profiles/dragonote.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50 && echo \"---\" && ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/apple-hig.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/controls-input.md"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lkHJOG/src/components/WritingToolbar.tsx",
+          "content": "import type { ReactNode } from 'react';\n\n/**\n * WritingToolbar — redesigned iPad writing toolbar (reference implementation).\n *\n * Contract (project invariants + Apple HIG):\n * - Fixed spatial order: Lasso | Pen | Artist Brushes | Eraser | Image | Text | Laser Pointer | Hand.\n * - Every button has a 44×44px hit target; glyphs may be visually smaller than the hit area.\n * - Selected tool is shown with filled background + heavier glyph + aria-pressed (not color alone).\n * - No hover-only affordances: every tool is reachable by touch, keyboard, and Pencil.\n * - Buttons wrap to a second row (order preserved) on narrow panes; nothing is hidden or shrunk.\n *\n * App-level wiring intentionally NOT in this component:\n * - Anchor/reposition within the owning pane on `folionote-layout-shift` (sidebar toggle,\n *   divider drag, rotation, keyboard show/hide); never cover the trigger or another pane.\n * - The Pen button opens the floating pen shelf; the shelf stays pinned across strokes,\n *   color changes, and panning, and minimizes only on re-tap of the active pen or tool switch.\n * - Pencil double-tap toggles last active pen ↔ eraser; squeeze opens the radial menu.\n *   The toolbar buttons remain the visible, always-available alternative to both.\n * - Move TOOL_LABELS to src/lib/i18n.ts (en/es) before shipping.\n * - Icons below are simple placeholders; swap for the project icon set.\n */\n\nexport type WritingToolId =\n  | 'lasso'\n  | 'pen'\n  | 'brushes'\n  | 'eraser'\n  | 'image'\n  | 'text'\n  | 'laser'\n  | 'hand';\n\nconst TOOL_ORDER: readonly WritingToolId[] = [\n  'lasso',\n  'pen',\n  'brushes',\n  'eraser',\n  'image',\n  'text',\n  'laser',\n  'hand',\n] as const;\n\nconst TOOL_LABELS: Record<WritingToolId, string> = {\n  lasso: 'Lasso',\n  pen: 'Pen',\n  brushes: 'Artist brushes',\n  eraser: 'Eraser',\n  image: 'Image',\n  text: 'Text',\n  laser: 'Laser pointer',\n  hand: 'Hand',\n};\n\nfunction ToolIcon({ tool, selected }: { tool: WritingToolId; selected: boolean }): ReactNode {\n  const strokeProps = {\n    viewBox: '0 0 24 24',\n    fill: 'none',\n    stroke: 'currentColor',\n    strokeWidth: selected ? 2.25 : 1.75,\n    strokeLinecap: 'round' as const,\n    strokeLinejoin: 'round' as const,\n    'aria-hidden': true,\n    className: 'h-6 w-6',\n  };\n\n  switch (tool) {\n    case 'lasso':\n      return (\n        <svg {...strokeProps}>\n          <ellipse cx=\"12\" cy=\"9.5\" rx=\"7.5\" ry=\"6\" />\n          <path d=\"M7.6 14.6c-1.9 2.3-1.5 4.5.3 5.7\" />\n          <circle cx=\"9\" cy=\"21\" r=\"1.1\" />\n        </svg>\n      );\n    case 'pen':\n      return (\n        <svg {...strokeProps}>\n          <path d=\"M4.5 19.5l.9-3.6L16.6 4.7a2.05 2.05 0 0 1 2.9 2.9L8.1 18.6l-3.6.9z\" />\n          <path d=\"M14.6 6.7l2.9 2.9\" />\n        </svg>\n      );\n    case 'brushes':\n      return (\n        <svg {...strokeProps}>\n          <path d=\"M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 2-.9 2-2 0-.6-.3-1.1-.6-1.5-.3-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2h2.4a4.3 4.3 0 0 0 4.3-4.3C21.5 6 17.2 3.5 12 3.5z\" />\n          <circle cx=\"7.6\" cy=\"11.5\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\" />\n          <circle cx=\"10.4\" cy=\"7.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\" />\n          <circle cx=\"15.2\" cy=\"7.6\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\" />\n        </svg>\n      );\n    case 'eraser':\n      return (\n        <svg {...strokeProps}>\n          <path d=\"M14.8 3.9l5.3 5.3a2 2 0 0 1 0 2.8l-7.9 7.9a2 2 0 0 1-2.8 0l-5.3-5.3a2 2 0 0 1 0-2.8l7.9-7.9a2 2 0 0 1 2.8 0z\" />\n          <path d=\"M9.6 9.1l5.3 5.3\" />\n          <path d=\"M11.5 19.9H21\" />\n        </svg>\n      );\n    case 'image':\n      return (\n        <svg {...strokeProps}>\n          <rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\" />\n          <circle cx=\"9\" cy=\"10\" r=\"1.6\" />\n          <path d=\"M4 17.5l4.3-4.3a1.6 1.6 0 0 1 2.3 0l5.2 5.2\" />\n          <path d=\"M14.2 15.2l1.8-1.8a1.6 1.6 0 0 1 2.3 0l2.2 2.2\" />\n        </svg>\n      );\n    case 'text':\n      return (\n        <svg {...strokeProps}>\n          <path d=\"M5 6.5V4.5h14v2\" />\n          <path d=\"M12 4.5V19.5\" />\n          <path d=\"M9 19.5h6\" />\n        </svg>\n      );\n    case 'laser':\n      return (\n        <svg {...strokeProps}>\n          <circle cx=\"12\" cy=\"12\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\" />\n          <path d=\"M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1\" />\n        </svg>\n      );\n    case 'hand':\n      return (\n        <svg {...strokeProps}>\n          <path d=\"M18 11V6.5a1.75 1.75 0 0 0-3.5 0V11\" />\n          <path d=\"M14.5 10.5V4.75a1.75 1.75 0 0 0-3.5 0V11\" />\n          <path d=\"M11 10.8V6.25a1.75 1.75 0 0 0-3.5 0V14\" />\n          <path d=\"M18 8.5a1.75 1.75 0 0 1 3.5 0V14a7 7 0 0 1-7 7h-1.6c-2.4 0-3.9-.75-5.2-2.05l-3.15-3.15a1.75 1.75 0 0 1 2.47-2.47L7 14.6\" />\n        </svg>\n      );\n  }\n}\n\nexport interface WritingToolbarProps {\n  /** Currently active tool; drives the persistent selected state. */\n  activeTool: WritingToolId;\n  onSelectTool: (tool: WritingToolId) => void;\n  className?: string;\n}\n\nexport function WritingToolbar({ activeTool, onSelectTool, className = '' }: WritingToolbarProps) {\n  return (\n    <div\n      role=\"toolbar\"\n      aria-label=\"Writing tools\"\n      className={`inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-2xl border border-gray-200 bg-white/95 p-2 shadow-sm ${className}`}\n    >\n      {TOOL_ORDER.map((tool) => {\n        const selected = tool === activeTool;\n        return (\n          <button\n            key={tool}\n            type=\"button\"\n            data-tool={tool}\n            aria-label={TOOL_LABELS[tool]}\n            aria-pressed={selected}\n            title={TOOL_LABELS[tool]}\n            onClick={() => onSelectTool(tool)}\n            className={[\n              'flex h-11 w-11 touch-manipulation items-center justify-center rounded-xl',\n              'transition-colors',\n              'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600',\n              selected\n                ? 'bg-gray-900 text-white'\n                : 'text-gray-700 hover:bg-gray-900/5 active:bg-gray-900/15',\n            ].join(' ')}\n          >\n            <ToolIcon tool={tool} selected={selected} />\n          </button>\n        );\n      })}\n    </div>\n  );\n}"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 36722,
+      "output": 4668,
+      "reasoning": 12008
+    }
+  },
+  "extra": {
+    "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+    "shouldTrigger": true,
+    "category": "ui-design",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 10,
+      "skill": 1,
+      "shell": 1,
+      "write": 1
+    },
+    "tokens": {
+      "input": 36722,
+      "output": 4668,
+      "reasoning": 12008
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401744c1ffeCKIoKidg3rLqNj",
+  "durationSeconds": 203,
+  "tokens": {
+    "input": 36722,
+    "output": 4668,
+    "reasoning": 12008
+  },
+  "toolNames": {
+    "read": 10,
+    "skill": 1,
+    "shell": 1,
+    "write": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6074,
+  "timestamp": "2026-12-29T03:50:33.202Z",
+  "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+  "shouldTrigger": true,
+  "category": "ui-design",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

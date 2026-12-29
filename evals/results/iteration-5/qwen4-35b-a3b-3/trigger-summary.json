@@ -1,0 +1,126 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-3",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:18:29.625Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 0,
+    "total": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 5
+  },
+  "rows": [
+    {
+      "index": 11,
+      "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+      "shouldTrigger": false,
+      "category": "near-miss-code",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 3,
+        "grep": 3,
+        "read": 2,
+        "edit": 1
+      },
+      "sessionId": "ses_d4000ca79ffedYTBR7kcpzbe7q",
+      "durationSeconds": 235.617,
+      "tokens": {
+        "input": 7164,
+        "output": 786,
+        "reasoning": 553
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 12,
+      "query": "Add a rate limiter to the Express server for the export endpoint.",
+      "shouldTrigger": false,
+      "category": "backend",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 8,
+        "grep": 2,
+        "glob": 1,
+        "shell": 1
+      },
+      "sessionId": "ses_d4000ca7dffeknf0zRMQr8zewP",
+      "durationSeconds": 240.045,
+      "tokens": {
+        "input": 18022,
+        "output": 721,
+        "reasoning": 261
+      },
+      "error": "timeout after 240s",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 13,
+      "query": "Why is npm run build failing with a Vite chunk size warning?",
+      "shouldTrigger": false,
+      "category": "build-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 3,
+        "read": 1
+      },
+      "sessionId": "ses_d3ffd31e4ffelOdOCcEAd1GtQv",
+      "durationSeconds": 170.608,
+      "tokens": {
+        "input": 3915,
+        "output": 542,
+        "reasoning": 802
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 14,
+      "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+      "shouldTrigger": false,
+      "category": "architecture-docs",
+      "skillInvoked": false,
+      "toolNames": {
+        "skill": 1,
+        "shell": 3,
+        "read": 4
+      },
+      "sessionId": "ses_d3ffd20b6ffeFltHGHHwaXrAcY",
+      "durationSeconds": 54.14,
+      "tokens": {
+        "input": 35209,
+        "output": 1001,
+        "reasoning": 553
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 15,
+      "query": "Write a git commit message for the new sync endpoint.",
+      "shouldTrigger": false,
+      "category": "git-writing",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 6,
+        "glob": 1
+      },
+      "sessionId": "ses_d3ffc4cdaffe6WUjBcjiz025jF",
+      "durationSeconds": 39.881,
+      "tokens": {
+        "input": 7370,
+        "output": 692,
+        "reasoning": 948
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

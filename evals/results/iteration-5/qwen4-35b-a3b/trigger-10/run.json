@@ -1,0 +1,145 @@
+{
+  "evalId": 10,
+  "evalName": "trigger-design-direction",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d400341daffeQhSqKqEt2FUgsl",
+      "projectID": "3d69e62db2cf1ded99c517073ab9f2a13075142a",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 5777,
+        "output": 1573,
+        "reasoning": 2854,
+        "cache": {
+          "read": 76032,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517341749,
+        "updated": 1798517423255,
+        "busy": 1798517342098,
+        "idle": 1798517423264
+      },
+      "title": "trigger 10: design-direction",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qRBe50"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qRBe50/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qRBe50/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qRBe50/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qRBe50/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "question",
+        "input": {
+          "questions": [
+            {
+              "question": "There's no onboarding code in this repo — how should we proceed?",
+              "header": "Onboarding scope",
+              "options": [
+                {
+                  "label": "Build it here (Recommended)",
+                  "description": "Design and implement the empty-state + sample-content + motion direction in this notes app, and fix the Note.id type error along the way."
+                },
+                {
+                  "label": "Onboarding lives elsewhere",
+                  "description": "Point me to the right repo, branch, or files and I'll review what's actually there."
+                },
+                {
+                  "label": "Just want the design plan",
+                  "description": "No code changes — produce a written onboarding spec/review for this app."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "tokens": {
+      "input": 5777,
+      "output": 1573,
+      "reasoning": 2854
+    }
+  },
+  "extra": {
+    "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+    "shouldTrigger": true,
+    "category": "design-direction",
+    "skillInvoked": false,
+    "toolNames": {
+      "shell": 2,
+      "read": 4,
+      "question": 1
+    },
+    "tokens": {
+      "input": 5777,
+      "output": 1573,
+      "reasoning": 2854
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d400341daffeQhSqKqEt2FUgsl",
+  "durationSeconds": 82,
+  "tokens": {
+    "input": 5777,
+    "output": 1573,
+    "reasoning": 2854
+  },
+  "toolNames": {
+    "shell": 2,
+    "read": 4,
+    "question": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 4508,
+  "timestamp": "2026-12-29T04:10:23.367Z",
+  "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+  "shouldTrigger": true,
+  "category": "design-direction",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

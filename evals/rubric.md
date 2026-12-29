@@ -48,11 +48,12 @@ Use this rubric for task evals in `evals.json`. Grade outputs blind to configura
 
 ## Trigger evaluation
 
-Run the 20 queries in `trigger-evals.json` as independent sessions and record whether the skill was invoked/consulted.
+Run the 20 queries in `trigger-evals.json` as independent sessions and record whether the skill was invoked/consulted. `scripts/run-evals.mjs --trigger` does this in a seeded synthetic workspace and detects actual `skill` tool invocation or reads of the installed skill from exported session telemetry.
 
 - Target: **≥ 9/10** on should-trigger queries.
 - Target: **≤ 1/10** false triggers on near-miss queries.
 - If the harness does not expose reliable skill-selection telemetry, label trigger results **advisory** and rely on human/LLM classification of whether the transcript consulted the skill.
+- Do not change trigger queries merely to improve a score; change the skill description only when the miss reveals a real scope ambiguity, then rerun the full trigger suite.
 
 ## Human review questions
 

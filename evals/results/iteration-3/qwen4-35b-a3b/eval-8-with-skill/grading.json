@@ -1,0 +1,50 @@
+{
+  "evalId": 8,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 4,
+    "scope_concision": 5,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Chooses an explicit responsive strategy rather than shrinking 12 columns",
+      "passed": true,
+      "evidence": "\"one decision: one content model, three width tiers — full table on desktop, priority-columns table on iPad, list/card transformation in Split View\", with demoted columns moving to a detail sheet."
+    },
+    {
+      "text": "Keeps touch targets at 44px+ on iPad and describes density differences for desktop",
+      "passed": true,
+      "evidence": "\"Checkbox is a persistent 44×44 target in the leading edge\"; expanded tier keeps ≥44px hit regions wherever touch is possible; \"Touch targets ≥ 44×44 wherever touch exists; 24×24 (WCAG 2.2 AA) is a floor, not the goal.\""
+    },
+    {
+      "text": "Specifies selection model, bulk action count/scope, and destructive confirmation",
+      "passed": true,
+      "evidence": "Persistent checkboxes, explicit indeterminate + \"Select all 1,204 matching\" vs page, batch bar \"N selected\" plus named actions, and \"move to Trash (30-day recoverable) with an immediate Restore undo toast — no blocking confirmation. Confirmation dialogs are reserved for permanent actions.\""
+    },
+    {
+      "text": "Covers loading, refresh, empty, no-results, and error states",
+      "passed": true,
+      "evidence": "States table covers Initial load (skeletons matching final row heights), Refresh/sync poll (\"never replace the table with a spinner\"), Empty, No results, Error with Retry + live region, and Partial failure."
+    },
+    {
+      "text": "Covers keyboard/screen-reader semantics and contrast/non-color state cues",
+      "passed": true,
+      "evidence": "\"Shift+click / Shift+arrow for range selection, Esc clears selection\"; \"aria-selected on rows and a live-region announcement of the count\"; \"never rely on color alone; check contrast of sync/selection indicators\"; reduced motion and RTL included."
+    },
+    {
+      "text": "Cites relevant sources (e.g., Carbon data table, M3/HIG layout, WCAG)",
+      "passed": true,
+      "evidence": "Cites Carbon Data table guidelines, Carbon Empty states, HIG Split views, HIG Multitasking, M3 Breakpoints, M3 Canonical layouts, Fluent size classes, and WCAG 2.2 AA; explicitly labels which are consensus vs \"house recommendation.\" URL paths not verifiable offline; substance matches the named sources."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Exemplary on grounding and precedence: labels consensus vs house recommendation, honors DragoNote invariants (Trash recovery, folionote-layout-shift pane bounds, en/es, sync-status honesty), records the tradeoff explicitly, and defers to live repo docs plus a manual test list rather than claiming verification. Slightly less pixel-level specificity than the baseline (no column widths, row heights, or virtualization thresholds), hence actionability 4.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

@@ -1,0 +1,27 @@
+{
+  "evalId": 6,
+  "evalName": "motion-review",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d402c3140ffeffeeLcJTkjflAq",
+  "durationSeconds": 53,
+  "tokens": {
+    "input": 3330,
+    "output": 788,
+    "reasoning": 2003
+  },
+  "toolNames": {
+    "shell": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2839,
+  "timestamp": "2026-12-29T03:25:11.762Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

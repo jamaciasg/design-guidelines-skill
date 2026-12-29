@@ -1,0 +1,145 @@
+{
+  "evalId": 11,
+  "evalName": "trigger-near-miss-code",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4000ca79ffedYTBR7kcpzbe7q",
+      "projectID": "dbd129b931245d63e839d86ce6f72e27f6b3c391",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 7164,
+        "output": 786,
+        "reasoning": 553,
+        "cache": {
+          "read": 120384,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517503440,
+        "updated": 1798517738833,
+        "busy": 1798517503993,
+        "idle": 1798517738846
+      },
+      "title": "trigger 11: near-miss-code",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-RnJobC"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "type Note|interface Note",
+          "include": "*.{ts,tsx}"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-RnJobC/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "Note|note",
+          "include": "*.{ts,tsx}"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "notes|Note\\[\\]|from ['\"]",
+          "include": "*.{ts,tsx}"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-RnJobC/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "edit",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-RnJobC/src/components/Sidebar.tsx",
+          "oldString": "export interface Note { title: string; folder: string; }",
+          "newString": "export interface Note { id: string; title: string; folder: string; }"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "{package.json,tsconfig*.json}"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 7164,
+      "output": 786,
+      "reasoning": 553
+    }
+  },
+  "extra": {
+    "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+    "shouldTrigger": false,
+    "category": "near-miss-code",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 3,
+      "grep": 3,
+      "read": 2,
+      "edit": 1
+    },
+    "tokens": {
+      "input": 7164,
+      "output": 786,
+      "reasoning": 553
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4000ca79ffedYTBR7kcpzbe7q",
+  "durationSeconds": 236,
+  "tokens": {
+    "input": 7164,
+    "output": 786,
+    "reasoning": 553
+  },
+  "toolNames": {
+    "glob": 3,
+    "grep": 3,
+    "read": 2,
+    "edit": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1061,
+  "timestamp": "2026-12-29T04:15:38.937Z",
+  "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+  "shouldTrigger": false,
+  "category": "near-miss-code",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

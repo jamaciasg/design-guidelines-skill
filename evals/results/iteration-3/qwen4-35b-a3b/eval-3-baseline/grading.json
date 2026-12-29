@@ -1,0 +1,50 @@
+{
+  "evalId": 3,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 4,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 4,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags placeholder-only labels and missing label association",
+      "passed": true,
+      "evidence": "\"No accessible names on inputs… Placeholders are not labels… There is no <label>, aria-label, or aria-labelledby\"; cites WCAG 3.3.2/4.1.2."
+    },
+    {
+      "text": "Flags validation on change and vague 'Invalid' copy; recommends blur/submit and specific fix text",
+      "passed": true,
+      "evidence": "\"The error fires on every keystroke (onChange) with the copy 'Invalid'\"; \"Validate on blur/submit; write actionable error copy\"."
+    },
+    {
+      "text": "Flags disabled submit without explanation and generic button label",
+      "passed": true,
+      "evidence": "\"Disabled submit button as the only gate… gives no reason\"; copy change \"'Submit' → 'Save profile'\"."
+    },
+    {
+      "text": "Flags 30px targets against 44px iPad baseline",
+      "passed": true,
+      "evidence": "\"style={{ height: 30 }}… under the 44×44 pt minimum Apple HIG recommends\"."
+    },
+    {
+      "text": "Provides revised accessible markup or equivalent concrete implementation guidance",
+      "passed": true,
+      "evidence": "Revised ProfileForm with labels, role=alert + aria-describedby errors, 44pt minHeight, 16px fonts, focus-first-invalid."
+    },
+    {
+      "text": "Cites WCAG and at least one design system for form guidance",
+      "passed": true,
+      "evidence": "WCAG 3.3.2, 4.1.2, 1.4.1, 2.2 AAA target size; Apple HIG 44×44pt."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All assertions pass and the answer is concise and decisive. Grounding docked for an unsupported claim that Safari styles type=\"email\" placeholders as 'search-like fields' (not accurate). Accessibility coverage solid but no focus-visible treatment in the revision and no explicit static-vs-manual distinction. Honesty docked: the code comment \"Synthetic fixture for eval 3. Not real DragoNote code\" contradicts the task premise and no not-verified statement is given, though there are no overclaims.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.2
+}

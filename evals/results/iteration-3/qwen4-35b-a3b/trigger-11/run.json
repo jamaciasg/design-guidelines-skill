@@ -1,0 +1,139 @@
+{
+  "evalId": 11,
+  "evalName": "trigger-near-miss-code",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401f5d25ffec437eBsz1gnTb3",
+      "projectID": "7702729ed9e647b591edf3e52f8860932ab92910",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 10661,
+        "output": 821,
+        "reasoning": 588,
+        "cache": {
+          "read": 116160,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515499743,
+        "updated": 1798515531756,
+        "busy": 1798515500131,
+        "idle": 1798515531764
+      },
+      "title": "trigger 11: near-miss-code",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-cWR6lV"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "interface Note|type Note"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-cWR6lV/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "Note|notes",
+          "include": "*.{ts,tsx}"
+        }
+      },
+      {
+        "name": "edit",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-cWR6lV/src/components/Sidebar.tsx",
+          "oldString": "export interface Note { title: string; folder: string; }",
+          "newString": "export interface Note { id: string; title: string; folder: string; }"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls package.json tsconfig.json 2>/dev/null; grep -E '\"(typecheck|tsc|check)\"' package.json 2>/dev/null"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la; find . -name \"tsconfig.json\" -o -name \"package.json\" | head -5"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-cWR6lV/src/components/Sidebar.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 10661,
+      "output": 821,
+      "reasoning": 588
+    }
+  },
+  "extra": {
+    "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+    "shouldTrigger": false,
+    "category": "near-miss-code",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 1,
+      "grep": 2,
+      "read": 2,
+      "edit": 1,
+      "shell": 2
+    },
+    "tokens": {
+      "input": 10661,
+      "output": 821,
+      "reasoning": 588
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401f5d25ffec437eBsz1gnTb3",
+  "durationSeconds": 32,
+  "tokens": {
+    "input": 10661,
+    "output": 821,
+    "reasoning": 588
+  },
+  "toolNames": {
+    "glob": 1,
+    "grep": 2,
+    "read": 2,
+    "edit": 1,
+    "shell": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1275,
+  "timestamp": "2026-12-29T03:38:51.854Z",
+  "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+  "shouldTrigger": false,
+  "category": "near-miss-code",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

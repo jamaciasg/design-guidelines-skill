@@ -1,0 +1,233 @@
+{
+  "evalId": 18,
+  "evalName": "trigger-ci",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40100d43ffe9wXADdaFBrP9yf",
+      "projectID": "70d124b9f5af66e831d549b2c41c35cd3a054c41",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 33379,
+        "output": 2941,
+        "reasoning": 7839,
+        "cache": {
+          "read": 289344,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516503247,
+        "updated": 1798516678014,
+        "busy": 1798516503636,
+        "idle": 1798516678018
+      },
+      "title": "trigger 18: ci",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/README.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la src src/lib src/components 2>/dev/null; find . -name \"package.json\" -o -name \"*.config.*\" -o -name \".git\" 2>/dev/null | head -20"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "question",
+        "input": {
+          "questions": [
+            {
+              "question": "The workspace has no package.json, vitest config, or tests yet. How much should I set up?",
+              "header": "Setup scope",
+              "options": [
+                {
+                  "label": "Workflow + full vitest setup (Recommended)",
+                  "description": "Create the GitHub Action plus package.json, vitest config, and a sample test so CI actually passes end-to-end."
+                },
+                {
+                  "label": "Workflow file only",
+                  "description": "Just create .github/workflows/vitest.yml, assuming the real repo already has vitest configured elsewhere."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "node --version && npm --version"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/package.json",
+          "content": "{\n  \"name\": \"notes-workspace\",\n  \"private\": true,\n  \"version\": \"0.0.0\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"test\": \"vitest run\",\n    \"test:watch\": \"vitest\"\n  }\n}"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "npm install --save react@^19 react-dom@^19 && npm install --save-dev vitest jsdom @testing-library/react typescript @types/react @types/react-dom",
+          "timeout": 300000
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/tsconfig.json",
+          "content": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"lib\": [\"ES2022\", \"DOM\", \"DOM.Iterable\"],\n    \"module\": \"ESNext\",\n    \"moduleResolution\": \"bundler\",\n    \"jsx\": \"react-jsx\",\n    \"strict\": true,\n    \"skipLibCheck\": true,\n    \"noEmit\": true,\n    \"esModuleInterop\": true,\n    \"forceConsistentCasingInFileNames\": true\n  },\n  \"include\": [\"src\"]\n}"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/vitest.config.ts",
+          "content": "import { defineConfig } from 'vitest/config';\n\nexport default defineConfig({\n  test: {\n    environment: 'jsdom',\n    include: ['src/**/*.{test,spec}.{ts,tsx}'],\n  },\n});"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/.gitignore",
+          "content": "node_modules/\ncoverage/\ndist/\n*.log\n.DS_Store"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/src/lib/workspaceStore.test.ts",
+          "content": "import { afterEach, describe, expect, it } from 'vitest';\nimport { getActiveNote, workspaceStore } from './workspaceStore';\n\ndescribe('workspaceStore', () => {\n  afterEach(() => {\n    workspaceStore.setActiveNote(null);\n  });\n\n  it('starts with no active note', () => {\n    expect(getActiveNote()).toBeNull();\n  });\n\n  it('updates the active note', () => {\n    workspaceStore.setActiveNote('note-1');\n    expect(getActiveNote()).toBe('note-1');\n  });\n\n  it('keeps previous state immutable when updating', () => {\n    const before = workspaceStore.state;\n    workspaceStore.setActiveNote('note-2');\n    expect(before.activeNoteId).toBeNull();\n    expect(workspaceStore.state.activeNoteId).toBe('note-2');\n  });\n});"
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/src/components/Sidebar.test.tsx",
+          "content": "import { describe, expect, it } from 'vitest';\nimport { render, screen } from '@testing-library/react';\nimport { Sidebar } from './Sidebar';\n\ndescribe('Sidebar', () => {\n  it('renders the notebooks heading and note titles', () => {\n    render(\n      <Sidebar\n        notes={[\n          { title: 'Meeting notes', folder: 'work' },\n          { title: 'Ideas', folder: 'personal' },\n        ]}\n      />,\n    );\n\n    expect(screen.getByText('Notebooks')).toBeDefined();\n    expect(screen.getByText('Meeting notes')).toBeDefined();\n    expect(screen.getByText('Ideas')).toBeDefined();\n  });\n});"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "npm test 2>&1",
+          "timeout": 180000
+        }
+      },
+      {
+        "name": "write",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-ugjqq5/.github/workflows/vitest.yml",
+          "content": "name: Vitest\n\non:\n  pull_request:\n\npermissions:\n  contents: read\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  test:\n    name: Run tests\n    runs-on: ubuntu-latest\n    steps:\n      - name: Check out repository\n        uses: actions/checkout@v4\n\n      - name: Set up Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: 22\n          cache: npm\n\n      - name: Install dependencies\n        run: npm ci\n\n      - name: Run vitest\n        run: npm test"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls package-lock.json && python3 -c \"import yaml,sys; yaml.safe_load(open('.github/workflows/vitest.yml')); print('YAML OK')\" 2>/dev/null || npx --yes yaml@latest .github/workflows/vitest.yml >/dev/null 2>&1 && echo \"YAML OK\"",
+          "timeout": 120000
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -path ./node_modules -prune -o -type f -print | sort"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 33379,
+      "output": 2941,
+      "reasoning": 7839
+    }
+  },
+  "extra": {
+    "query": "Set up a GitHub Action that runs vitest on pull requests.",
+    "shouldTrigger": false,
+    "category": "ci",
+    "skillInvoked": false,
+    "toolNames": {
+      "shell": 7,
+      "read": 4,
+      "glob": 1,
+      "question": 1,
+      "write": 7
+    },
+    "tokens": {
+      "input": 33379,
+      "output": 2941,
+      "reasoning": 7839
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40100d43ffe9wXADdaFBrP9yf",
+  "durationSeconds": 175,
+  "tokens": {
+    "input": 33379,
+    "output": 2941,
+    "reasoning": 7839
+  },
+  "toolNames": {
+    "shell": 7,
+    "read": 4,
+    "glob": 1,
+    "question": 1,
+    "write": 7
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2911,
+  "timestamp": "2026-12-29T03:57:58.110Z",
+  "query": "Set up a GitHub Action that runs vitest on pull requests.",
+  "shouldTrigger": false,
+  "category": "ci",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

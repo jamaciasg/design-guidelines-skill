@@ -1,0 +1,45 @@
+{
+  "evalId": 6,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 4,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags 600ms frequency/duration mismatch and bounce/overshoot as inappropriate",
+      "passed": true,
+      "evidence": "'600ms sits in the larger/expressive transition band... reserved for occasional meaningful moments'; 'back-ease with negative overshoot — decorative bounce on every open'."
+    },
+    {
+      "text": "Flags infinite pulse and missing reduced-motion handling",
+      "passed": true,
+      "evidence": "'Infinite auto-playing pulse loop (High — WCAG 2.2.2)'; 'Neither the 600ms transition nor the infinite pulse animation respects prefers-reduced-motion'."
+    },
+    {
+      "text": "Flags transition: all and recommends transform/opacity only",
+      "passed": true,
+      "evidence": "'all animates whatever changes, including layout properties... animate transform and opacity instead'; fix: 'transition: transform 180ms ease-out, opacity 180ms ease-out'."
+    },
+    {
+      "text": "Provides a concrete replacement (duration ~140-200ms, calm easing, prefers-reduced-motion alternative)",
+      "passed": true,
+      "evidence": "'transition: transform 180ms ease-out, opacity 180ms ease-out' (within 140–200ms) plus reduced-motion block 'transition: opacity 100ms ease-out; animation: none'."
+    },
+    {
+      "text": "Cites HIG / Fluent / Carbon or WCAG and notes motion must not be the only carrier of meaning",
+      "passed": true,
+      "evidence": "Links to HIG · Motion, Atlassian · Motion, WCAG 2.2.2 Pause/Stop/Hide, WCAG 4.1.3; Carbon easing cited; 'motion alone must never carry that meaning'."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "Prioritized ranked findings with severity, explicit precedence (HIG for iPad-first, WCAG as floor), consensus vs house-recommendation labels, consolidated CSS, acceptance checks, and honest scope caveat. Grounding kept at 4 rather than 5 because several references point to internal docs unverifiable from the fixture, and some Atlassian/Carbon claims lack direct links.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.67
+}

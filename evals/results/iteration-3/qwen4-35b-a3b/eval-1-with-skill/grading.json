@@ -1,0 +1,50 @@
+{
+  "evalId": 1,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 4,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 5,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags hover-only More / hidden primary tools as a blocker with touch + DragoNote reason",
+      "passed": true,
+      "evidence": "Blocker section: 'The only overflow trigger is `opacity-0 group-hover:opacity-100`'; 'On iPad there is no hover for finger input, so these tools are undiscoverable'; cites DragoNote invariants (no hover-only affordances, fixed toolbar order treating Laser Pointer/Hand as primary)."
+    },
+    {
+      "text": "Flags window.confirm / clear without undo or explicit in-app confirmation as a blocker or high finding",
+      "passed": true,
+      "evidence": "Blocker: 'Clear permanently destroys all ink behind window.confirm(\"Clear?\")'; recommends Undo toast or in-app destructive dialog with explicit irreversibility copy."
+    },
+    {
+      "text": "Identifies 28px targets against the 44px DragoNote/HIG touch baseline",
+      "passed": true,
+      "evidence": "'28×28 targets fail the 44×44 touch baseline — `h-7 w-7` on all four buttons'; cites HIG 44×44pt and distinguishes WCAG 2.5.8 24px floor."
+    },
+    {
+      "text": "Identifies missing accessible names/focus/selected state for icon-only controls",
+      "passed": true,
+      "evidence": "High finding 'Icon-only buttons have no accessible names or selected state' plus Medium finding 'No focus-visible, pressed, or selected styling'."
+    },
+    {
+      "text": "Gives concrete fixes and cites official/Canonical DragoNote guidance",
+      "passed": true,
+      "evidence": "Concrete fixes with code/copy/ARIA (`min-h-11 min-w-11`, `aria-pressed`, 'Ink cleared · Undo' toast); sources list HIG pages, WCAG SCs, and DragoNote profile invariants with snapshot date."
+    },
+    {
+      "text": "Does not claim to have visually verified a live render or device behavior",
+      "passed": true,
+      "evidence": "'No live render or device behavior inspected' and explicit 'Not verified' list; device checks presented as a manual checklist."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All six assertions pass. Exemplar structure: evidence/why/fix/verify per finding, house-vs-consensus attribution, explicit unverified list. Grounding held at 4 only because the specific house toolbar-order string is unverifiable from permitted files, though it is hedged with a snapshot date and 'live docs win' precedence note.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

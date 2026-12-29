@@ -1,0 +1,75 @@
+{
+  "evalId": 8,
+  "evalName": "trigger-ai-ux",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40126ba4ffemNwVP4ozvfg18B",
+      "projectID": "627e9f3196ec2c54c4835d15b1adcc620ad4a3b3",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2044,
+        "output": 1184,
+        "reasoning": 352,
+        "cache": {
+          "read": 12672,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516348040,
+        "updated": 1798516389223,
+        "busy": 1798516348364,
+        "idle": 1798516389236
+      },
+      "title": "trigger 8: ai-ux",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-5i4eEP"
+      }
+    },
+    "toolCalls": [],
+    "tokens": {
+      "input": 2044,
+      "output": 1184,
+      "reasoning": 352
+    }
+  },
+  "extra": {
+    "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+    "shouldTrigger": true,
+    "category": "ai-ux",
+    "skillInvoked": false,
+    "toolNames": {},
+    "tokens": {
+      "input": 2044,
+      "output": 1184,
+      "reasoning": 352
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40126ba4ffemNwVP4ozvfg18B",
+  "durationSeconds": 41,
+  "tokens": {
+    "input": 2044,
+    "output": 1184,
+    "reasoning": 352
+  },
+  "toolNames": {},
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5175,
+  "timestamp": "2026-12-29T03:53:09.326Z",
+  "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+  "shouldTrigger": true,
+  "category": "ai-ux",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

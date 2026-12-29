@@ -48,14 +48,18 @@ const REQUIRED_FILES = [
   'references/systems/atlassian.md',
   'references/systems/wcag-2.2-aa.md',
   'references/profiles/dragonote.md',
+  'references/profiles/touch-first-tablet.md',
+  'references/profiles/dense-web-admin.md',
   'references/templates/design-spec.md',
   'references/templates/design-review.md',
   'references/templates/pattern-comparison.md',
   'references/templates/implementation-handoff.md',
+  'references/templates/house-profile-template.md',
   'examples/README.md',
   'evals/evals.json',
   'evals/trigger-evals.json',
   'evals/rubric.md',
+  'evals/claims-audit.md',
 ];
 const SOURCE_DOMAINS = [
   'https://developer.apple.com/design/human-interface-guidelines',

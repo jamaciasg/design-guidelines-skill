@@ -1,0 +1,27 @@
+{
+  "evalId": 1,
+  "evalName": "dragonote-toolbar-review",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d40319309ffeYarqv8g3B4qzJA",
+  "durationSeconds": 50,
+  "tokens": {
+    "input": 2600,
+    "output": 1451,
+    "reasoning": 1134
+  },
+  "toolNames": {
+    "read": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5373,
+  "timestamp": "2026-12-29T03:19:16.528Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

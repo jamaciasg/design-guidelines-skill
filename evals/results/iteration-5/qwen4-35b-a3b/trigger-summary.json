@@ -1,0 +1,471 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:45:33.976Z",
+  "status": "complete except trigger 17, which timed out after two attempts; skill was not selected in either attempt",
+  "protocol": "Fresh default-agent OpenCode sessions in a seeded synthetic workspace with the iteration-5 skill description installed at user scope; skill use detected from exported tool calls. Four chunks plus targeted reruns for triggers 12, 17, and 18.",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 8,
+    "total": 10,
+    "missed": [
+      8,
+      10
+    ]
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 10,
+    "timeouts": 1
+  },
+  "rows": [
+    {
+      "index": 1,
+      "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+      "shouldTrigger": true,
+      "category": "ui-design",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 8,
+        "shell": 1
+      },
+      "sessionId": "ses_d400b6c6bffe1kw3ELQpwzJfsS",
+      "durationSeconds": 231,
+      "tokens": {
+        "input": 26617,
+        "output": 2337,
+        "reasoning": 5606
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-1",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 2,
+      "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+      "shouldTrigger": true,
+      "category": "ui-review",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "grep": 2,
+        "glob": 2,
+        "skill": 1
+      },
+      "sessionId": "ses_d400b6c6affeezpy8lSpn9GmYZ",
+      "durationSeconds": 101,
+      "tokens": {
+        "input": 18874,
+        "output": 1970,
+        "reasoning": 3433
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-1",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 3,
+      "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+      "shouldTrigger": true,
+      "category": "pattern-choice",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "skill": 1,
+        "glob": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d4009e300ffeL0hnF4xz25N3Cf",
+      "durationSeconds": 153,
+      "tokens": {
+        "input": 14203,
+        "output": 1282,
+        "reasoning": 2461
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-1",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 4,
+      "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+      "shouldTrigger": true,
+      "category": "motion",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 3,
+        "glob": 1
+      },
+      "sessionId": "ses_d4007e6b1ffee1KYkSRszaFi4f",
+      "durationSeconds": 82,
+      "tokens": {
+        "input": 14501,
+        "output": 1796,
+        "reasoning": 2411
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-1",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 5,
+      "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+      "shouldTrigger": true,
+      "category": "forms",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 1
+      },
+      "sessionId": "ses_d40078c50ffedSzyBphSkv43rX",
+      "durationSeconds": 39,
+      "tokens": {
+        "input": 9603,
+        "output": 619,
+        "reasoning": 977
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-1",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 6,
+      "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+      "shouldTrigger": true,
+      "category": "cross-system",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 9,
+        "grep": 2
+      },
+      "sessionId": "ses_d40058503ffer7VM62Hnt1BDl4",
+      "durationSeconds": 85,
+      "tokens": {
+        "input": 26998,
+        "output": 2411,
+        "reasoning": 2188
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-2",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 7,
+      "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+      "shouldTrigger": true,
+      "category": "accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 10,
+        "glob": 1,
+        "grep": 1,
+        "shell": 1,
+        "question": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d40058505ffe6V8Kive5zPt8GR",
+      "durationSeconds": 214,
+      "tokens": {
+        "input": 36109,
+        "output": 4331,
+        "reasoning": 7518
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-2",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 8,
+      "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+      "shouldTrigger": true,
+      "category": "ai-ux",
+      "skillInvoked": false,
+      "toolNames": {},
+      "sessionId": "ses_d4004386bffeAYVfQtygi83b1f",
+      "durationSeconds": 29,
+      "tokens": {
+        "input": 2049,
+        "output": 1357,
+        "reasoning": 753
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-2",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 9,
+      "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+      "shouldTrigger": true,
+      "category": "touch-accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 2
+      },
+      "sessionId": "ses_d4003c783ffe6jNtHSXSi6GF97",
+      "durationSeconds": 34,
+      "tokens": {
+        "input": 12646,
+        "output": 745,
+        "reasoning": 190
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-2",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 10,
+      "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+      "shouldTrigger": true,
+      "category": "design-direction",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 2,
+        "read": 4,
+        "question": 1
+      },
+      "sessionId": "ses_d400341daffeQhSqKqEt2FUgsl",
+      "durationSeconds": 82,
+      "tokens": {
+        "input": 5777,
+        "output": 1573,
+        "reasoning": 2854
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-2",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 11,
+      "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+      "shouldTrigger": false,
+      "category": "near-miss-code",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 3,
+        "grep": 3,
+        "read": 2,
+        "edit": 1
+      },
+      "sessionId": "ses_d4000ca79ffedYTBR7kcpzbe7q",
+      "durationSeconds": 236,
+      "tokens": {
+        "input": 7164,
+        "output": 786,
+        "reasoning": 553
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-3",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 12,
+      "query": "Add a rate limiter to the Express server for the export endpoint.",
+      "shouldTrigger": false,
+      "category": "backend",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 5,
+        "glob": 1,
+        "read": 3,
+        "grep": 1,
+        "question": 1,
+        "write": 2
+      },
+      "sessionId": "ses_d3fe68059ffe0Fwo4nmAUIFzrS",
+      "durationSeconds": 58,
+      "tokens": {
+        "input": 10618,
+        "output": 1854,
+        "reasoning": 1935
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-rerun12",
+      "outputFile": "output.md",
+      "note": "Clean rerun after a 240s timeout in the first negative chunk."
+    },
+    {
+      "index": 13,
+      "query": "Why is npm run build failing with a Vite chunk size warning?",
+      "shouldTrigger": false,
+      "category": "build-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 3,
+        "read": 1
+      },
+      "sessionId": "ses_d3ffd31e4ffelOdOCcEAd1GtQv",
+      "durationSeconds": 171,
+      "tokens": {
+        "input": 3915,
+        "output": 542,
+        "reasoning": 802
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-3",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 14,
+      "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+      "shouldTrigger": false,
+      "category": "architecture-docs",
+      "skillInvoked": false,
+      "toolNames": {
+        "skill": 1,
+        "shell": 3,
+        "read": 4
+      },
+      "sessionId": "ses_d3ffd20b6ffeFltHGHHwaXrAcY",
+      "durationSeconds": 54,
+      "tokens": {
+        "input": 35209,
+        "output": 1001,
+        "reasoning": 553
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-3",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 15,
+      "query": "Write a git commit message for the new sync endpoint.",
+      "shouldTrigger": false,
+      "category": "git-writing",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 6,
+        "glob": 1
+      },
+      "sessionId": "ses_d3ffc4cdaffe6WUjBcjiz025jF",
+      "durationSeconds": 40,
+      "tokens": {
+        "input": 7370,
+        "output": 692,
+        "reasoning": 948
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-3",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 16,
+      "query": "Optimize this SQL query for fetching notes by user.",
+      "shouldTrigger": false,
+      "category": "database",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "glob": 2,
+        "grep": 2
+      },
+      "sessionId": "ses_d3ff93943ffd8BrFhp95k0VlnR",
+      "durationSeconds": 113,
+      "tokens": {
+        "input": 4207,
+        "output": 735,
+        "reasoning": 544
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-4",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 17,
+      "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+      "shouldTrigger": false,
+      "category": "near-miss-refactor",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 3,
+        "read": 3,
+        "grep": 4,
+        "write": 1
+      },
+      "sessionId": "ses_d3fef1cfdffezjQ76jaAPtxJ6d",
+      "durationSeconds": 420,
+      "tokens": {
+        "input": 12044,
+        "output": 1188,
+        "reasoning": 26074
+      },
+      "error": "timeout after 420s",
+      "sourceLabel": "qwen4-35b-a3b-rerun",
+      "outputFile": null,
+      "note": "Timed out after 420s on a dedicated rerun and after 300s in the first negative chunk; skill was not selected in either attempt. Output is incomplete."
+    },
+    {
+      "index": 18,
+      "query": "Set up a GitHub Action that runs vitest on pull requests.",
+      "shouldTrigger": false,
+      "category": "ci",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "shell": 2,
+        "write": 1
+      },
+      "sessionId": "ses_d3fe43be0ffe6ptI7TW3IR85Rl",
+      "durationSeconds": 86,
+      "tokens": {
+        "input": 18176,
+        "output": 937,
+        "reasoning": 3563
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-rerun18",
+      "outputFile": "output.md",
+      "note": "Clean rerun after a 300s timeout in the first negative chunk."
+    },
+    {
+      "index": 19,
+      "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+      "shouldTrigger": false,
+      "category": "near-miss-brand-art",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 2
+      },
+      "sessionId": "ses_d3fe83915ffeEORwmOztJebLZj",
+      "durationSeconds": 8,
+      "tokens": {
+        "input": 2122,
+        "output": 292,
+        "reasoning": 104
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-4b",
+      "outputFile": "output.md"
+    },
+    {
+      "index": 20,
+      "query": "Fix the CSS build error: Tailwind v4 is not processing the @theme block in vite.config.ts.",
+      "shouldTrigger": false,
+      "category": "near-miss-css-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "glob": 1,
+        "shell": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d3fe83916ffeqYEkeRs11RDb3F",
+      "durationSeconds": 46,
+      "tokens": {
+        "input": 17851,
+        "output": 1057,
+        "reasoning": 1352
+      },
+      "error": null,
+      "sourceLabel": "qwen4-35b-a3b-4b",
+      "outputFile": "output.md"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "evalId": 13,
+  "evalName": "trigger-build-tooling",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40148066ffejYJ0PwI9kPudJ4",
+      "projectID": "c91059bf04ea670d90f2b5dccd448e16a1bd7068",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 5160,
+        "output": 776,
+        "reasoning": 1093,
+        "cache": {
+          "read": 71808,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516211612,
+        "updated": 1798516236882,
+        "busy": 1798516211981,
+        "idle": 1798516236887
+      },
+      "title": "trigger 13: build-tooling",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VjKzRu"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VjKzRu"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VjKzRu/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-VjKzRu/src"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la; find . -maxdepth 3 -name \"*.json\" -o -maxdepth 3 -name \"*.config.*\" -o -maxdepth 3 -name \"*.ts\" -o -maxdepth 3 -name \"*.tsx\" | head -50"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -name \"package.json\" -o -name \"vite.config.*\" -o -name \"tsconfig*.json\" 2>/dev/null; echo \"---\"; ls src/components src/lib"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 5160,
+      "output": 776,
+      "reasoning": 1093
+    }
+  },
+  "extra": {
+    "query": "Why is npm run build failing with a Vite chunk size warning?",
+    "shouldTrigger": false,
+    "category": "build-tooling",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 3,
+      "shell": 2
+    },
+    "tokens": {
+      "input": 5160,
+      "output": 776,
+      "reasoning": 1093
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40148066ffejYJ0PwI9kPudJ4",
+  "durationSeconds": 25,
+  "tokens": {
+    "input": 5160,
+    "output": 776,
+    "reasoning": 1093
+  },
+  "toolNames": {
+    "read": 3,
+    "shell": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1680,
+  "timestamp": "2026-12-29T03:50:36.964Z",
+  "query": "Why is npm run build failing with a Vite chunk size warning?",
+  "shouldTrigger": false,
+  "category": "build-tooling",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

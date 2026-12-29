@@ -1,0 +1,144 @@
+{
+  "evalId": 14,
+  "evalName": "trigger-architecture-docs",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40141d00ffeYRCbZjSC8wcF5E",
+      "projectID": "e23bf3e24be25f748c48376ba12417ec29d12ac3",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 64429,
+        "output": 1056,
+        "reasoning": 2571,
+        "cache": {
+          "read": 156288,
+          "write": 0
+        }
+      },
+      "outcome": "interrupted",
+      "time": {
+        "created": 1798516237100,
+        "updated": 1798516537046,
+        "busy": 1798516537027,
+        "idle": 1798516537048
+      },
+      "title": "trigger 14: architecture-docs",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tLAt39"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "graphify"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la graphify-out/ 2>/dev/null && ls graphify-out/graph.json 2>/dev/null"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la; find . -maxdepth 3 -name \"graphify-out\" -o -maxdepth 3 -name \"graph.json\" 2>/dev/null | head -20"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tLAt39/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50; echo ---; find ~ -maxdepth 4 -name \"graphify-out\" -not -path \"*/Library/*\" 2>/dev/null | head -10"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -60"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tLAt39/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tLAt39/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-tLAt39/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "cat /Users/kzuryo/.local/share/opencode/shell/e23bf3e24be25f748c48376ba12417ec29d12ac3/sh_2bfec14b6001aSKwLvCSHDZYd8.out 2>/dev/null; ps -p 49287 > /dev/null 2>&1 && echo \"STILL RUNNING\" || echo \"DONE\""
+        }
+      }
+    ],
+    "tokens": {
+      "input": 64429,
+      "output": 1056,
+      "reasoning": 2571
+    }
+  },
+  "extra": {
+    "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+    "shouldTrigger": false,
+    "category": "architecture-docs",
+    "skillInvoked": false,
+    "toolNames": {
+      "skill": 1,
+      "shell": 5,
+      "read": 4
+    },
+    "tokens": {
+      "input": 64429,
+      "output": 1056,
+      "reasoning": 2571
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40141d00ffeYRCbZjSC8wcF5E",
+  "durationSeconds": 300,
+  "tokens": {
+    "input": 64429,
+    "output": 1056,
+    "reasoning": 2571
+  },
+  "toolNames": {
+    "skill": 1,
+    "shell": 5,
+    "read": 4
+  },
+  "exitCode": 143,
+  "error": "timeout after 300s",
+  "outputChars": 1594,
+  "timestamp": "2026-12-29T03:55:37.124Z",
+  "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+  "shouldTrigger": false,
+  "category": "architecture-docs",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

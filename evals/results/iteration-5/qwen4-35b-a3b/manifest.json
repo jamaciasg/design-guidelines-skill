@@ -1,0 +1,11 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b",
+  "iteration": "iteration-5",
+  "mode": "trigger",
+  "startedAt": "2026-12-29T04:45:33.976Z",
+  "opencodeVersion": "opencode v2.5.1",
+  "skillInstall": "iteration-5 description installed at user scope before the run",
+  "protocol": "Fresh default-agent OpenCode sessions in a seeded synthetic workspace with the iteration-5 skill description installed at user scope; skill use detected from exported tool calls. Four chunks plus targeted reruns for triggers 12, 17, and 18.",
+  "notes": "Assembled from chunk labels qwen4-35b-a3b-1, qwen4-35b-a3b-2, qwen4-35b-a3b-3, qwen4-35b-a3b-rerun12, qwen4-35b-a3b-4, qwen4-35b-a3b-rerun, qwen4-35b-a3b-rerun18, qwen4-35b-a3b-4b"
+}

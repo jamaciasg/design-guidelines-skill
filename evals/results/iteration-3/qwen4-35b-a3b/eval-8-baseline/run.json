@@ -1,0 +1,25 @@
+{
+  "evalId": 8,
+  "evalName": "dense-table-ipad",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d40294814ffe7igckOKOyquvXX",
+  "durationSeconds": 50,
+  "tokens": {
+    "input": 2157,
+    "output": 1876,
+    "reasoning": 2435
+  },
+  "toolNames": {},
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6693,
+  "timestamp": "2026-12-29T03:28:19.863Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

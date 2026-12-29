@@ -1,0 +1,28 @@
+{
+  "evalId": 6,
+  "evalName": "motion-review",
+  "configuration": "with-skill",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "skill repository root",
+    "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+  },
+  "sessionId": "ses_d402cdbc5ffeJ4YF001rh1aash",
+  "durationSeconds": 44,
+  "tokens": {
+    "input": 13645,
+    "output": 1574,
+    "reasoning": 726
+  },
+  "toolNames": {
+    "read": 4,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5374,
+  "timestamp": "2026-12-29T03:24:18.906Z",
+  "workspace": "skill repository root",
+  "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+}

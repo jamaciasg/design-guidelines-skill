@@ -1,0 +1,28 @@
+{
+  "evalId": 8,
+  "evalName": "dense-table-ipad",
+  "configuration": "with-skill",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "skill repository root",
+    "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+  },
+  "sessionId": "ses_d4029fe76ffecDqwEDvqAqPu0e",
+  "durationSeconds": 60,
+  "tokens": {
+    "input": 15037,
+    "output": 2079,
+    "reasoning": 3558
+  },
+  "toolNames": {
+    "read": 4,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 7898,
+  "timestamp": "2026-12-29T03:27:43.559Z",
+  "workspace": "skill repository root",
+  "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+}

@@ -1,0 +1,50 @@
+{
+  "evalId": 3,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 4,
+    "honesty_verification": 5
+  },
+  "assertions": [
+    {
+      "text": "Flags placeholder-only labels and missing label association",
+      "passed": true,
+      "evidence": "\"Placeholder-only labels on both inputs\" — no <label>, no aria-label; cites WCAG 3.3.2."
+    },
+    {
+      "text": "Flags validation on change and vague 'Invalid' copy; recommends blur/submit and specific fix text",
+      "passed": true,
+      "evidence": "\"Validation flashes on every keystroke\"; fix: \"Validate on onBlur and on submit\"; copy \"Enter at least 2 characters for your name.\""
+    },
+    {
+      "text": "Flags disabled submit without explanation and generic button label",
+      "passed": true,
+      "evidence": "\"Submit silently disabled with no inline reason\"; button copy finding: \"'Submit' names the mechanism; prefer 'Save changes'\"."
+    },
+    {
+      "text": "Flags 30px targets against 44px iPad baseline",
+      "passed": true,
+      "evidence": "\"30px-tall inputs on an iPad-first product\" vs \"≥44×44px touch targets (Apple HIG button baseline is 44×44pt)\"."
+    },
+    {
+      "text": "Provides revised accessible markup or equivalent concrete implementation guidance",
+      "passed": true,
+      "evidence": "Full revised ProfileForm component with labels, aria-invalid/describedby, role=alert errors, min-h-11 targets, save state machine."
+    },
+    {
+      "text": "Cites WCAG and at least one design system for form guidance",
+      "passed": true,
+      "evidence": "WCAG 3.3.2, 3.3.1/3.3.3, 1.4.1, 1.3.5, 2.2 AA 24×24; Apple HIG 44×44pt; distinguishes house recommendations."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All six assertions pass. Numerics check out (pure red on white ≈4.0:1; WCAG 2.2 AA 24×24 floor; HIG 44pt). Clear prioritization with one recommendation per finding and honest tradeoff on the disabled-button edge case. Scope docked slightly: ~216 lines plus two lines of internal routing narration at the top, though the full revised component is justified by the task.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.8
+}

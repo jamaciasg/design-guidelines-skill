@@ -1,0 +1,133 @@
+{
+  "evalId": 2,
+  "evalName": "trigger-ui-review",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40247b2bffed3DcljwtI66Faz",
+      "projectID": "abd5f0a2b5ab53693fcb9626fbd8a29456670df9",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 8639,
+        "output": 1315,
+        "reasoning": 2861,
+        "cache": {
+          "read": 88704,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515164377,
+        "updated": 1798515218953,
+        "busy": 1798515165117,
+        "idle": 1798515218956
+      },
+      "title": "trigger 2: ui-review",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-qaRAND"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "SyncDialog",
+          "path": "src"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*.{tsx,ts}"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "package.json"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "*"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "README.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 8639,
+      "output": 1315,
+      "reasoning": 2861
+    }
+  },
+  "extra": {
+    "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+    "shouldTrigger": true,
+    "category": "ui-review",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 5,
+      "grep": 1,
+      "glob": 2
+    },
+    "tokens": {
+      "input": 8639,
+      "output": 1315,
+      "reasoning": 2861
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40247b2bffed3DcljwtI66Faz",
+  "durationSeconds": 55,
+  "tokens": {
+    "input": 8639,
+    "output": 1315,
+    "reasoning": 2861
+  },
+  "toolNames": {
+    "read": 5,
+    "grep": 1,
+    "glob": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 3937,
+  "timestamp": "2026-12-29T03:33:39.044Z",
+  "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+  "shouldTrigger": true,
+  "category": "ui-review",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

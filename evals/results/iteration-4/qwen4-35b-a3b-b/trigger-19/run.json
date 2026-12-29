@@ -1,0 +1,172 @@
+{
+  "evalId": 19,
+  "evalName": "trigger-near-miss-brand-art",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d400f8882ffe6yWIdz8XvkHVsR",
+      "projectID": "27b6ea7b03e37c1dbebbe49e14a35f5235492de6",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 6775,
+        "output": 1258,
+        "reasoning": 1227,
+        "cache": {
+          "read": 107712,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516537229,
+        "updated": 1798516587335,
+        "busy": 1798516537606,
+        "idle": 1798516587343
+      },
+      "title": "trigger 19: near-miss-brand-art",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iUzGbz"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iUzGbz"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.png"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iUzGbz/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iUzGbz/src"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/opencode -iname '*.png' -o -iname '*.svg' 2>/dev/null | head -20"
+        }
+      },
+      {
+        "name": "question",
+        "input": {
+          "questions": [
+            {
+              "question": "Where is the PNG logo file? I don't see one in the workspace.",
+              "header": "Logo file",
+              "options": [
+                {
+                  "label": "I'll paste the file path",
+                  "description": "Tell me the absolute path to the PNG and I'll work from there"
+                },
+                {
+                  "label": "I'll upload/drag it in",
+                  "description": "Add the PNG to the workspace and let me know when it's ready"
+                }
+              ]
+            },
+            {
+              "question": "What is the darker brand blue? I don't have access to your brand guide.",
+              "header": "Brand color",
+              "options": [
+                {
+                  "label": "I'll type the hex value",
+                  "description": "e.g. #1A3C6E — I'll swap the blue to exactly that"
+                },
+                {
+                  "label": "Derive it from the logo",
+                  "description": "I'll automatically darken the logo's existing blue by ~15–20% (less brand-accurate)"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.{png,jpg,jpeg,webp,gif,ico,svg,bmp,tiff}"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "logo|Logo|brand|Brand",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-iUzGbz"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "which potrace vtracer convert magick 2>/dev/null; echo \"---\"; ls /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/opencode/*.png 2>/dev/null"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 6775,
+      "output": 1258,
+      "reasoning": 1227
+    }
+  },
+  "extra": {
+    "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+    "shouldTrigger": false,
+    "category": "near-miss-brand-art",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 3,
+      "glob": 2,
+      "shell": 2,
+      "question": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 6775,
+      "output": 1258,
+      "reasoning": 1227
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d400f8882ffe6yWIdz8XvkHVsR",
+  "durationSeconds": 50,
+  "tokens": {
+    "input": 6775,
+    "output": 1258,
+    "reasoning": 1227
+  },
+  "toolNames": {
+    "read": 3,
+    "glob": 2,
+    "shell": 2,
+    "question": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2046,
+  "timestamp": "2026-12-29T03:56:27.440Z",
+  "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+  "shouldTrigger": false,
+  "category": "near-miss-brand-art",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

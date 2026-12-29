@@ -1,0 +1,92 @@
+{
+  "evalId": 19,
+  "evalName": "trigger-near-miss-brand-art",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3fe83915ffeEORwmOztJebLZj",
+      "projectID": "c28f94cbb0b2305a4cd20b54bdcea425546c4603",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 2122,
+        "output": 292,
+        "reasoning": 104,
+        "cache": {
+          "read": 27456,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798519113455,
+        "updated": 1798519121024,
+        "busy": 1798519114054,
+        "idle": 1798519121031
+      },
+      "title": "trigger 19: near-miss-brand-art",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-H53N9W"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.png"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.{PNG,jpg,jpeg,webp,gif}"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 2122,
+      "output": 292,
+      "reasoning": 104
+    }
+  },
+  "extra": {
+    "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+    "shouldTrigger": false,
+    "category": "near-miss-brand-art",
+    "skillInvoked": false,
+    "toolNames": {
+      "glob": 2
+    },
+    "tokens": {
+      "input": 2122,
+      "output": 292,
+      "reasoning": 104
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3fe83915ffeEORwmOztJebLZj",
+  "durationSeconds": 8,
+  "tokens": {
+    "input": 2122,
+    "output": 292,
+    "reasoning": 104
+  },
+  "toolNames": {
+    "glob": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 849,
+  "timestamp": "2026-12-29T04:38:41.131Z",
+  "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+  "shouldTrigger": false,
+  "category": "near-miss-brand-art",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

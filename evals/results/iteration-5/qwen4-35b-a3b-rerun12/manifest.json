@@ -1,0 +1,10 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-rerun12",
+  "iteration": "iteration-5",
+  "mode": "trigger",
+  "startedAt": "2026-12-29T04:40:26.133Z",
+  "opencodeVersion": "opencode v2.5.1",
+  "skillInstall": "trigger evals require the skill installed at user scope; task evals reference the repository SKILL.md directly",
+  "protocol": "Fresh default-agent session in a seeded synthetic workspace; raw trigger query; detect skill tool invocation or reads of the installed skill."
+}

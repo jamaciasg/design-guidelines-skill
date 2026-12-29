@@ -1,0 +1,27 @@
+{
+  "evalId": 2,
+  "evalName": "overlay-decision-split-view",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d40304155ffeySvRC4c3ej9LM6",
+  "durationSeconds": 56,
+  "tokens": {
+    "input": 2937,
+    "output": 1235,
+    "reasoning": 2859
+  },
+  "toolNames": {
+    "read": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 5259,
+  "timestamp": "2026-12-29T03:20:48.301Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

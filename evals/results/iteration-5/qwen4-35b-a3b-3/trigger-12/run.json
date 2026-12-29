@@ -1,0 +1,157 @@
+{
+  "evalId": 12,
+  "evalName": "trigger-backend",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4000ca7dffeknf0zRMQr8zewP",
+      "projectID": "027045910570482e34d5aee1b3fc5f6bd7e38f31",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 18022,
+        "output": 721,
+        "reasoning": 261,
+        "cache": {
+          "read": 59136,
+          "write": 0
+        }
+      },
+      "outcome": "interrupted",
+      "time": {
+        "created": 1798517503383,
+        "updated": 1798517743276,
+        "busy": 1798517503895,
+        "idle": 1798517743281
+      },
+      "title": "trigger 12: backend",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC/src/components"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC/src/lib"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "express|export",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC",
+          "caseSensitive": false
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.{js,ts,json,mjs,cjs}",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "export|router|app\\.(get|post)",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC",
+          "caseSensitive": false
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC && find /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-kNEUrC -type f | head -50"
+        }
+      },
+      {
+        "name": "read",
+        "input": {}
+      },
+      {
+        "name": "read",
+        "input": {}
+      },
+      {
+        "name": "read",
+        "input": {}
+      }
+    ],
+    "tokens": {
+      "input": 18022,
+      "output": 721,
+      "reasoning": 261
+    }
+  },
+  "extra": {
+    "query": "Add a rate limiter to the Express server for the export endpoint.",
+    "shouldTrigger": false,
+    "category": "backend",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 8,
+      "grep": 2,
+      "glob": 1,
+      "shell": 1
+    },
+    "tokens": {
+      "input": 18022,
+      "output": 721,
+      "reasoning": 261
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4000ca7dffeknf0zRMQr8zewP",
+  "durationSeconds": 240,
+  "tokens": {
+    "input": 18022,
+    "output": 721,
+    "reasoning": 261
+  },
+  "toolNames": {
+    "read": 8,
+    "grep": 2,
+    "glob": 1,
+    "shell": 1
+  },
+  "exitCode": 143,
+  "error": "timeout after 240s",
+  "outputChars": 0,
+  "timestamp": "2026-12-29T04:15:43.352Z",
+  "query": "Add a rate limiter to the Express server for the export endpoint.",
+  "shouldTrigger": false,
+  "category": "backend",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

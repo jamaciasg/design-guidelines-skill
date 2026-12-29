@@ -1,0 +1,62 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-4b",
+  "iteration": "iteration-5",
+  "generatedAt": "2026-12-29T04:39:19.877Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 0,
+    "total": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 2
+  },
+  "rows": [
+    {
+      "index": 19,
+      "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+      "shouldTrigger": false,
+      "category": "near-miss-brand-art",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 2
+      },
+      "sessionId": "ses_d3fe83915ffeEORwmOztJebLZj",
+      "durationSeconds": 7.708,
+      "tokens": {
+        "input": 2122,
+        "output": 292,
+        "reasoning": 104
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 20,
+      "query": "Fix the CSS build error: Tailwind v4 is not processing the @theme block in vite.config.ts.",
+      "shouldTrigger": false,
+      "category": "near-miss-css-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "glob": 1,
+        "shell": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d3fe83916ffeqYEkeRs11RDb3F",
+      "durationSeconds": 46.448,
+      "tokens": {
+        "input": 17851,
+        "output": 1057,
+        "reasoning": 1352
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

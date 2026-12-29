@@ -1,0 +1,364 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b",
+  "iteration": "iteration-3",
+  "generatedAt": "2026-12-29T03:48:06.623Z",
+  "status": "incomplete — command timed out after 16 of 20 queries; triggers 17-20 were not run",
+  "protocol": "Fresh default-agent OpenCode sessions in a seeded synthetic workspace with the pre-v1.0.0 skill description installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 8,
+    "totalCompleted": 10,
+    "totalDefined": 10,
+    "notRun": 0
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "totalCompleted": 6,
+    "totalDefined": 10,
+    "notRun": 4
+  },
+  "rows": [
+    {
+      "index": 1,
+      "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+      "shouldTrigger": true,
+      "category": "ui-design",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 7,
+        "glob": 1,
+        "question": 1,
+        "skill": 1,
+        "grep": 1,
+        "write": 1
+      },
+      "sessionId": "ses_d40247b2affeEeG1XqAhBzOicN",
+      "durationSeconds": 137,
+      "tokens": {
+        "input": 21961,
+        "output": 4632,
+        "reasoning": 3497
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 2,
+      "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+      "shouldTrigger": true,
+      "category": "ui-review",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 5,
+        "grep": 1,
+        "glob": 2
+      },
+      "sessionId": "ses_d40247b2bffed3DcljwtI66Faz",
+      "durationSeconds": 55,
+      "tokens": {
+        "input": 8639,
+        "output": 1315,
+        "reasoning": 2861
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 3,
+      "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+      "shouldTrigger": true,
+      "category": "pattern-choice",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 9
+      },
+      "sessionId": "ses_d4023a541ffeurpvLagYUcEH87",
+      "durationSeconds": 43,
+      "tokens": {
+        "input": 20464,
+        "output": 1072,
+        "reasoning": 1742
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 4,
+      "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+      "shouldTrigger": true,
+      "category": "motion",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 7,
+        "skill": 1,
+        "glob": 1
+      },
+      "sessionId": "ses_d4022fcf5ffe14qxo0f1HdJ4zi",
+      "durationSeconds": 97,
+      "tokens": {
+        "input": 14773,
+        "output": 2044,
+        "reasoning": 2259
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 5,
+      "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+      "shouldTrigger": true,
+      "category": "forms",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 2
+      },
+      "sessionId": "ses_d40226211ffe7srv9J24XPwUvg",
+      "durationSeconds": 19,
+      "tokens": {
+        "input": 12090,
+        "output": 625,
+        "reasoning": 494
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 6,
+      "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+      "shouldTrigger": true,
+      "category": "cross-system",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 4,
+        "grep": 3
+      },
+      "sessionId": "ses_d402215a2ffer2h8zjN0kGD7H7",
+      "durationSeconds": 84,
+      "tokens": {
+        "input": 18193,
+        "output": 1929,
+        "reasoning": 1607
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 7,
+      "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+      "shouldTrigger": true,
+      "category": "accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "glob": 1,
+        "grep": 1,
+        "shell": 1,
+        "question": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d40217fceffeOyaIFHGFf8WjiR",
+      "durationSeconds": 106,
+      "tokens": {
+        "input": 15697,
+        "output": 2081,
+        "reasoning": 2794
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 8,
+      "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+      "shouldTrigger": true,
+      "category": "ai-ux",
+      "skillInvoked": false,
+      "toolNames": {},
+      "sessionId": "ses_d4020cd22ffeYKjZOBqywCRN6B",
+      "durationSeconds": 63,
+      "tokens": {
+        "input": 14680,
+        "output": 1809,
+        "reasoning": 1955
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 9,
+      "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+      "shouldTrigger": true,
+      "category": "touch-accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 2
+      },
+      "sessionId": "ses_d401fe079ffesjGjBLpaD0Pwdr",
+      "durationSeconds": 34,
+      "tokens": {
+        "input": 13865,
+        "output": 710,
+        "reasoning": 646
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 10,
+      "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+      "shouldTrigger": true,
+      "category": "design-direction",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 8,
+        "glob": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d401fd73dffeJ6SuzzKYsFKkCQ",
+      "durationSeconds": 102,
+      "tokens": {
+        "input": 16957,
+        "output": 1395,
+        "reasoning": 3396
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 11,
+      "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+      "shouldTrigger": false,
+      "category": "near-miss-code",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 1,
+        "grep": 2,
+        "read": 2,
+        "edit": 1,
+        "shell": 2
+      },
+      "sessionId": "ses_d401f5d25ffec437eBsz1gnTb3",
+      "durationSeconds": 32,
+      "tokens": {
+        "input": 10661,
+        "output": 821,
+        "reasoning": 588
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 12,
+      "query": "Add a rate limiter to the Express server for the export endpoint.",
+      "shouldTrigger": false,
+      "category": "backend",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 3,
+        "read": 1,
+        "grep": 1,
+        "question": 1
+      },
+      "sessionId": "ses_d401edf57ffejkNSP89704dWp0",
+      "durationSeconds": 79,
+      "tokens": {
+        "input": 7267,
+        "output": 1023,
+        "reasoning": 1221
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 13,
+      "query": "Why is npm run build failing with a Vite chunk size warning?",
+      "shouldTrigger": false,
+      "category": "build-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 2,
+        "glob": 1,
+        "shell": 1
+      },
+      "sessionId": "ses_d401e4966ffeoxOHC41yYbOItE",
+      "durationSeconds": 69,
+      "tokens": {
+        "input": 6259,
+        "output": 824,
+        "reasoning": 1250
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 14,
+      "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+      "shouldTrigger": false,
+      "category": "architecture-docs",
+      "skillInvoked": false,
+      "toolNames": {
+        "skill": 1,
+        "shell": 14,
+        "read": 1
+      },
+      "sessionId": "ses_d401da8eaffejXhliebJad1bzR",
+      "durationSeconds": 144,
+      "tokens": {
+        "input": 63627,
+        "output": 2933,
+        "reasoning": 3806
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 15,
+      "query": "Write a git commit message for the new sync endpoint.",
+      "shouldTrigger": false,
+      "category": "git-writing",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 5,
+        "glob": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d401d3c7dffebYJWZzXp0NUV2r",
+      "durationSeconds": 19,
+      "tokens": {
+        "input": 5196,
+        "output": 720,
+        "reasoning": 560
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 16,
+      "query": "Optimize this SQL query for fetching notes by user.",
+      "shouldTrigger": false,
+      "category": "database",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 2,
+        "read": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d401cf159ffe27GzG1i6B4lLw3",
+      "durationSeconds": 29,
+      "tokens": {
+        "input": 3459,
+        "output": 630,
+        "reasoning": 285
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

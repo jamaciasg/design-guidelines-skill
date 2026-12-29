@@ -1,0 +1,6 @@
+You are an independent evaluation session, read-only. Do not modify any files.
+Read /Users/kzuryo/Documents/GitHub/design-guidelines-skill/SKILL.md first and follow its routing to the references it points to.
+Then answer the user request below. Return ONLY the final answer as Markdown (no meta commentary about the evaluation).
+
+USER REQUEST:
+We need to show a 12-column table of notes with sync status, word count, last edited, tags, and checkbox selection in DragoNote on iPad (including split view) and desktop web. Design the responsive strategy, selection/bulk actions, and empty/error/loading states. Keep it practical.

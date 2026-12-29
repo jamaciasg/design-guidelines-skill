@@ -36,15 +36,28 @@
 
 ## Profiles and examples
 
+- [60-second demo](DEMO.md)
 - [DragoNote profile](references/profiles/dragonote.md)
+- [Illustrative touch-first tablet profile](references/profiles/touch-first-tablet.md)
+- [Illustrative dense web admin profile](references/profiles/dense-web-admin.md)
 - [Examples index](examples/README.md)
 - [Toolbar review example](examples/01-dragonote-toolbar-review.md)
 - [Overlay decision example](examples/02-overlay-decision-split-view.md)
 - [AI feature spec example](examples/06-ai-feature-spec.md)
+- [Responsive data table example](examples/07-data-table-responsive.md)
+- [Cross-system target sizes example](examples/10-cross-system-target-sizes.md)
+- [AI wait, cancel, and error states example](examples/12-ai-wait-cancel-errors.md)
 
 ## Templates
 
+- [House profile template](references/templates/house-profile-template.md)
 - [Design spec](references/templates/design-spec.md)
 - [Design review](references/templates/design-review.md)
 - [Pattern comparison](references/templates/pattern-comparison.md)
 - [Implementation handoff](references/templates/implementation-handoff.md)
+
+## Evaluation
+
+- [Evaluation guide](evals/README.md)
+- [Claims audit](evals/claims-audit.md)
+- [Executed results](evals/results/README.md)

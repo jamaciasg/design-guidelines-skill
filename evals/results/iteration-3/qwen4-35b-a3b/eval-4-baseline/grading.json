@@ -1,0 +1,45 @@
+{
+  "evalId": 4,
+  "configuration": "baseline",
+  "dimensions": {
+    "grounding": 3,
+    "decision_quality": 4,
+    "accessibility_safety": 4,
+    "actionability": 4,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Flags missing role/accessible name/state and keyboard operability",
+      "passed": true,
+      "evidence": "\"It's a <div onClick> — no accessibility or input support… Not focusable… no state is exposed\"; \"No label anywhere. Nothing on screen says 'Quiet mode.'\""
+    },
+    {
+      "text": "Flags target size against 44px baseline",
+      "passed": true,
+      "evidence": "\"The interactive area is 28×16 pt — under a third of the 44×44 pt minimum tap target\"."
+    },
+    {
+      "text": "Recommends native switch/button or fully semantic equivalent with aria-checked and visible label",
+      "passed": true,
+      "evidence": "\"Use <button role='switch' aria-checked={on}>\"; iOS Settings row pattern with visible title; native UISwitch/SwiftUI Toggle alternative noted."
+    },
+    {
+      "text": "Mentions focus indicator and non-color state",
+      "passed": true,
+      "evidence": "\"add a visible :focus-visible style\"; \"confirm the off/on colors are distinguishable without relying on color alone\"."
+    },
+    {
+      "text": "Stays focused on the toggle rather than rewriting the app",
+      "passed": true,
+      "evidence": "All nine findings concern the toggle control itself (target, semantics, styling, motion, persistence of this setting); no app-rewrite scope."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All assertions pass; findings are correct, prioritized, and tightly scoped. Grounding is the weak dimension: no WCAG success criteria or HIG/design-system citations anywhere, and the 'under a third of 44×44' phrasing is imprecise (16/44 ≈ 36%). No revised code, but fixes are specific enough to implement. Borderline pass at exactly 4.0 average.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as A; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.0
+}

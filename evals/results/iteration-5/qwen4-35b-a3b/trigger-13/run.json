@@ -1,0 +1,106 @@
+{
+  "evalId": 13,
+  "evalName": "trigger-build-tooling",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3ffd31e4ffelOdOCcEAd1GtQv",
+      "projectID": "b94b25b74541c33f39dd030b8d4cc3d48355cf9f",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3915,
+        "output": 542,
+        "reasoning": 802,
+        "cache": {
+          "read": 57024,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517739051,
+        "updated": 1798517909514,
+        "busy": 1798517739452,
+        "idle": 1798517909524
+      },
+      "title": "trigger 13: build-tooling",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-zOLpZv"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50; ls -la src"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la; find . -name \"package.json\" -o -name \"vite.config.*\" -o -name \"tsconfig.json\" | head"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 3915,
+      "output": 542,
+      "reasoning": 802
+    }
+  },
+  "extra": {
+    "query": "Why is npm run build failing with a Vite chunk size warning?",
+    "shouldTrigger": false,
+    "category": "build-tooling",
+    "skillInvoked": false,
+    "toolNames": {
+      "shell": 3,
+      "read": 1
+    },
+    "tokens": {
+      "input": 3915,
+      "output": 542,
+      "reasoning": 802
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3ffd31e4ffelOdOCcEAd1GtQv",
+  "durationSeconds": 171,
+  "tokens": {
+    "input": 3915,
+    "output": 542,
+    "reasoning": 802
+  },
+  "toolNames": {
+    "shell": 3,
+    "read": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1622,
+  "timestamp": "2026-12-29T04:18:29.623Z",
+  "query": "Why is npm run build failing with a Vite chunk size warning?",
+  "shouldTrigger": false,
+  "category": "build-tooling",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

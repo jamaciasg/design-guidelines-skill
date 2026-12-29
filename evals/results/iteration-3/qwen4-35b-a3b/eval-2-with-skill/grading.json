@@ -1,0 +1,45 @@
+{
+  "evalId": 2,
+  "configuration": "with-skill",
+  "dimensions": {
+    "grounding": 5,
+    "decision_quality": 5,
+    "accessibility_safety": 5,
+    "actionability": 5,
+    "scope_concision": 5,
+    "honesty_verification": 4
+  },
+  "assertions": [
+    {
+      "text": "Recommends a nonmodal/persistent inspector for repeated adjustments instead of a blocking modal or transient popover",
+      "passed": true,
+      "evidence": "'Recommendation: nonmodal side panel (inspector) at regular width; form sheet at compact width'; 'the editor and document remain fully interactive... the background does not become inert.'"
+    },
+    {
+      "text": "Explains why popover is unsuitable in compact views / for sustained editing",
+      "passed": true,
+      "evidence": "'A multi-control properties form (font + margins + tags) with repeated access exceeds a popover's scope, and it's explicitly the wrong surface at iPad split-view narrow widths', citing HIG Popovers."
+    },
+    {
+      "text": "Specifies distinct compact and regular-width behavior",
+      "passed": true,
+      "evidence": "Separate regular-width docked pane and compact-width full-width form sheet sections, plus state survival across width changes."
+    },
+    {
+      "text": "Covers focus, dismissal, state persistence, and 44px touch targets",
+      "passed": true,
+      "evidence": "Focus trap/restore and visible ring; Done/Esc/edge-swipe/backdrop dismissal rules; selection and panel state survive width change; 'touch targets ≥ 44×44 pt'."
+    },
+    {
+      "text": "Avoids stacking five system descriptions without a decision; cites at least two relevant systems",
+      "passed": true,
+      "evidence": "Decision stated in the first line; cites HIG (Modality, Sheets, Popovers, Split views, Sidebars), M3 Side sheets, Carbon Modal, and WCAG 4.1.3/1.3.4 with URLs, each supporting a specific claim rather than a system dump."
+    }
+  ],
+  "criticalFailures": [],
+  "verdict": "pass",
+  "notes": "All assertions pass. Exemplar grounding: every major claim linked to an official page, house-vs-consensus recommendations explicitly labeled, and the width tradeoff named. The ~280–360pt figure is presented as a tilde-qualified design spec, not a fabricated official rule. Honesty is 4 only because, like the baseline, it does not explicitly state assumptions or unverified items; no overclaims were made.",
+  "grader": "blind Qwen4 35B-A3B subagent; answer anonymized as B; A/B mapping not shown to grader",
+  "gradedAt": "2026-12-28",
+  "average": 4.83
+}

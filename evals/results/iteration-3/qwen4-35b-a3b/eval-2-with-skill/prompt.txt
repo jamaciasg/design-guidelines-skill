@@ -1,0 +1,6 @@
+You are an independent evaluation session, read-only. Do not modify any files.
+Read /Users/kzuryo/Documents/GitHub/design-guidelines-skill/SKILL.md first and follow its routing to the references it points to.
+Then answer the user request below. Return ONLY the final answer as Markdown (no meta commentary about the evaluation).
+
+USER REQUEST:
+In an iPad split-view document editor, we need a note-properties inspector with font, margins, and tags that users adjust repeatedly while editing. Should it be a modal sheet, a nonmodal sheet/side panel, a popover, or a dialog? Recommend one and specify compact vs regular pane behavior, focus, dismissal, and accessibility.

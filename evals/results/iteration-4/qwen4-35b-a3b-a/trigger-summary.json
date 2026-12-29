@@ -1,0 +1,229 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-a",
+  "iteration": "iteration-4",
+  "generatedAt": "2026-12-29T03:54:09.946Z",
+  "protocol": "fresh default-agent OpenCode sessions in a seeded synthetic workspace with the skill installed at user scope; skill use detected from exported tool calls",
+  "thresholds": {
+    "positiveTarget": ">= 9/10",
+    "negativeTarget": "<= 1/10 false triggers"
+  },
+  "positive": {
+    "triggered": 7,
+    "total": 10
+  },
+  "negative": {
+    "falselyTriggered": 0,
+    "total": 0
+  },
+  "rows": [
+    {
+      "index": 1,
+      "query": "Our iPad writing toolbar feels cramped and people keep mis-tapping the eraser — can you rethink the layout and controls?",
+      "shouldTrigger": true,
+      "category": "ui-design",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 10,
+        "skill": 1,
+        "shell": 1,
+        "write": 1
+      },
+      "sessionId": "ses_d401744c1ffeCKIoKidg3rLqNj",
+      "durationSeconds": 202.979,
+      "tokens": {
+        "input": 36722,
+        "output": 4668,
+        "reasoning": 12008
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 2,
+      "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+      "shouldTrigger": true,
+      "category": "ui-review",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "grep": 1,
+        "glob": 1
+      },
+      "sessionId": "ses_d401744c2ffe9vu0HB5pQ5isid",
+      "durationSeconds": 146.1,
+      "tokens": {
+        "input": 19611,
+        "output": 1383,
+        "reasoning": 7161
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 3,
+      "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+      "shouldTrigger": true,
+      "category": "pattern-choice",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 7,
+        "skill": 1,
+        "shell": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d401509e4ffeMejr2W6RH3N4Sd",
+      "durationSeconds": 53.282,
+      "tokens": {
+        "input": 14914,
+        "output": 1369,
+        "reasoning": 1798
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 4,
+      "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+      "shouldTrigger": true,
+      "category": "motion",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 5,
+        "glob": 1,
+        "write": 1
+      },
+      "sessionId": "ses_d40143979ffezJTZ4X0LV5920k",
+      "durationSeconds": 75.703,
+      "tokens": {
+        "input": 5977,
+        "output": 2881,
+        "reasoning": 2533
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 5,
+      "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+      "shouldTrigger": true,
+      "category": "forms",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 6,
+        "shell": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d40142bb8ffeNGUxWAi6rA4gDE",
+      "durationSeconds": 50.333,
+      "tokens": {
+        "input": 13092,
+        "output": 1074,
+        "reasoning": 1174
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 6,
+      "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+      "shouldTrigger": true,
+      "category": "cross-system",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 9,
+        "grep": 1
+      },
+      "sessionId": "ses_d401366b6ffelbscznHbEAC3K1",
+      "durationSeconds": 64.212,
+      "tokens": {
+        "input": 29570,
+        "output": 1766,
+        "reasoning": 3026
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 7,
+      "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+      "shouldTrigger": true,
+      "category": "accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "read": 5,
+        "shell": 2,
+        "grep": 1,
+        "skill": 1
+      },
+      "sessionId": "ses_d4013116dffedLo5V1JrDAebfH",
+      "durationSeconds": 76.08,
+      "tokens": {
+        "input": 10004,
+        "output": 941,
+        "reasoning": 2346
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 8,
+      "query": "Design an AI summarization feature for a notebook app that respects privacy and doesn't edit notes automatically.",
+      "shouldTrigger": true,
+      "category": "ai-ux",
+      "skillInvoked": false,
+      "toolNames": {},
+      "sessionId": "ses_d40126ba4ffemNwVP4ozvfg18B",
+      "durationSeconds": 41.337,
+      "tokens": {
+        "input": 2044,
+        "output": 1184,
+        "reasoning": 352
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 9,
+      "query": "Our toolbar buttons are 32px with hover-only tooltips and no visible focus ring. What should we change for iPad?",
+      "shouldTrigger": true,
+      "category": "touch-accessibility",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 2
+      },
+      "sessionId": "ses_d4011e7eeffeWcc6C7bbIe6g22",
+      "durationSeconds": 36.276,
+      "tokens": {
+        "input": 13263,
+        "output": 807,
+        "reasoning": 1217
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 10,
+      "query": "We want onboarding to feel more expressive and current without making the app harder to use — what should we change?",
+      "shouldTrigger": true,
+      "category": "design-direction",
+      "skillInvoked": true,
+      "toolNames": {
+        "skill": 1,
+        "read": 5,
+        "glob": 1
+      },
+      "sessionId": "ses_d4011c9d8ffeSLZROg7WU0INGh",
+      "durationSeconds": 60.54,
+      "tokens": {
+        "input": 8970,
+        "output": 1002,
+        "reasoning": 1994
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

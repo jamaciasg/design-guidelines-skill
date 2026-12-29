@@ -1,0 +1,142 @@
+{
+  "evalId": 3,
+  "evalName": "trigger-pattern-choice",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4023a541ffeurpvLagYUcEH87",
+      "projectID": "ab4ee9b745ce6f657dff4f1f923feef579c7abb0",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 20464,
+        "output": 1072,
+        "reasoning": 1742,
+        "cache": {
+          "read": 99264,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515219138,
+        "updated": 1798515262007,
+        "busy": 1798515219526,
+        "idle": 1798515262011
+      },
+      "title": "trigger 3: pattern-choice",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/02-overlay-decision-split-view.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/profiles/dragonote.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/overlays-feedback.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3/src/components"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3/src/lib"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-FG1st3/src/components/SyncDialog.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 20464,
+      "output": 1072,
+      "reasoning": 1742
+    }
+  },
+  "extra": {
+    "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+    "shouldTrigger": true,
+    "category": "pattern-choice",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 9
+    },
+    "tokens": {
+      "input": 20464,
+      "output": 1072,
+      "reasoning": 1742
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4023a541ffeurpvLagYUcEH87",
+  "durationSeconds": 43,
+  "tokens": {
+    "input": 20464,
+    "output": 1072,
+    "reasoning": 1742
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 9
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2385,
+  "timestamp": "2026-12-29T03:34:22.126Z",
+  "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+  "shouldTrigger": true,
+  "category": "pattern-choice",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

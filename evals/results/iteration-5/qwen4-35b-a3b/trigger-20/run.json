@@ -1,0 +1,123 @@
+{
+  "evalId": 20,
+  "evalName": "trigger-near-miss-css-tooling",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3fe83916ffeqYEkeRs11RDb3F",
+      "projectID": "c8101fdac52c416eaa425a5fc6101281a9871d2e",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 17851,
+        "output": 1057,
+        "reasoning": 1352,
+        "cache": {
+          "read": 59136,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798519113452,
+        "updated": 1798519159770,
+        "busy": 1798519114067,
+        "idle": 1798519159776
+      },
+      "title": "trigger 20: near-miss-css-tooling",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG/README.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG && find /private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG -type f | head -50"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "tailwind|@theme|vite|css",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-U3s1XG"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 17851,
+      "output": 1057,
+      "reasoning": 1352
+    }
+  },
+  "extra": {
+    "query": "Fix the CSS build error: Tailwind v4 is not processing the @theme block in vite.config.ts.",
+    "shouldTrigger": false,
+    "category": "near-miss-css-tooling",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 3,
+      "glob": 1,
+      "shell": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 17851,
+      "output": 1057,
+      "reasoning": 1352
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3fe83916ffeqYEkeRs11RDb3F",
+  "durationSeconds": 46,
+  "tokens": {
+    "input": 17851,
+    "output": 1057,
+    "reasoning": 1352
+  },
+  "toolNames": {
+    "read": 3,
+    "glob": 1,
+    "shell": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2176,
+  "timestamp": "2026-12-29T04:39:19.875Z",
+  "query": "Fix the CSS build error: Tailwind v4 is not processing the @theme block in vite.config.ts.",
+  "shouldTrigger": false,
+  "category": "near-miss-css-tooling",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

@@ -1,0 +1,27 @@
+{
+  "evalId": 4,
+  "evalName": "custom-toggle-audit",
+  "configuration": "with-skill",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "skill repository root",
+    "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+  },
+  "sessionId": "ses_d402ef8b8ffeIVrk9uY4tzhck6",
+  "durationSeconds": 47,
+  "tokens": {
+    "input": 18928,
+    "output": 2172,
+    "reasoning": 2075
+  },
+  "toolNames": {
+    "read": 7
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 7571,
+  "timestamp": "2026-12-29T03:22:03.860Z",
+  "workspace": "skill repository root",
+  "protocol": "Instructed to read SKILL.md and follow its routing; can read skill references and fixtures."
+}

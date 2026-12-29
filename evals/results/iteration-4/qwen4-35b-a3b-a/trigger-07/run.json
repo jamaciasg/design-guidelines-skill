@@ -1,0 +1,141 @@
+{
+  "evalId": 7,
+  "evalName": "trigger-accessibility",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4013116dffedLo5V1JrDAebfH",
+      "projectID": "8e55a9bf8c333d09b50232b80975ba0e18ac08d7",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 10004,
+        "output": 941,
+        "reasoning": 2346,
+        "cache": {
+          "read": 105600,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516305561,
+        "updated": 1798516381505,
+        "busy": 1798516305974,
+        "idle": 1798516381518
+      },
+      "title": "trigger 7: accessibility",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -100"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f -not -path './node_modules/*' -not -path './.git/*' | head -100; echo ---; ls -la"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-oAEhqw/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "table|<td|<th|columns|grid-cols|col-",
+          "include": "*"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 10004,
+      "output": 941,
+      "reasoning": 2346
+    }
+  },
+  "extra": {
+    "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+    "shouldTrigger": true,
+    "category": "accessibility",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 5,
+      "shell": 2,
+      "grep": 1,
+      "skill": 1
+    },
+    "tokens": {
+      "input": 10004,
+      "output": 941,
+      "reasoning": 2346
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4013116dffedLo5V1JrDAebfH",
+  "durationSeconds": 76,
+  "tokens": {
+    "input": 10004,
+    "output": 941,
+    "reasoning": 2346
+  },
+  "toolNames": {
+    "read": 5,
+    "shell": 2,
+    "grep": 1,
+    "skill": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1651,
+  "timestamp": "2026-12-29T03:53:01.625Z",
+  "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+  "shouldTrigger": true,
+  "category": "accessibility",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

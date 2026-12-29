@@ -1,0 +1,127 @@
+{
+  "evalId": 15,
+  "evalName": "trigger-git-writing",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401d3c7dffebYJWZzXp0NUV2r",
+      "projectID": "6a40166c172c1b5d52499ade67c8fe292085f5d8",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 5196,
+        "output": 720,
+        "reasoning": 560,
+        "cache": {
+          "read": 71808,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515639184,
+        "updated": 1798515658202,
+        "busy": 1798515639525,
+        "idle": 1798515658212
+      },
+      "title": "trigger 15: git-writing",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8/src"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "sync",
+          "path": "src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-0qW4v8/src/lib/workspaceStore.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 5196,
+      "output": 720,
+      "reasoning": 560
+    }
+  },
+  "extra": {
+    "query": "Write a git commit message for the new sync endpoint.",
+    "shouldTrigger": false,
+    "category": "git-writing",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 5,
+      "glob": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 5196,
+      "output": 720,
+      "reasoning": 560
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401d3c7dffebYJWZzXp0NUV2r",
+  "durationSeconds": 19,
+  "tokens": {
+    "input": 5196,
+    "output": 720,
+    "reasoning": 560
+  },
+  "toolNames": {
+    "read": 5,
+    "glob": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1319,
+  "timestamp": "2026-12-29T03:40:58.317Z",
+  "query": "Write a git commit message for the new sync endpoint.",
+  "shouldTrigger": false,
+  "category": "git-writing",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

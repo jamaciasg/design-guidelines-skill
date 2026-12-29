@@ -1,0 +1,201 @@
+{
+  "evalId": 7,
+  "evalName": "trigger-accessibility",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40058505ffe6V8Kive5zPt8GR",
+      "projectID": "04c179bbdd429a9efe557bb9091eabf5b79cdb9a",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 36109,
+        "output": 4331,
+        "reasoning": 7518,
+        "cache": {
+          "read": 145728,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517193470,
+        "updated": 1798517407011,
+        "busy": 1798517193980,
+        "idle": 1798517407020
+      },
+      "title": "trigger 7: accessibility",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6/README.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "table|Table|grid|column",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6",
+          "limit": 60
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f | head -50 && ls -la src/components src/lib"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-WkhLP6/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "question",
+        "input": {
+          "questions": [
+            {
+              "question": "There's no 12-column notes table in this workspace. How should I proceed with the accessibility audit?",
+              "header": "Audit target",
+              "options": [
+                {
+                  "label": "Audit what's here (Recommended)",
+                  "description": "Audit the Sidebar, SyncDialog, and store that actually exist — the SyncDialog has real mobile/keyboard/screen-reader issues worth fixing."
+                },
+                {
+                  "label": "Point me to the table",
+                  "description": "The notes table lives somewhere else — tell me the path/repo and I'll audit that instead."
+                },
+                {
+                  "label": "Build one, then audit",
+                  "description": "Create a 12-column notes table from scratch using responsive-pattern best practices, then review it against WCAG."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/accessibility.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/overlays-feedback.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/templates/design-review.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/data-dense-ui.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/layout-adaptive.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 36109,
+      "output": 4331,
+      "reasoning": 7518
+    }
+  },
+  "extra": {
+    "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+    "shouldTrigger": true,
+    "category": "accessibility",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 10,
+      "glob": 1,
+      "grep": 1,
+      "shell": 1,
+      "question": 1,
+      "skill": 1
+    },
+    "tokens": {
+      "input": 36109,
+      "output": 4331,
+      "reasoning": 7518
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40058505ffe6V8Kive5zPt8GR",
+  "durationSeconds": 214,
+  "tokens": {
+    "input": 36109,
+    "output": 4331,
+    "reasoning": 7518
+  },
+  "toolNames": {
+    "read": 10,
+    "glob": 1,
+    "grep": 1,
+    "shell": 1,
+    "question": 1,
+    "skill": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 12762,
+  "timestamp": "2026-12-29T04:10:07.118Z",
+  "query": "Audit this 12-column notes table for mobile layout, keyboard use, and screen-reader accessibility.",
+  "shouldTrigger": true,
+  "category": "accessibility",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

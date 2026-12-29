@@ -1,0 +1,157 @@
+{
+  "evalId": 2,
+  "evalName": "trigger-ui-review",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d400b6c6affeezpy8lSpn9GmYZ",
+      "projectID": "e4d4610951fa8a27c966bb7cc1e798af423b77e2",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 18874,
+        "output": 1970,
+        "reasoning": 3433,
+        "cache": {
+          "read": 143616,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516806641,
+        "updated": 1798516907012,
+        "busy": 1798516807343,
+        "idle": 1798516907018
+      },
+      "title": "trigger 2: ui-review",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "SyncDialog",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa/src"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/components/*.tsx",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "aria-|role=|focus|Escape",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa/src",
+          "include": "*.tsx"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/overlays-feedback.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/accessibility.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "*",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/wcag-2.2-aa.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-lXn9wa/README.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 18874,
+      "output": 1970,
+      "reasoning": 3433
+    }
+  },
+  "extra": {
+    "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+    "shouldTrigger": true,
+    "category": "ui-review",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 6,
+      "grep": 2,
+      "glob": 2,
+      "skill": 1
+    },
+    "tokens": {
+      "input": 18874,
+      "output": 1970,
+      "reasoning": 3433
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d400b6c6affeezpy8lSpn9GmYZ",
+  "durationSeconds": 101,
+  "tokens": {
+    "input": 18874,
+    "output": 1970,
+    "reasoning": 3433
+  },
+  "toolNames": {
+    "read": 6,
+    "grep": 2,
+    "glob": 2,
+    "skill": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 4620,
+  "timestamp": "2026-12-29T04:01:47.138Z",
+  "query": "Review src/components/SyncDialog.tsx for usability and accessibility before I open the PR.",
+  "shouldTrigger": true,
+  "category": "ui-review",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

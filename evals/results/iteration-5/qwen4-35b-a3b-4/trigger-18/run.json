@@ -1,0 +1,108 @@
+{
+  "evalId": 18,
+  "evalName": "trigger-ci",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d3ff77e4dffelGUDuXMMd5LA2S",
+      "projectID": "aedad0881063049075aaba4550cab47fa45f47e3",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 3087,
+        "output": 312,
+        "reasoning": 307,
+        "cache": {
+          "read": 42240,
+          "write": 0
+        }
+      },
+      "outcome": "interrupted",
+      "time": {
+        "created": 1798518112710,
+        "updated": 1798518412609,
+        "busy": 1798518113135,
+        "idle": 1798518412610
+      },
+      "title": "trigger 18: ci",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-89qLT4"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-89qLT4"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-89qLT4/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "ls -la src/ && ls -la",
+          "workdir": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-89qLT4"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find . -type f | head -50",
+          "workdir": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-89qLT4"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 3087,
+      "output": 312,
+      "reasoning": 307
+    }
+  },
+  "extra": {
+    "query": "Set up a GitHub Action that runs vitest on pull requests.",
+    "shouldTrigger": false,
+    "category": "ci",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 2,
+      "shell": 2
+    },
+    "tokens": {
+      "input": 3087,
+      "output": 312,
+      "reasoning": 307
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d3ff77e4dffelGUDuXMMd5LA2S",
+  "durationSeconds": 300,
+  "tokens": {
+    "input": 3087,
+    "output": 312,
+    "reasoning": 307
+  },
+  "toolNames": {
+    "read": 2,
+    "shell": 2
+  },
+  "exitCode": 143,
+  "error": "timeout after 300s",
+  "outputChars": 0,
+  "timestamp": "2026-12-29T04:26:52.693Z",
+  "query": "Set up a GitHub Action that runs vitest on pull requests.",
+  "shouldTrigger": false,
+  "category": "ci",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

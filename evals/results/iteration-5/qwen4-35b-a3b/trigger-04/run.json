@@ -1,0 +1,115 @@
+{
+  "evalId": 4,
+  "evalName": "trigger-motion",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d4007e6b1ffee1KYkSRszaFi4f",
+      "projectID": "6fd028d8b33ab159583fadfb59d7da47ed4b0d8b",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 14501,
+        "output": 1796,
+        "reasoning": 2411,
+        "cache": {
+          "read": 65472,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798517037394,
+        "updated": 1798517119480,
+        "busy": 1798517037821,
+        "idle": 1798517119490
+      },
+      "title": "trigger 4: motion",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-KfcCWY"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/motion.md"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "references/profiles/*.md",
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/profiles/dragonote.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/templates/design-spec.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 14501,
+      "output": 1796,
+      "reasoning": 2411
+    }
+  },
+  "extra": {
+    "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+    "shouldTrigger": true,
+    "category": "motion",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 3,
+      "glob": 1
+    },
+    "tokens": {
+      "input": 14501,
+      "output": 1796,
+      "reasoning": 2411
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d4007e6b1ffee1KYkSRszaFi4f",
+  "durationSeconds": 82,
+  "tokens": {
+    "input": 14501,
+    "output": 1796,
+    "reasoning": 2411
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 3,
+    "glob": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6181,
+  "timestamp": "2026-12-29T04:05:19.577Z",
+  "query": "Give me an interaction spec for minimizing and expanding the pen shelf, including timing and reduced motion.",
+  "shouldTrigger": true,
+  "category": "motion",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

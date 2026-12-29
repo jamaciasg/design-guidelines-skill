@@ -1,0 +1,28 @@
+{
+  "evalId": 4,
+  "evalName": "custom-toggle-audit",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d402e40caffeUveaZGNdTpoklH",
+  "durationSeconds": 37,
+  "tokens": {
+    "input": 3036,
+    "output": 948,
+    "reasoning": 1833
+  },
+  "toolNames": {
+    "read": 2,
+    "glob": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 3314,
+  "timestamp": "2026-12-29T03:22:40.818Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

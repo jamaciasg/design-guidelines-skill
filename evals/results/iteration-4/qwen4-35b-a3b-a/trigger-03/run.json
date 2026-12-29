@@ -1,0 +1,148 @@
+{
+  "evalId": 3,
+  "evalName": "trigger-pattern-choice",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d401509e4ffeMejr2W6RH3N4Sd",
+      "projectID": "ccdc2a0c9bcf648ab01553629ec6b7ada9cb0ced",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 14914,
+        "output": 1369,
+        "reasoning": 1798,
+        "cache": {
+          "read": 95040,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516176428,
+        "updated": 1798516229580,
+        "busy": 1798516176820,
+        "idle": 1798516229584
+      },
+      "title": "trigger 3: pattern-choice",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/profiles/dragonote.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/02-overlay-decision-split-view.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50",
+          "workdir": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "conflict|Conflict",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc/src"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-MBInfc/src/components/Sidebar.tsx"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 14914,
+      "output": 1369,
+      "reasoning": 1798
+    }
+  },
+  "extra": {
+    "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+    "shouldTrigger": true,
+    "category": "pattern-choice",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 7,
+      "skill": 1,
+      "shell": 1,
+      "grep": 1
+    },
+    "tokens": {
+      "input": 14914,
+      "output": 1369,
+      "reasoning": 1798
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d401509e4ffeMejr2W6RH3N4Sd",
+  "durationSeconds": 53,
+  "tokens": {
+    "input": 14914,
+    "output": 1369,
+    "reasoning": 1798
+  },
+  "toolNames": {
+    "read": 7,
+    "skill": 1,
+    "shell": 1,
+    "grep": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 3407,
+  "timestamp": "2026-12-29T03:50:29.676Z",
+  "query": "Should the sync conflict screen be a modal sheet, an inline panel, or a popover when DragoNote is in split view?",
+  "shouldTrigger": true,
+  "category": "pattern-choice",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

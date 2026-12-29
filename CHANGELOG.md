@@ -6,26 +6,30 @@ All notable changes to this skill are recorded here. Versions follow SemVer for 
 
 ### Added
 
-- Portable `design-guidelines` skill (`SKILL.md`) with precedence ladder, five modes, routing table, quality gates, and evidence rules.
+- Portable `design-guidelines` skill (`SKILL.md`) with precedence ladder, five modes, routing table, quality gates, depth control, and evidence rules.
 - Synthesis references: precedence/conflicts, cross-system principles, emerging-pattern radar, anti-patterns.
 - 11 topic guides: foundations, layout/adaptive, navigation, controls/input, overlays/feedback, forms/validation, data-dense UI, accessibility, motion, content/trust, AI interaction.
 - System digests: Apple HIG, Material 3, Fluent 2, Carbon, Atlassian, WCAG 2.2 AA.
-- DragoNote overlay profile (`references/profiles/dragonote.md`) for iPad/Pencil/split-pane invariants.
+- House-profile pattern: `references/templates/house-profile-template.md`, the DragoNote overlay profile, and two illustrative generic profiles (touch-first tablet; dense web admin).
 - Output templates: design spec, design review, pattern comparison, implementation handoff.
-- Six worked examples and two React/Tailwind code recipes (touch toolbar; reduced-motion native dialog sheet).
+- 12 worked examples and two React/Tailwind code recipes (touch toolbar; reduced-motion native dialog sheet). New examples cover responsive data tables, iPad navigation, empty states/onboarding, cross-system target sizes, focus/keyboard in split view, and AI wait/cancel/error states.
 - Source manifest and page-level coverage indexes: Apple HIG 173, Material 3 386 sitemap URLs (83 grouped docs synced), Fluent 2 131, Carbon 306, Atlassian 372.
-- Maintenance scripts: `sync-sources.mjs` (coverage/hash sync + change report), `validate-skill.mjs`, `install.mjs`.
-- Evaluation suite: 8 task evals with fixtures/assertions, 20 trigger queries, scoring rubric, results schema.
+- Maintenance scripts: `sync-sources.mjs` (coverage/hash sync + change report), `validate-skill.mjs`, `install.mjs`, `run-evals.mjs` (reproducible task/trigger runner), and `prepare-blind-grading.mjs` (neutral A/B grading copies).
+- Evaluation suite: 8 task evals with fixtures/assertions, 20 trigger queries, scoring rubric, claims audit, results schema, and executed iteration summaries.
+- Launch/community assets: `DEMO.md`, `docs/LAUNCH.md`, GitHub issue templates, and pull-request template.
 - CI workflows for validation and scheduled source-change watch.
 
 ### Changed after evaluation
 
 - Added depth-control guidance to `SKILL.md` and the design-review template after eval 7 with-skill over-produced in iteration 1 (26k chars vs 10.7k baseline).
-- Iteration 2 reran eval 7 with-skill: output fell to 13.2k chars (-49%) with all blockers/citations retained; average rose from 4.67 to 4.83. See `evals/results/iteration-1/summary.md` and `evals/results/iteration-2/summary.md`.
-- Recorded executed evaluations (3 task evals, with/without skill) under `evals/results/`; trigger evals remain ready but unexecuted due to lack of reliable selection telemetry.
+- Iteration 2 reran eval 7 with-skill: output fell to 13.2k chars (-49%) with all blockers/citations retained; average rose from 4.67 to 4.83.
+- Iteration 3 ran all 8 task evals on Qwen4 35B-A3B with isolated baselines and blind A/B grading: baseline average 4.05 (5/8 pass), with-skill average 4.80 (8/8 pass). The baseline fabricated or omitted key source rules in target-size, AI, and table tasks; with-skill grounded claims and respected product invariants.
+- Iterations 3–5 diagnosed trigger-selection misses and revised the `SKILL.md` description twice. The final trigger run selected the skill on 8/10 should-trigger queries and produced 0/10 false triggers on near-miss queries; the 9/10 positive target was not met and is reported honestly.
+- Corrected the dense web admin profile's Fluent breakpoint wording to reference the full small-through-xxx-large size-class range.
+- Added `evals/claims-audit.md` and linked it from attribution/contributing/evals documentation.
 
 ### Notes
 
 - No raw third-party documentation is included in the repository or npm package.
 - Atlassian content is reference-only per its license; no passages are copied.
-- GitHub publication, tagging, and release artifacts are intentionally left to the repository owner.
+- The public repository is published at `https://github.com/jamaciasg/design-guidelines-skill`; tagging and release artifacts still require explicit owner approval.

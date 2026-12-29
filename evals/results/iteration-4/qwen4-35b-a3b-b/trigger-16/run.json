@@ -1,0 +1,128 @@
+{
+  "evalId": 16,
+  "evalName": "trigger-database",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40128c27ffeIjjD769w5BG3Cw",
+      "projectID": "0ad77d2f590e0a5890e6c33a9bff16325def1dbc",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 5122,
+        "output": 898,
+        "reasoning": 522,
+        "cache": {
+          "read": 86592,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516339687,
+        "updated": 1798516367344,
+        "busy": 1798516340510,
+        "idle": 1798516367352
+      },
+      "title": "trigger 16: database",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-76j2EI"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-76j2EI"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-76j2EI/README.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-76j2EI/src"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "**/*.sql"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "SELECT|FROM",
+          "include": "*"
+        }
+      },
+      {
+        "name": "glob",
+        "input": {
+          "pattern": "src/**/*"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "(?i)(select|query|sql|notes)",
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-76j2EI/src"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 5122,
+      "output": 898,
+      "reasoning": 522
+    }
+  },
+  "extra": {
+    "query": "Optimize this SQL query for fetching notes by user.",
+    "shouldTrigger": false,
+    "category": "database",
+    "skillInvoked": false,
+    "toolNames": {
+      "read": 3,
+      "glob": 2,
+      "grep": 2
+    },
+    "tokens": {
+      "input": 5122,
+      "output": 898,
+      "reasoning": 522
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40128c27ffeIjjD769w5BG3Cw",
+  "durationSeconds": 28,
+  "tokens": {
+    "input": 5122,
+    "output": 898,
+    "reasoning": 522
+  },
+  "toolNames": {
+    "read": 3,
+    "glob": 2,
+    "grep": 2
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 1926,
+  "timestamp": "2026-12-29T03:52:47.444Z",
+  "query": "Optimize this SQL query for fetching notes by user.",
+  "shouldTrigger": false,
+  "category": "database",
+  "skillInvoked": false,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

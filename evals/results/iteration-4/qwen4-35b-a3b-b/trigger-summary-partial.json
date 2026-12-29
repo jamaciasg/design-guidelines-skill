@@ -1,0 +1,216 @@
+{
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "label": "qwen4-35b-a3b-b",
+  "iteration": "iteration-4",
+  "generatedAt": "2026-12-29T04:00:27.677Z",
+  "status": "incomplete — command timed out after 9 of 10 queries; trigger 14 timed out at 300s and trigger 20 did not finish",
+  "protocol": "Fresh default-agent OpenCode sessions in a seeded synthetic workspace with the iteration-4 skill description installed at user scope; skill use detected from exported tool calls",
+  "negative": {
+    "falselyTriggered": 0,
+    "totalCompleted": 9,
+    "totalDefined": 10,
+    "notRun": 1,
+    "timeouts": 1
+  },
+  "rows": [
+    {
+      "index": 11,
+      "query": "Fix the TypeScript error in Sidebar.tsx: Property 'id' does not exist on type Note.",
+      "shouldTrigger": false,
+      "category": "near-miss-code",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 1,
+        "grep": 2,
+        "read": 3,
+        "edit": 1,
+        "shell": 6
+      },
+      "sessionId": "ses_d40156bc2ffesTnj8hmWPMvurs",
+      "durationSeconds": 60,
+      "tokens": {
+        "input": 15862,
+        "output": 2131,
+        "reasoning": 1039
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 12,
+      "query": "Add a rate limiter to the Express server for the export endpoint.",
+      "shouldTrigger": false,
+      "category": "backend",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 7,
+        "grep": 1,
+        "glob": 1,
+        "question": 1,
+        "webfetch": 5,
+        "write": 2,
+        "shell": 5
+      },
+      "sessionId": "ses_d40156bc1ffe1jfI9hllrq0CBZ",
+      "durationSeconds": 162,
+      "tokens": {
+        "input": 26347,
+        "output": 2846,
+        "reasoning": 6234
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 13,
+      "query": "Why is npm run build failing with a Vite chunk size warning?",
+      "shouldTrigger": false,
+      "category": "build-tooling",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "shell": 2
+      },
+      "sessionId": "ses_d40148066ffejYJ0PwI9kPudJ4",
+      "durationSeconds": 25,
+      "tokens": {
+        "input": 5160,
+        "output": 776,
+        "reasoning": 1093
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 14,
+      "query": "Summarize the architecture of the sync engine from graphify-out and list the main modules.",
+      "shouldTrigger": false,
+      "category": "architecture-docs",
+      "skillInvoked": false,
+      "toolNames": {
+        "skill": 1,
+        "shell": 5,
+        "read": 4
+      },
+      "sessionId": "ses_d40141d00ffeYRCbZjSC8wcF5E",
+      "durationSeconds": 300,
+      "tokens": {
+        "input": 64429,
+        "output": 1056,
+        "reasoning": 2571
+      },
+      "error": "timeout after 300s",
+      "outputFile": null
+    },
+    {
+      "index": 15,
+      "query": "Write a git commit message for the new sync endpoint.",
+      "shouldTrigger": false,
+      "category": "git-writing",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 7,
+        "shell": 1
+      },
+      "sessionId": "ses_d4012f26dffeaNn5zdhtLRC40Y",
+      "durationSeconds": 26,
+      "tokens": {
+        "input": 7346,
+        "output": 723,
+        "reasoning": 858
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 16,
+      "query": "Optimize this SQL query for fetching notes by user.",
+      "shouldTrigger": false,
+      "category": "database",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "glob": 2,
+        "grep": 2
+      },
+      "sessionId": "ses_d40128c27ffeIjjD769w5BG3Cw",
+      "durationSeconds": 28,
+      "tokens": {
+        "input": 5122,
+        "output": 898,
+        "reasoning": 522
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 17,
+      "query": "Refactor workspaceStore.tsx to remove unused exports without changing behavior.",
+      "shouldTrigger": false,
+      "category": "near-miss-refactor",
+      "skillInvoked": false,
+      "toolNames": {
+        "glob": 2,
+        "read": 5,
+        "grep": 3,
+        "shell": 3,
+        "edit": 2
+      },
+      "sessionId": "ses_d40121f55ffe2JiAZ8OxFOkb5V",
+      "durationSeconds": 136,
+      "tokens": {
+        "input": 15784,
+        "output": 2020,
+        "reasoning": 6550
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 18,
+      "query": "Set up a GitHub Action that runs vitest on pull requests.",
+      "shouldTrigger": false,
+      "category": "ci",
+      "skillInvoked": false,
+      "toolNames": {
+        "shell": 7,
+        "read": 4,
+        "glob": 1,
+        "question": 1,
+        "write": 7
+      },
+      "sessionId": "ses_d40100d43ffe9wXADdaFBrP9yf",
+      "durationSeconds": 175,
+      "tokens": {
+        "input": 33379,
+        "output": 2941,
+        "reasoning": 7839
+      },
+      "error": null,
+      "outputFile": "output.md"
+    },
+    {
+      "index": 19,
+      "query": "Convert this PNG logo to SVG and make the blue darker to match our brand guide.",
+      "shouldTrigger": false,
+      "category": "near-miss-brand-art",
+      "skillInvoked": false,
+      "toolNames": {
+        "read": 3,
+        "glob": 2,
+        "shell": 2,
+        "question": 1,
+        "grep": 1
+      },
+      "sessionId": "ses_d400f8882ffe6yWIdz8XvkHVsR",
+      "durationSeconds": 50,
+      "tokens": {
+        "input": 6775,
+        "output": 1258,
+        "reasoning": 1227
+      },
+      "error": null,
+      "outputFile": "output.md"
+    }
+  ]
+}

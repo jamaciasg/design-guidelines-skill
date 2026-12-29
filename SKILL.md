@@ -1,6 +1,6 @@
 ---
 name: design-guidelines
-description: Design, review, and improve UI/UX with a cited synthesis of Apple Human Interface Guidelines, Material Design 3, Microsoft Fluent 2, IBM Carbon, Atlassian Design System, and WCAG 2.2 AA. Use for interface design decisions, component and interaction specs, accessibility and usability audits, layout, typography, color, motion, content, and AI-experience reviews, and front-end UI implementation — including iPad and Apple Pencil, touch, desktop, web, and responsive apps. Do not use for backend-only, data, or non-visual tasks.
+description: Design, review, and improve UI/UX with a cited synthesis of Apple Human Interface Guidelines, Material Design 3, Microsoft Fluent 2, IBM Carbon, Atlassian Design System, and WCAG 2.2 AA. Use for interface design decisions, interaction and motion specs, component and interaction specs, design systems and house profiles, accessibility and usability audits of screens, components, screenshots, prototypes, or front-end diffs, layout, typography, color, content, AI assistant/agent feature design and reviews, and front-end UI implementation — including iPad and Apple Pencil, touch, desktop, web, and responsive apps. Do not use for backend-only, data, build/tooling, pure refactor, or non-interface visual work such as logos.
 license: MIT
 compatibility: Any Agent Skills-compatible harness. References are plain Markdown with no runtime dependencies. Optional source-sync, validation, and install scripts require Node.js 22.18+.
 metadata:
@@ -20,7 +20,7 @@ Use this skill when the task involves:
 - implementing a UI behavior in an existing codebase without importing another product's visual skin;
 - designing AI-assisted, data-dense, touch, pen, or adaptive multi-pane experiences.
 
-Do not trigger it for backend work, data pipelines, pure algorithm or build fixes, or visual work with no interface component (for example, a logo or illustration), unless the request also asks for UI guidance.
+Do not trigger it for backend work, data pipelines, pure algorithm/build/tooling fixes, behavior-preserving refactors, or visual work with no interface component (for example, a logo or illustration), unless the request also asks for UI guidance.
 
 ## Operating contract
 
@@ -76,6 +76,7 @@ If reviewing an actual screen or code, inspect it first. Do not invent visual fa
 | UX writing, errors, destructive actions, trust | `references/topics/content-trust.md` | `overlays-feedback.md` |
 | AI-assisted features | `references/topics/ai-interaction.md` | `content-trust.md`, `emerging-patterns.md` |
 | Compare systems or explain a disagreement | `references/index.md` | Relevant system digests and topic |
+| Create or update a product house profile | `references/templates/house-profile-template.md` | `references/profiles/dragonote.md` as a worked example |
 | Refresh source coverage | `sources/README.md`; `references/synthesis/emerging-patterns.md` | `scripts/sync-sources.mjs` |
 
 For a broad design request, use this default pairing: **one platform system digest + one topic guide + the project profile**. Load a second system only to resolve a real question.
@@ -146,7 +147,7 @@ If the user asks only for a quick opinion, stay brief. Do not force a full templ
 ## Project profiles
 
 - **DragoNote:** read `references/profiles/dragonote.md`, then the live `UX_GUIDELINES.md` and `AGENTS.md` in the DragoNote repo. The profile adds iPad-first, stylus isolation, split-pane, and existing-code constraints. The live repo documents win if they differ from this skill's snapshot.
-- For other products, create a small profile using `references/profiles/dragonote.md` as the model, or simply state the platform and design-system constraints in the response.
+- For other products, capture invariants, platform precedence, tokens, pane/input rules, and safety policies with `references/templates/house-profile-template.md`. See `references/profiles/touch-first-tablet.md` and `references/profiles/dense-web-admin.md` for illustrative generic profiles (MIT example content, not official guidance), or simply state the platform and design-system constraints in the response.
 
 ## Reference map
 
@@ -156,10 +157,10 @@ references/
 ├── synthesis/                       # Precedence, principles, emerging patterns, anti-patterns
 ├── topics/                          # Decision guides, checklists, system comparisons
 ├── systems/                         # Five system digests + WCAG 2.2 AA
-├── profiles/dragonote.md            # DragoNote-specific overlay
-└── templates/                       # Output contracts
-examples/                            # Worked examples and code recipes
-evals/                               # Trigger and task evaluation suites
+├── profiles/                        # DragoNote overlay + two illustrative generic profiles
+└── templates/                       # Output contracts + house profile template
+examples/                            # 12 worked examples and code recipes
+evals/                               # Trigger and task evaluation suites, results, claims audit
 sources/                             # Manifest, coverage indexes, source policy
 ```
 

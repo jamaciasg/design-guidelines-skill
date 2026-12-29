@@ -1,0 +1,133 @@
+{
+  "evalId": 5,
+  "evalName": "trigger-forms",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d40142bb8ffeNGUxWAi6rA4gDE",
+      "projectID": "879d9a81388e38118cc79e699ded23cc6c9fea2f",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 13092,
+        "output": 1074,
+        "reasoning": 1174,
+        "cache": {
+          "read": 90816,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798516233323,
+        "updated": 1798516283499,
+        "busy": 1798516233657,
+        "idle": 1798516283508
+      },
+      "title": "trigger 5: forms",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm/README.md"
+        }
+      },
+      {
+        "name": "shell",
+        "input": {
+          "command": "find src -type f | head -50",
+          "workdir": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm/src/components/SyncDialog.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm/src/components/Sidebar.tsx"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-4QbJkm/src/lib/workspaceStore.tsx"
+        }
+      },
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/forms-validation.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 13092,
+      "output": 1074,
+      "reasoning": 1174
+    }
+  },
+  "extra": {
+    "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+    "shouldTrigger": true,
+    "category": "forms",
+    "skillInvoked": true,
+    "toolNames": {
+      "read": 6,
+      "shell": 1,
+      "skill": 1
+    },
+    "tokens": {
+      "input": 13092,
+      "output": 1074,
+      "reasoning": 1174
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d40142bb8ffeNGUxWAi6rA4gDE",
+  "durationSeconds": 50,
+  "tokens": {
+    "input": 13092,
+    "output": 1074,
+    "reasoning": 1174
+  },
+  "toolNames": {
+    "read": 6,
+    "shell": 1,
+    "skill": 1
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 2451,
+  "timestamp": "2026-12-29T03:51:23.626Z",
+  "query": "Our settings form shows errors while I'm still typing and disables Save without saying why — how should it behave?",
+  "shouldTrigger": true,
+  "category": "forms",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

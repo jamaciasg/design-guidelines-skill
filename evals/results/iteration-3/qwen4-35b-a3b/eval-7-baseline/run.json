@@ -1,0 +1,27 @@
+{
+  "evalId": 7,
+  "evalName": "ai-agent-review",
+  "configuration": "baseline",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/evals.json",
+  "extra": {
+    "workspace": "isolated temp dir with only referenced fixtures",
+    "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+  },
+  "sessionId": "ses_d402a478fffejwV0jFdg6Z19fZ",
+  "durationSeconds": 65,
+  "tokens": {
+    "input": 2989,
+    "output": 2226,
+    "reasoning": 3006
+  },
+  "toolNames": {
+    "shell": 3
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 8985,
+  "timestamp": "2026-12-29T03:27:29.683Z",
+  "workspace": "isolated temp dir with only referenced fixtures",
+  "protocol": "No skill files or repository docs available; only referenced evals/fixtures files copied into a temp workspace."
+}

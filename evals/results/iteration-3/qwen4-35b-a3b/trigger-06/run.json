@@ -1,0 +1,136 @@
+{
+  "evalId": 6,
+  "evalName": "trigger-cross-system",
+  "configuration": "trigger",
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "promptSource": "evals/trigger-evals.json",
+  "sessionData": {
+    "info": {
+      "id": "ses_d402215a2ffer2h8zjN0kGD7H7",
+      "projectID": "b4c4065c8e2ac15e2a4348d3856d962cdd01134e",
+      "model": {
+        "id": "qwen/qwen4-35b-a3b",
+        "providerID": "nvidia",
+        "variant": "default"
+      },
+      "cost": 0,
+      "tokens": {
+        "input": 18193,
+        "output": 1929,
+        "reasoning": 1607,
+        "cache": {
+          "read": 95040,
+          "write": 0
+        }
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1798515321441,
+        "updated": 1798515405321,
+        "busy": 1798515321805,
+        "idle": 1798515405345
+      },
+      "title": "trigger 6: cross-system",
+      "location": {
+        "directory": "/private/var/folders/_6/n8t4l0rx1sgb3xpn8s3q9nq80000gn/T/dg-trigger-3HHsNC"
+      }
+    },
+    "toolCalls": [
+      {
+        "name": "skill",
+        "input": {
+          "id": "design-guidelines"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/content-trust.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/templates/pattern-comparison.md"
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/examples/03-delete-restore-pattern.md"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "destructive|delete|undo|trash",
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems",
+          "limit": 60
+        }
+      },
+      {
+        "name": "read",
+        "input": {
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/topics/overlays-feedback.md"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "snackbar|toast|dialog|delete|danger|confirm",
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/material-3.md"
+        }
+      },
+      {
+        "name": "grep",
+        "input": {
+          "pattern": "snackbar|toast|dialog|delete|danger|confirm|destructive",
+          "path": "/Users/kzuryo/.config/opencode/skills/design-guidelines/references/systems/fluent-2.md"
+        }
+      }
+    ],
+    "tokens": {
+      "input": 18193,
+      "output": 1929,
+      "reasoning": 1607
+    }
+  },
+  "extra": {
+    "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+    "shouldTrigger": true,
+    "category": "cross-system",
+    "skillInvoked": true,
+    "toolNames": {
+      "skill": 1,
+      "read": 4,
+      "grep": 3
+    },
+    "tokens": {
+      "input": 18193,
+      "output": 1929,
+      "reasoning": 1607
+    },
+    "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+  },
+  "sessionId": "ses_d402215a2ffer2h8zjN0kGD7H7",
+  "durationSeconds": 84,
+  "tokens": {
+    "input": 18193,
+    "output": 1929,
+    "reasoning": 1607
+  },
+  "toolNames": {
+    "skill": 1,
+    "read": 4,
+    "grep": 3
+  },
+  "exitCode": 0,
+  "error": null,
+  "outputChars": 6750,
+  "timestamp": "2026-12-29T03:36:45.442Z",
+  "query": "Compare how Apple HIG, Material, Fluent, Carbon, and Atlassian handle destructive actions, then recommend one for a notes app.",
+  "shouldTrigger": true,
+  "category": "cross-system",
+  "skillInvoked": true,
+  "protocol": "fresh default-agent session in a seeded synthetic workspace, raw trigger query, no skill named"
+}

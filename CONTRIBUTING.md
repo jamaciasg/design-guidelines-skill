@@ -37,11 +37,20 @@ If you edit code examples, type-check or render them in a React 19 + Tailwind en
 - Change reports should stay compact; full page text belongs in `.cache/`.
 - Test changes with `node --check scripts/sync-sources.mjs` and a single-system run (`--check --index-only --system <id>`).
 
+## House profiles
+
+- Use `references/templates/house-profile-template.md` to capture a product's invariants, platform precedence, tokens/components, pane model, input modes, accessibility baseline, destructive-flow policy, motion policy, AI policy, canonical docs, and do-not list.
+- Keep official product profiles owned by the product team. Publishable generic examples must be clearly labeled **illustrative** and contain no secrets, private roadmap details, or user data.
+- Every official citation in a profile must be a page present in `sources/coverage/`; house heuristics must be labeled as such.
+- See `references/profiles/dragonote.md` for a worked overlay and `references/profiles/touch-first-tablet.md` / `references/profiles/dense-web-admin.md` for illustrative examples.
+
 ## Evals
 
 - New review/design behaviors should get a task eval or assertion in `evals/evals.json`.
 - Update `evals/trigger-evals.json` when the skill description/scope changes.
 - Record only evaluations that were actually executed in `evals/results/`; include prompts, configuration, outputs, rubric scores, and honest limitations.
+- Use `scripts/run-evals.mjs` for reproducible fresh-session task and trigger runs. Do not grade inside the runner; copy task outputs into neutral A/B files and grade with `evals/rubric.md` so the grader is not biased by folder names.
+- Spot-check high-risk numeric/normative claims in `evals/claims-audit.md` when sources or references change.
 
 ## Pull request checklist
 
@@ -50,4 +59,5 @@ If you edit code examples, type-check or render them in a React 19 + Tailwind en
 - [ ] No `.cache/`, secrets, user data, or raw source text in the diff.
 - [ ] `SKILL.md` still under 500 lines and routing table still accurate.
 - [ ] Examples/eval assertions updated when behavior changes.
+- [ ] New profiles use the house-profile template and are labeled official or illustrative.
 - [ ] `CHANGELOG.md` updated.
