@@ -1,12 +1,15 @@
 ---
 name: design-guidelines
-description: Design, review, and improve UI/UX with a cited synthesis of Apple Human Interface Guidelines, Material Design 3, Microsoft Fluent 2, IBM Carbon, Atlassian Design System, and WCAG 2.2 AA. Use for interface design decisions, interaction and motion specs, component and interaction specs, design systems and house profiles, accessibility and usability audits of screens, components, screenshots, prototypes, or front-end diffs, layout, typography, color, content, AI assistant/agent feature design and reviews, and front-end UI implementation — including iPad and Apple Pencil, touch, desktop, web, and responsive apps. Do not use for backend-only, data, build/tooling, pure refactor, or non-interface visual work such as logos.
+description: DEPRECATED (archived 2026-12-29, do not use for new work). Previously offered design, review, and improvement of UI/UX with a cited synthesis of Apple Human Interface Guidelines, Material Design 3, Microsoft Fluent 2, IBM Carbon, Atlassian Design System, and WCAG 2.2 AA. Use for interface design decisions, interaction and motion specs, component and interaction specs, design systems and house profiles, accessibility and usability audits of screens, components, screenshots, prototypes, or front-end diffs, layout, typography, color, content, AI assistant/agent feature design and reviews, and front-end UI implementation — including iPad and Apple Pencil, touch, desktop, web, and responsive apps. Do not use for backend-only, data, build/tooling, pure refactor, or non-interface visual work such as logos.
 license: MIT
 compatibility: Any Agent Skills-compatible harness. References are plain Markdown with no runtime dependencies. Optional source-sync, validation, and install scripts require Node.js 22.18+.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   source-reviewed: "2026-12-28"
+  deprecated: "2026-12-29"
 ---
+
+> **DEPRECATED (2026-12-29):** This skill is archived and no longer maintained. Its example, eval, and profile corpus was built around one product (DragoNote), so it should not be treated as a product-neutral design-guidelines skill. Do not load it for new work. See `DEPRECATED.md`.
 
 # Design Guidelines
 

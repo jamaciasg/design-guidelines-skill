@@ -2,6 +2,15 @@
 
 All notable changes to this skill are recorded here. Versions follow SemVer for skill behavior and reference coverage.
 
+## [1.0.1] — 2026-12-29
+
+### Deprecated
+
+- Deprecated and archived the skill. Its examples, evals, and house-profile corpus were built around one product (DragoNote), making it unsuitable as a general design-guidelines skill. See `DEPRECATED.md`.
+- Marked the `SKILL.md` description and metadata as deprecated; bumped the version to 1.0.1.
+- Replaced the interactive showcase with a deprecation notice page and removed the preview screenshots.
+- Moved raw downloaded source snapshots out of the repository (local `SKILL BUILD SOURCES` folder; never committed).
+
 ## [1.0.0] — 2026-12-28
 
 ### Added

@@ -1,9 +1,11 @@
 # design-guidelines
 
+> **DEPRECATED — 2026-12-29.** This repository is archived and no longer maintained. The skill's examples, evals, and house-profile corpus were built around one product (DragoNote), so it is not a product-neutral design-guidelines skill. **Do not use it for new work.** See [DEPRECATED.md](DEPRECATED.md) for why and what remains available for reference.
+
 A portable Agent Skill for UI/UX design, review, and implementation. It synthesizes **Apple Human Interface Guidelines**, **Material Design 3**, **Microsoft Fluent 2**, **IBM Carbon**, **Atlassian Design System**, and the **WCAG 2.2 AA** accessibility floor into one opinionated workflow with topic guides, system digests, house profiles, worked examples, and evals.
 
 - **Skill ID:** `design-guidelines`
-- **Version:** `1.0.0` · **Sources reviewed:** 2026-12-28
+- **Version:** `1.0.1` (deprecated) · **Sources reviewed:** 2026-12-28
 - **Runtime:** plain Markdown; no dependencies. Optional maintenance scripts need Node.js 22.18+.
 - **License:** MIT for original content and scripts. Source-system documentation remains the property of its owner — see [ATTRIBUTION.md](ATTRIBUTION.md).
 

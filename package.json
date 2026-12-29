@@ -1,6 +1,6 @@
 {
   "name": "design-guidelines-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Portable Agent Skill for UI/UX design, review, and implementation grounded in Apple HIG, Material 3, Fluent 2, Carbon, and Atlassian Design System.",
