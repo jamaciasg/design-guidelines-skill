@@ -277,6 +277,9 @@ function validateExternalLink(file, line, target, allowedSourceUrls) {
 
   if (base === 'https://www.w3.org' || base === 'https://w3.org') return;
 
+  // Project-owned pages (the showcase deployed via .github/workflows/pages.yml).
+  if (base === 'https://jamaciasg.github.io') return;
+
   const sourceBase = SOURCE_DOMAINS.find((domain) => clean === domain || clean.startsWith(`${domain}/`) || clean.startsWith(domain.replace('www.', '')));
   if (!sourceBase) {
     errors.push(`${file}:${line}: unexpected external domain in ${target} (add official source coverage or use an allowed domain)`);
