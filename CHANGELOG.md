@@ -30,7 +30,8 @@ All notable changes to this skill are recorded here. Versions follow SemVer for 
 
 ### Added after release
 
-- `showcase/index.html` — an interactive, self-contained specimen wall with seven synthetic interfaces built by applying this skill (iPad notes studio, toolbar before/after lab, dense admin table, phone recipe app, settings form, AI assistant wait/cancel/error flow, empty/loading/error states). Each specimen carries a placard citing the guidance that shaped it with Platform/Consensus/House labels. Responsive from 320 px to wide desktop, light and dark color schemes, coarse-pointer targets, safe-area insets, reduced-motion support, and no build step. Preview screenshots live in `showcase/`.
+- Generalized `SKILL.md` wording so the core reads platform-first (HIG for iPadOS, Material for Android, Fluent for Windows, Carbon for enterprise web) and DragoNote is explicitly labeled one worked profile, not the base look.
+- `showcase/index.html` — an interactive, self-contained specimen wall with six synthetic interfaces, each following a different platform authority: iPadOS Notes (Apple HIG, Spanish UI), Ridgeline for Android (Material 3), Post for Windows (Fluent 2, German UI), a Carbon cloud inventory console, a keyboard-first command palette, and a Spanish collaboration workspace applying Atlassian messaging-hierarchy principles in an original visual design. Each specimen carries a placard citing the guidance that shaped it with Platform/Consensus/House labels. Responsive from 320 px to wide desktop, light and dark color schemes, coarse-pointer targets, safe-area insets, reduced-motion support, and no build step. Preview screenshots live in `showcase/`.
 - GitHub Pages deployment for the showcase via `.github/workflows/pages.yml` — live at https://jamaciasg.github.io/design-guidelines-skill/.
 
 ### Notes

@@ -39,7 +39,7 @@ Do not trigger it for backend work, data pipelines, pure algorithm/build/tooling
 When guidance conflicts, resolve in this order:
 
 1. **User safety and accessibility.** Legal and ethical floor: WCAG 2.2 AA, clear recovery, no deceptive patterns, no hidden essential actions.
-2. **Target platform conventions.** iPadOS/iOS HIG carries the most weight for DragoNote. Use Material for Android-first work, Fluent for Windows/Microsoft-style work, and so on.
+2. **Target platform conventions.** iPadOS/iOS HIG carries the most weight for iPadOS/iOS work, Material for Android-first work, Fluent for Windows/Microsoft-style work, Carbon for dense enterprise web, and so on. A product's house profile (if it has one) refines this without overriding the platform.
 3. **Project invariants and design system.** Existing tokens, components, product rules, and documented user expectations.
 4. **Cross-system consensus.** Patterns all or most systems agree on.
 5. **Borrowed patterns.** Other systems are a source of ideas, not a visual skin.
@@ -63,7 +63,7 @@ If reviewing an actual screen or code, inspect it first. Do not invent visual fa
 
 | Task | Start with | Add only if needed |
 |---|---|---|
-| Apple/iPad/Pencil design or review | `references/systems/apple-hig.md`; `references/profiles/dragonote.md` | `controls-input.md`, `layout-adaptive.md`, `motion.md` |
+| Apple/iPad/Pencil design or review | `references/systems/apple-hig.md` | `controls-input.md`, `layout-adaptive.md`, `motion.md`; add `profiles/dragonote.md` only when working in DragoNote |
 | Foundations: color, type, spacing, depth, icons | `references/topics/foundations.md` | System digest for token names |
 | Layout, split view, breakpoints, density | `references/topics/layout-adaptive.md` | `navigation.md`, `data-dense-ui.md` |
 | Navigation, sidebars, tabs, search | `references/topics/navigation.md` | `layout-adaptive.md` |
@@ -110,7 +110,7 @@ Run the checklist for the work you did:
 - Destructive or interruptive actions have a proportionate recovery path.
 - Motion has a reduced-motion path and never carries meaning alone.
 - Source claims are attributed; house opinions are labeled as such.
-- For DragoNote, `references/profiles/dragonote.md` invariants are respected.
+- For any product with a house profile, its invariants are respected (DragoNote is the worked example in `references/profiles/dragonote.md`).
 - If visual claims were not checked against a real render, say so.
 
 ## Modes
@@ -146,7 +146,7 @@ If the user asks only for a quick opinion, stay brief. Do not force a full templ
 
 ## Project profiles
 
-- **DragoNote:** read `references/profiles/dragonote.md`, then the live `UX_GUIDELINES.md` and `AGENTS.md` in the DragoNote repo. The profile adds iPad-first, stylus isolation, split-pane, and existing-code constraints. The live repo documents win if they differ from this skill's snapshot.
+- **DragoNote (worked example):** read `references/profiles/dragonote.md`, then the live `UX_GUIDELINES.md` and `AGENTS.md` in the DragoNote repo. The profile adds iPad-first, stylus isolation, split-pane, and existing-code constraints. The live repo documents win if they differ from this skill's snapshot. DragoNote is one overlay, not the skill's base look — the core works for any product using the platform's own design system.
 - For other products, capture invariants, platform precedence, tokens, pane/input rules, and safety policies with `references/templates/house-profile-template.md`. See `references/profiles/touch-first-tablet.md` and `references/profiles/dense-web-admin.md` for illustrative generic profiles (MIT example content, not official guidance), or simply state the platform and design-system constraints in the response.
 
 ## Reference map
@@ -157,7 +157,7 @@ references/
 ├── synthesis/                       # Precedence, principles, emerging patterns, anti-patterns
 ├── topics/                          # Decision guides, checklists, system comparisons
 ├── systems/                         # Five system digests + WCAG 2.2 AA
-├── profiles/                        # DragoNote overlay + two illustrative generic profiles
+├── profiles/                        # One worked overlay (DragoNote) + two illustrative generic profiles
 └── templates/                       # Output contracts + house profile template
 examples/                            # 12 worked examples and code recipes
 evals/                               # Trigger and task evaluation suites, results, claims audit
