@@ -31,6 +31,7 @@ All notable changes to this skill are recorded here. Versions follow SemVer for 
 ### Added after release
 
 - `showcase/index.html` — an interactive, self-contained specimen wall with seven synthetic interfaces built by applying this skill (iPad notes studio, toolbar before/after lab, dense admin table, phone recipe app, settings form, AI assistant wait/cancel/error flow, empty/loading/error states). Each specimen carries a placard citing the guidance that shaped it with Platform/Consensus/House labels. Responsive from 320 px to wide desktop, light and dark color schemes, coarse-pointer targets, safe-area insets, reduced-motion support, and no build step. Preview screenshots live in `showcase/`.
+- GitHub Pages deployment for the showcase via `.github/workflows/pages.yml` — live at https://jamaciasg.github.io/design-guidelines-skill/.
 
 ### Notes
 

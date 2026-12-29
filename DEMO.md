@@ -18,7 +18,7 @@ Expected shape: a per-system comparison that states what each number measures, a
 
 ## 1b. See it rendered
 
-Open [`showcase/index.html`](showcase/index.html) in a browser — no server or build step needed. It shows seven interactive synthetic interfaces built by applying this skill, with placards citing the guidance behind each decision. Try the toolbar before/after toggle, the Clear → Undo flow, the admin table's search/selection states, and the AI panel's Stop/Retry behavior.
+Open [`showcase/index.html`](showcase/index.html) locally — or visit the live site at **[jamaciasg.github.io/design-guidelines-skill](https://jamaciasg.github.io/design-guidelines-skill/)** — no server or build step needed. It shows seven interactive synthetic interfaces built by applying this skill, with placards citing the guidance behind each decision. Try the toolbar before/after toggle, the Clear → Undo flow, the admin table's search/selection states, and the AI panel's Stop/Retry behavior.
 
 ## 2. See a real difference: target sizes
 
