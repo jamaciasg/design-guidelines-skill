@@ -16,6 +16,10 @@ Then ask a fresh session:
 
 Expected shape: a per-system comparison that states what each number measures, a distinction between WCAG's AA floor and platform touch baselines, no invented Atlassian touch rule, and two explicit rules rather than an averaged number.
 
+## 1b. See it rendered
+
+Open [`showcase/index.html`](showcase/index.html) in a browser — no server or build step needed. It shows seven interactive synthetic interfaces built by applying this skill, with placards citing the guidance behind each decision. Try the toolbar before/after toggle, the Clear → Undo flow, the admin table's search/selection states, and the AI panel's Stop/Retry behavior.
+
 ## 2. See a real difference: target sizes
 
 The executed eval is [iteration-1 eval 5](evals/results/iteration-1/eval-5-baseline/output.md). The no-skill baseline confidently stated:

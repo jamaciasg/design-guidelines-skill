@@ -37,6 +37,7 @@
 ## Profiles and examples
 
 - [60-second demo](DEMO.md)
+- [Interactive interface showcase](showcase/index.html)
 - [DragoNote profile](references/profiles/dragonote.md)
 - [Illustrative touch-first tablet profile](references/profiles/touch-first-tablet.md)
 - [Illustrative dense web admin profile](references/profiles/dense-web-admin.md)

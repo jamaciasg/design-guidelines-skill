@@ -28,6 +28,10 @@ All notable changes to this skill are recorded here. Versions follow SemVer for 
 - Corrected the dense web admin profile's Fluent breakpoint wording to reference the full small-through-xxx-large size-class range.
 - Added `evals/claims-audit.md` and linked it from attribution/contributing/evals documentation.
 
+### Added after release
+
+- `showcase/index.html` — an interactive, self-contained specimen wall with seven synthetic interfaces built by applying this skill (iPad notes studio, toolbar before/after lab, dense admin table, phone recipe app, settings form, AI assistant wait/cancel/error flow, empty/loading/error states). Each specimen carries a placard citing the guidance that shaped it with Platform/Consensus/House labels. Responsive from 320 px to wide desktop, light and dark color schemes, coarse-pointer targets, safe-area insets, reduced-motion support, and no build step. Preview screenshots live in `showcase/`.
+
 ### Notes
 
 - No raw third-party documentation is included in the repository or npm package.

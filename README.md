@@ -89,6 +89,8 @@ Restart or reload your harness if it caches the skill list. Other Agent Skills-c
 
 Worked answers are in [examples/README.md](examples/README.md). A quick install/demo path is in [DEMO.md](DEMO.md); launch/community notes are in [docs/LAUNCH.md](docs/LAUNCH.md).
 
+**See it rendered:** [`showcase/index.html`](showcase/index.html) is an interactive, self-contained specimen wall — seven synthetic interfaces (iPad notes studio, toolbar fix lab, dense admin table, phone recipe app, settings form, AI assistant, empty/loading/error states) built by applying this skill, each framed by the guidance that shaped it. It adapts to desktop and mobile, supports light and dark mode, and needs no build step.
+
 ## Repository map
 
 ```text
@@ -103,6 +105,7 @@ references/
   profiles/                      DragoNote overlay + touch-first tablet and dense web admin examples
   templates/                     Design spec, review, comparison, implementation handoff, house profile
 examples/                        12 worked examples + 2 React/Tailwind code recipes
+showcase/index.html              Interactive specimen wall: 7 synthetic interfaces, light/dark, mobile-ready
 evals/                           8 task evals, 20 trigger queries, rubric, claims audit, fixtures, results
 sources/
   manifest.json                  Owners, access methods, licensing/redistribution notes
